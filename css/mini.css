@@ -14051,9 +14051,21 @@ textarea {
 input[type=color].swatch {
   width: 3rem;
   height: calc(var(--p) * 1.2 + var(--padding) * 1.5 + 2px);
-  padding: calc(var(--padding) * 0.2);
+  padding: 0;
   flex-shrink: 0;
   cursor: pointer;
+}
+input[type=color].swatch::-webkit-color-swatch-wrapper {
+  padding: 0;
+  border-radius: inherit;
+}
+input[type=color].swatch::-webkit-color-swatch {
+  border: 0;
+  border-radius: inherit;
+}
+input[type=color].swatch::-moz-color-swatch {
+  border: 0;
+  border-radius: inherit;
 }
 
 label:has(> input, > textarea, > select):not(.chip) {

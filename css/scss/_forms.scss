@@ -92,13 +92,27 @@ textarea {
 // padding (a wide bar with a sliver of colour). A class, not every colour
 // input: some projects size theirs already, jpm's settings to its column's
 // width (added 2026-12-10). As tall as a text field, whose line is about
-// 1.2em.
+// 1.2em. The colour fills it up to the field's border: browsers draw it in a
+// box of their own, padded and with a grey border, which padding and border
+// classes on the input don't reach, so those parts are reset here.
 input[type="color"].swatch {
     width: 3rem;
     height: calc(var(--p) * 1.2 + var(--padding) * 1.5 + 2px);
-    padding: calc(var(--padding) * 0.2);
+    padding: 0;
     flex-shrink: 0;
     cursor: pointer;
+    &::-webkit-color-swatch-wrapper {
+        padding: 0;
+        border-radius: inherit;
+    }
+    &::-webkit-color-swatch {
+        border: 0;
+        border-radius: inherit;
+    }
+    &::-moz-color-swatch {
+        border: 0;
+        border-radius: inherit;
+    }
 }
 
 // label wrapping a control — stack text above the input with a small gap
