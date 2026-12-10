@@ -12258,9 +12258,6 @@ header#header {
 header#header.fixed {
   position: fixed;
 }
-header#header.relative {
-  position: relative;
-}
 header#header.open-menu, header#header.open {
   position: relative;
   flex-basis: 100%;
