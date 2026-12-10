@@ -19,7 +19,8 @@ input, textarea, select {
     color: var(--black);
     background-color: var(--white);
     border: 1px solid var(--field-border-color);
-    box-shadow: 0 0 15px -5px var(--light-grey);
+    // No shadow at rest (until 2026-12-10, a light grey glow); focus
+    // still adds one in the main color, with the border.
     transition: box-shadow 0.25s ease;
     &::placeholder {
         color: var(--grey);

@@ -13979,7 +13979,6 @@ input, textarea, select {
   color: var(--black);
   background-color: var(--white);
   border: 1px solid var(--field-border-color);
-  box-shadow: 0 0 15px -5px var(--light-grey);
   transition: box-shadow 0.25s ease;
 }
 input::placeholder, textarea::placeholder, select::placeholder {
