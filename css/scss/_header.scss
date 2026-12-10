@@ -8,7 +8,14 @@ header#header {
   z-index: 99;
   transition: transform 0.25s ease-out;
   &.fixed {
-    position: fixed;  
+    position: fixed;
+  }
+  // In the page's flow, above the content instead of over it, for an app
+  // whose pages leave no room at the top: <Header :fixed="false"
+  // class="relative">. The plain .relative utility loses to the id above
+  // (added 2026-12-10, Smista).
+  &.relative {
+    position: relative;
   }
   &.open-menu, &.open {
     position: relative;
