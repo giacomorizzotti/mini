@@ -20,6 +20,12 @@ $multiplier: "0" 0, "025" 0.25, "05" 0.5, "075" 0.75, "1" 1, "15" 1.5, "2" 2, "3
   display: flex!important;
   gap: var(--gap-y) var(--gap-x);
 }
+// A flex row that sits in a line of text, like an icon beside a link
+// (added 2026-12-10).
+.inline-flex, .display-inline-flex {
+  display: inline-flex!important;
+  gap: var(--gap-y) var(--gap-x);
+}
 .block, .display-block {
   display: block!important;
 }

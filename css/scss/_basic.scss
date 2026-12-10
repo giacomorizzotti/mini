@@ -280,8 +280,17 @@ hr {
 .mw-100 {
   min-width: 100%;
 }
+// A flex child is never narrower than its content unless this lets it
+// shrink: .text-truncate inside a flex row needs it (added 2026-12-10).
+.mw-0 {
+  min-width: 0;
+}
 .w-100 {
   width: 100%;
+}
+// Undoes the full width mini gives form fields: a select inside a sentence.
+.w-auto {
+  width: auto;
 }
 
 // z-index

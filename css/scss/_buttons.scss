@@ -308,6 +308,21 @@ button, .btn, .button {
   }
 }
 
+// A button with no fill, border or shadow, just its content: an icon that
+// toggles, like a star. It takes its parent's text color; a -text class
+// sets another. Through the button variables, so hover and active stay
+// plain too (added 2026-12-10).
+.btn-plain {
+  --button-text-color: currentColor;
+  --button-background-color: transparent;
+  --button-border-color: transparent;
+  --button-hover-text-color: currentColor;
+  --button-hover-background-color: transparent;
+  --button-hover-border-color: transparent;
+  padding: 0;
+  margin: 0;
+}
+
 .pointer, .clickable, .cursor-pointer {
   cursor: pointer;
 }

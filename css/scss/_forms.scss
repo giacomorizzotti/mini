@@ -87,6 +87,19 @@ textarea {
     font-weight: 400;
 }
 
+// A colour input as a swatch to click, instead of a field's full width and
+// padding (a wide bar with a sliver of colour). A class, not every colour
+// input: some projects size theirs already, jpm's settings to its column's
+// width (added 2026-12-10). As tall as a text field, whose line is about
+// 1.2em.
+input[type="color"].swatch {
+    width: 3rem;
+    height: calc(var(--p) * 1.2 + var(--padding) * 1.5 + 2px);
+    padding: calc(var(--padding) * 0.2);
+    flex-shrink: 0;
+    cursor: pointer;
+}
+
 // label wrapping a control — stack text above the input with a small gap
 // exclude .chip labels: they embed an input but render as a pill, not a field
 label:has(> input, > textarea, > select):not(.chip) {

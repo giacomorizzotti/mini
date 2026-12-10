@@ -57,6 +57,8 @@ Don't assume a fix in one automatically applies to the other — check whether t
 
 **New class names reach live sites with their own plugins and themes** (WordPress sites load `mini.css`, some straight from the dev CDN), so check a new name isn't one they already style. Tabs are `.tab-bar` (`_tabs.scss`), not `.tabs`, which WooCommerce and Foundation use.
 
+**New behaviour goes in a new class, not a new rule on a bare element**, which changes every consumer at once: a rule sizing every `input[type=color]` as a swatch would have shrunk jpm's settings colour inputs, which fill their column, so it's `input[type=color].swatch` (2026-12-10).
+
 **Visibility classes**, all using `display: none !important`:
 
 | Class | Hidden |

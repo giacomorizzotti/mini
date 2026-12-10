@@ -506,6 +506,11 @@ body:where(.mini, #mini).dark-mode p a:not(.btn, .wh-btn, .wh-btn-invert, .wh-bt
   gap: var(--gap-y) var(--gap-x);
 }
 
+.inline-flex, .display-inline-flex {
+  display: inline-flex !important;
+  gap: var(--gap-y) var(--gap-x);
+}
+
 .block, .display-block {
   display: block !important;
 }
@@ -12913,8 +12918,16 @@ hr {
   min-width: 100%;
 }
 
+.mw-0 {
+  min-width: 0;
+}
+
 .w-100 {
   width: 100%;
+}
+
+.w-auto {
+  width: auto;
 }
 
 .z-0 {
@@ -14034,6 +14047,14 @@ textarea {
   line-height: calc(var(--p) * 1.5);
   font-family: var(--font-sans);
   font-weight: 400;
+}
+
+input[type=color].swatch {
+  width: 3rem;
+  height: calc(var(--p) * 1.2 + var(--padding) * 1.5 + 2px);
+  padding: calc(var(--padding) * 0.2);
+  flex-shrink: 0;
+  cursor: pointer;
 }
 
 label:has(> input, > textarea, > select):not(.chip) {
@@ -15941,6 +15962,17 @@ button:disabled:hover, .wh-btn:disabled:hover, .wh-btn-invert:disabled:hover, .w
   box-shadow: none;
 }
 
+.btn-plain {
+  --button-text-color: currentColor;
+  --button-background-color: transparent;
+  --button-border-color: transparent;
+  --button-hover-text-color: currentColor;
+  --button-hover-background-color: transparent;
+  --button-hover-border-color: transparent;
+  padding: 0;
+  margin: 0;
+}
+
 .pointer, .clickable, .cursor-pointer {
   cursor: pointer;
 }
@@ -16017,6 +16049,14 @@ button:disabled:hover, .wh-btn:disabled:hover, .wh-btn-invert:disabled:hover, .w
 }
 .border-0, .border-none {
   border: none !important;
+}
+
+.border-top {
+  border-top: 1px solid var(--light-grey);
+}
+
+.border-bottom {
+  border-bottom: 1px solid var(--light-grey);
 }
 
 .b-rad-0, .border-radius-0 {
@@ -26329,6 +26369,20 @@ blockquote::after {
   text-transform: uppercase;
 }
 
+.text-truncate {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.text-break {
+  overflow-wrap: anywhere;
+}
+
+.text-pre-wrap {
+  white-space: pre-wrap;
+}
+
 .under-bg {
   background: linear-gradient(180deg, transparent 60%, var(--main-color-transp) 0);
   padding: 1px 6px;
@@ -26377,6 +26431,9 @@ blockquote::after {
   overflow-y: auto;
 }
 
+.markdown-text {
+  overflow-wrap: anywhere;
+}
 .markdown-text h1, .markdown-text h2, .markdown-text h3, .markdown-text h4, .markdown-text h5, .markdown-text h6 {
   margin-bottom: calc(var(--baseline) * 0.75);
 }

@@ -23,6 +23,12 @@
 }
 
 .markdown-text {
+  // A long URL or word has no space to break at, so without this it runs
+  // out of its box (a tracking link in a jpm task description overflowed
+  // the task modal, 2026-12-09). `anywhere`, not `break-word`: only it also
+  // lets a flex or grid parent shrink the text below the word's width.
+  overflow-wrap: anywhere;
+
   // A real, ordered 4-step scale (h1 biggest, down to h4) compressed into
   // --h3..--h6's range rather than the page-title-sized --h1..--h4 _typo.scss
   // normally uses -- big enough to tell levels apart, small enough that a

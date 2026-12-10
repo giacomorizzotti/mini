@@ -506,6 +506,26 @@ blockquote {
   text-transform: uppercase;
 }
 
+// Text that has to fit, added 2026-12-10.
+// One line, cut with an ellipsis. Inside a flex item, give that item .mw-0
+// too, or the item widens to fit the whole line instead.
+.text-truncate {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+// Breaks a long URL or word that has no space to break at, instead of
+// letting it run out of its box. `anywhere`, not `break-word`: only it also
+// lets a flex or grid parent shrink the text below the word's width.
+.text-break {
+  overflow-wrap: anywhere;
+}
+// Keeps the text's own line breaks and runs of spaces, and still wraps
+// (plain-text emails, notes).
+.text-pre-wrap {
+  white-space: pre-wrap;
+}
+
 // UNDERLINE BACKGROUND
 .under-bg {
   background: linear-gradient(180deg,transparent 60%,var(--main-color-transp) 0);
