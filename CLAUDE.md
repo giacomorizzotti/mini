@@ -55,6 +55,12 @@ Don't assume a fix in one automatically applies to the other — check whether t
 
 **Size classes are uppercase only:** `XXS`, `XS`, `S`, `L`, `XL`, `XXL`, on text, form fields, chips and buttons. Don't add lowercase aliases: lowercase `xl` and `xxl` are visibility classes, so an alias would hide the element it's meant to resize.
 
+**On a chip a size class shrinks the padding too**, as on buttons: `.S`,
+`.XS` and `.XXS` set `--chip-padding`, which `chip-base` reads, in one rule
+for `.chip` and every color chip (2026-12-10; `.S` alone used to make the
+text smaller and the chip no shorter). Checkbox chips (`label.chip`,
+`input.chip + label`) have their own size rules in `_forms.scss`.
+
 **New class names reach live sites with their own plugins and themes** (WordPress sites load `mini.css`, some straight from the dev CDN), so check a new name isn't one they already style. Tabs are `.tab-bar` (`_tabs.scss`), not `.tabs`, which WooCommerce and Foundation use.
 
 **New behaviour goes in a new class, not a new rule on a bare element**, which changes every consumer at once: a rule sizing every `input[type=color]` as a swatch would have shrunk jpm's settings colour inputs, which fill their column, so it's `input[type=color].swatch` (2026-12-10).

@@ -16164,7 +16164,7 @@ button:disabled:hover, .wh-btn:disabled:hover, .wh-btn-invert:disabled:hover, .w
   line-height: 1;
   margin: 0;
   vertical-align: text-bottom;
-  padding: calc(var(--padding) * 0.5) calc(var(--padding) * 0.75);
+  padding: var(--chip-padding, calc(var(--padding) * 0.5) calc(var(--padding) * 0.75));
   border: 1px solid;
   background: var(--white);
   color: var(--black);
@@ -16341,7 +16341,7 @@ input[type="radio"]:checked+label.wh {
   line-height: 1;
   margin: 0;
   vertical-align: text-bottom;
-  padding: calc(var(--padding) * 0.5) calc(var(--padding) * 0.75);
+  padding: var(--chip-padding, calc(var(--padding) * 0.5) calc(var(--padding) * 0.75));
   border: 1px solid;
   background: var(--white);
   color: var(--black);
@@ -16518,7 +16518,7 @@ input[type="radio"]:checked+label.white {
   line-height: 1;
   margin: 0;
   vertical-align: text-bottom;
-  padding: calc(var(--padding) * 0.5) calc(var(--padding) * 0.75);
+  padding: var(--chip-padding, calc(var(--padding) * 0.5) calc(var(--padding) * 0.75));
   border: 1px solid;
   background: var(--false-white);
   color: var(--black);
@@ -16695,7 +16695,7 @@ input[type="radio"]:checked+label.fw {
   line-height: 1;
   margin: 0;
   vertical-align: text-bottom;
-  padding: calc(var(--padding) * 0.5) calc(var(--padding) * 0.75);
+  padding: var(--chip-padding, calc(var(--padding) * 0.5) calc(var(--padding) * 0.75));
   border: 1px solid;
   background: var(--false-white);
   color: var(--black);
@@ -16872,7 +16872,7 @@ input[type="radio"]:checked+label.false-white {
   line-height: 1;
   margin: 0;
   vertical-align: text-bottom;
-  padding: calc(var(--padding) * 0.5) calc(var(--padding) * 0.75);
+  padding: var(--chip-padding, calc(var(--padding) * 0.5) calc(var(--padding) * 0.75));
   border: 1px solid;
   background: var(--light-grey);
   color: var(--black);
@@ -17049,7 +17049,7 @@ input[type="radio"]:checked+label.light-grey {
   line-height: 1;
   margin: 0;
   vertical-align: text-bottom;
-  padding: calc(var(--padding) * 0.5) calc(var(--padding) * 0.75);
+  padding: var(--chip-padding, calc(var(--padding) * 0.5) calc(var(--padding) * 0.75));
   border: 1px solid;
   background: var(--muted);
   color: var(--white);
@@ -17226,7 +17226,7 @@ input[type="radio"]:checked+label.muted {
   line-height: 1;
   margin: 0;
   vertical-align: text-bottom;
-  padding: calc(var(--padding) * 0.5) calc(var(--padding) * 0.75);
+  padding: var(--chip-padding, calc(var(--padding) * 0.5) calc(var(--padding) * 0.75));
   border: 1px solid;
   background: var(--grey);
   color: var(--white);
@@ -17403,7 +17403,7 @@ input[type="radio"]:checked+label.grey {
   line-height: 1;
   margin: 0;
   vertical-align: text-bottom;
-  padding: calc(var(--padding) * 0.5) calc(var(--padding) * 0.75);
+  padding: var(--chip-padding, calc(var(--padding) * 0.5) calc(var(--padding) * 0.75));
   border: 1px solid;
   background: var(--dark-grey);
   color: var(--white);
@@ -17580,7 +17580,7 @@ input[type="radio"]:checked+label.dark-grey {
   line-height: 1;
   margin: 0;
   vertical-align: text-bottom;
-  padding: calc(var(--padding) * 0.5) calc(var(--padding) * 0.75);
+  padding: var(--chip-padding, calc(var(--padding) * 0.5) calc(var(--padding) * 0.75));
   border: 1px solid;
   background: var(--false-black);
   color: var(--white);
@@ -17757,7 +17757,7 @@ input[type="radio"]:checked+label.fb {
   line-height: 1;
   margin: 0;
   vertical-align: text-bottom;
-  padding: calc(var(--padding) * 0.5) calc(var(--padding) * 0.75);
+  padding: var(--chip-padding, calc(var(--padding) * 0.5) calc(var(--padding) * 0.75));
   border: 1px solid;
   background: var(--false-black);
   color: var(--white);
@@ -17934,7 +17934,7 @@ input[type="radio"]:checked+label.false-black {
   line-height: 1;
   margin: 0;
   vertical-align: text-bottom;
-  padding: calc(var(--padding) * 0.5) calc(var(--padding) * 0.75);
+  padding: var(--chip-padding, calc(var(--padding) * 0.5) calc(var(--padding) * 0.75));
   border: 1px solid;
   background: var(--black);
   color: var(--white);
@@ -18111,7 +18111,7 @@ input[type="radio"]:checked+label.bk {
   line-height: 1;
   margin: 0;
   vertical-align: text-bottom;
-  padding: calc(var(--padding) * 0.5) calc(var(--padding) * 0.75);
+  padding: var(--chip-padding, calc(var(--padding) * 0.5) calc(var(--padding) * 0.75));
   border: 1px solid;
   background: var(--black);
   color: var(--white);
@@ -18288,7 +18288,7 @@ input[type="radio"]:checked+label.black {
   line-height: 1;
   margin: 0;
   vertical-align: text-bottom;
-  padding: calc(var(--padding) * 0.5) calc(var(--padding) * 0.75);
+  padding: var(--chip-padding, calc(var(--padding) * 0.5) calc(var(--padding) * 0.75));
   border: 1px solid;
   background: var(--main-color);
   color: var(--on-color);
@@ -18465,7 +18465,7 @@ input[type="radio"]:checked+label.col {
   line-height: 1;
   margin: 0;
   vertical-align: text-bottom;
-  padding: calc(var(--padding) * 0.5) calc(var(--padding) * 0.75);
+  padding: var(--chip-padding, calc(var(--padding) * 0.5) calc(var(--padding) * 0.75));
   border: 1px solid;
   background: var(--main-color);
   color: var(--on-color);
@@ -18642,7 +18642,7 @@ input[type="radio"]:checked+label.color {
   line-height: 1;
   margin: 0;
   vertical-align: text-bottom;
-  padding: calc(var(--padding) * 0.5) calc(var(--padding) * 0.75);
+  padding: var(--chip-padding, calc(var(--padding) * 0.5) calc(var(--padding) * 0.75));
   border: 1px solid;
   background: var(--main-color);
   color: var(--on-color);
@@ -18819,7 +18819,7 @@ input[type="radio"]:checked+label.main-color {
   line-height: 1;
   margin: 0;
   vertical-align: text-bottom;
-  padding: calc(var(--padding) * 0.5) calc(var(--padding) * 0.75);
+  padding: var(--chip-padding, calc(var(--padding) * 0.5) calc(var(--padding) * 0.75));
   border: 1px solid;
   background: var(--main-color-dark);
   color: var(--on-color);
@@ -18996,7 +18996,7 @@ input[type="radio"]:checked+label.color-dark {
   line-height: 1;
   margin: 0;
   vertical-align: text-bottom;
-  padding: calc(var(--padding) * 0.5) calc(var(--padding) * 0.75);
+  padding: var(--chip-padding, calc(var(--padding) * 0.5) calc(var(--padding) * 0.75));
   border: 1px solid;
   background: var(--main-color-dark);
   color: var(--on-color);
@@ -19173,7 +19173,7 @@ input[type="radio"]:checked+label.main-color-dark {
   line-height: 1;
   margin: 0;
   vertical-align: text-bottom;
-  padding: calc(var(--padding) * 0.5) calc(var(--padding) * 0.75);
+  padding: var(--chip-padding, calc(var(--padding) * 0.5) calc(var(--padding) * 0.75));
   border: 1px solid;
   background: var(--second-color);
   color: var(--on-color);
@@ -19350,7 +19350,7 @@ input[type="radio"]:checked+label.second-color {
   line-height: 1;
   margin: 0;
   vertical-align: text-bottom;
-  padding: calc(var(--padding) * 0.5) calc(var(--padding) * 0.75);
+  padding: var(--chip-padding, calc(var(--padding) * 0.5) calc(var(--padding) * 0.75));
   border: 1px solid;
   background: var(--second-color-dark);
   color: var(--on-color);
@@ -19527,7 +19527,7 @@ input[type="radio"]:checked+label.second-color-dark {
   line-height: 1;
   margin: 0;
   vertical-align: text-bottom;
-  padding: calc(var(--padding) * 0.5) calc(var(--padding) * 0.75);
+  padding: var(--chip-padding, calc(var(--padding) * 0.5) calc(var(--padding) * 0.75));
   border: 1px solid;
   background: var(--third-color);
   color: var(--third-color-on-dark, var(--on-light-color));
@@ -19704,7 +19704,7 @@ input[type="radio"]:checked+label.third-color {
   line-height: 1;
   margin: 0;
   vertical-align: text-bottom;
-  padding: calc(var(--padding) * 0.5) calc(var(--padding) * 0.75);
+  padding: var(--chip-padding, calc(var(--padding) * 0.5) calc(var(--padding) * 0.75));
   border: 1px solid;
   background: var(--third-color-dark);
   color: var(--on-color);
@@ -19881,7 +19881,7 @@ input[type="radio"]:checked+label.third-color-dark {
   line-height: 1;
   margin: 0;
   vertical-align: text-bottom;
-  padding: calc(var(--padding) * 0.5) calc(var(--padding) * 0.75);
+  padding: var(--chip-padding, calc(var(--padding) * 0.5) calc(var(--padding) * 0.75));
   border: 1px solid;
   background: var(--fourth-color);
   color: var(--on-color);
@@ -20058,7 +20058,7 @@ input[type="radio"]:checked+label.fourth-color {
   line-height: 1;
   margin: 0;
   vertical-align: text-bottom;
-  padding: calc(var(--padding) * 0.5) calc(var(--padding) * 0.75);
+  padding: var(--chip-padding, calc(var(--padding) * 0.5) calc(var(--padding) * 0.75));
   border: 1px solid;
   background: var(--fourth-color-dark);
   color: var(--on-color);
@@ -20235,7 +20235,7 @@ input[type="radio"]:checked+label.fourth-color-dark {
   line-height: 1;
   margin: 0;
   vertical-align: text-bottom;
-  padding: calc(var(--padding) * 0.5) calc(var(--padding) * 0.75);
+  padding: var(--chip-padding, calc(var(--padding) * 0.5) calc(var(--padding) * 0.75));
   border: 1px solid;
   background: var(--link-color);
   color: var(--on-color);
@@ -20412,7 +20412,7 @@ input[type="radio"]:checked+label.link {
   line-height: 1;
   margin: 0;
   vertical-align: text-bottom;
-  padding: calc(var(--padding) * 0.5) calc(var(--padding) * 0.75);
+  padding: var(--chip-padding, calc(var(--padding) * 0.5) calc(var(--padding) * 0.75));
   border: 1px solid;
   background: var(--link-hover-color);
   color: var(--on-color);
@@ -20589,7 +20589,7 @@ input[type="radio"]:checked+label.link-hover {
   line-height: 1;
   margin: 0;
   vertical-align: text-bottom;
-  padding: calc(var(--padding) * 0.5) calc(var(--padding) * 0.75);
+  padding: var(--chip-padding, calc(var(--padding) * 0.5) calc(var(--padding) * 0.75));
   border: 1px solid;
   background: var(--info);
   color: var(--info-on-dark, var(--on-light-color));
@@ -20766,7 +20766,7 @@ input[type="radio"]:checked+label.info {
   line-height: 1;
   margin: 0;
   vertical-align: text-bottom;
-  padding: calc(var(--padding) * 0.5) calc(var(--padding) * 0.75);
+  padding: var(--chip-padding, calc(var(--padding) * 0.5) calc(var(--padding) * 0.75));
   border: 1px solid;
   background: var(--success);
   color: var(--success-on-dark, var(--on-light-color));
@@ -20943,7 +20943,7 @@ input[type="radio"]:checked+label.success {
   line-height: 1;
   margin: 0;
   vertical-align: text-bottom;
-  padding: calc(var(--padding) * 0.5) calc(var(--padding) * 0.75);
+  padding: var(--chip-padding, calc(var(--padding) * 0.5) calc(var(--padding) * 0.75));
   border: 1px solid;
   background: var(--warning);
   color: var(--warning-on-dark, var(--on-light-color));
@@ -21120,7 +21120,7 @@ input[type="radio"]:checked+label.warning {
   line-height: 1;
   margin: 0;
   vertical-align: text-bottom;
-  padding: calc(var(--padding) * 0.5) calc(var(--padding) * 0.75);
+  padding: var(--chip-padding, calc(var(--padding) * 0.5) calc(var(--padding) * 0.75));
   border: 1px solid;
   background: var(--danger);
   color: var(--danger-on-dark, var(--on-light-color));
@@ -21297,7 +21297,7 @@ input[type="radio"]:checked+label.danger {
   line-height: 1;
   margin: 0;
   vertical-align: text-bottom;
-  padding: calc(var(--padding) * 0.5) calc(var(--padding) * 0.75);
+  padding: var(--chip-padding, calc(var(--padding) * 0.5) calc(var(--padding) * 0.75));
   border: 1px solid;
   background: var(--bad);
   color: var(--bad-on-dark, var(--on-light-color));
@@ -21474,7 +21474,7 @@ input[type="radio"]:checked+label.bad {
   line-height: 1;
   margin: 0;
   vertical-align: text-bottom;
-  padding: calc(var(--padding) * 0.5) calc(var(--padding) * 0.75);
+  padding: var(--chip-padding, calc(var(--padding) * 0.5) calc(var(--padding) * 0.75));
   border: 1px solid;
   background: var(--acid-green);
   color: var(--acid-green-on-dark, var(--on-light-color));
@@ -21651,7 +21651,7 @@ input[type="radio"]:checked+label.acid-green {
   line-height: 1;
   margin: 0;
   vertical-align: text-bottom;
-  padding: calc(var(--padding) * 0.5) calc(var(--padding) * 0.75);
+  padding: var(--chip-padding, calc(var(--padding) * 0.5) calc(var(--padding) * 0.75));
   border: 1px solid;
   background: var(--gingerbread);
   color: var(--on-color);
@@ -21828,7 +21828,7 @@ input[type="radio"]:checked+label.gingerbread {
   line-height: 1;
   margin: 0;
   vertical-align: text-bottom;
-  padding: calc(var(--padding) * 0.5) calc(var(--padding) * 0.75);
+  padding: var(--chip-padding, calc(var(--padding) * 0.5) calc(var(--padding) * 0.75));
   border: 1px solid;
   background: var(--mini-color);
   color: var(--on-color);
@@ -22005,7 +22005,7 @@ input[type="radio"]:checked+label.mini {
   line-height: 1;
   margin: 0;
   vertical-align: text-bottom;
-  padding: calc(var(--padding) * 0.5) calc(var(--padding) * 0.75);
+  padding: var(--chip-padding, calc(var(--padding) * 0.5) calc(var(--padding) * 0.75));
   border: 1px solid;
   background: var(--mini-color-dark);
   color: var(--on-color);
@@ -22182,7 +22182,7 @@ input[type="radio"]:checked+label.mini-dark {
   line-height: 1;
   margin: 0;
   vertical-align: text-bottom;
-  padding: calc(var(--padding) * 0.5) calc(var(--padding) * 0.75);
+  padding: var(--chip-padding, calc(var(--padding) * 0.5) calc(var(--padding) * 0.75));
   border: 1px solid;
   background: var(--mini-second-color);
   color: var(--on-color);
@@ -22359,7 +22359,7 @@ input[type="radio"]:checked+label.mini-second {
   line-height: 1;
   margin: 0;
   vertical-align: text-bottom;
-  padding: calc(var(--padding) * 0.5) calc(var(--padding) * 0.75);
+  padding: var(--chip-padding, calc(var(--padding) * 0.5) calc(var(--padding) * 0.75));
   border: 1px solid;
   background: var(--mini-second-color-dark);
   color: var(--on-color);
@@ -22536,7 +22536,7 @@ input[type="radio"]:checked+label.mini-second-dark {
   line-height: 1;
   margin: 0;
   vertical-align: text-bottom;
-  padding: calc(var(--padding) * 0.5) calc(var(--padding) * 0.75);
+  padding: var(--chip-padding, calc(var(--padding) * 0.5) calc(var(--padding) * 0.75));
   border: 1px solid;
   background: var(--mini-third-color);
   color: var(--mini-third-color-on-dark, var(--on-light-color));
@@ -22713,7 +22713,7 @@ input[type="radio"]:checked+label.mini-third {
   line-height: 1;
   margin: 0;
   vertical-align: text-bottom;
-  padding: calc(var(--padding) * 0.5) calc(var(--padding) * 0.75);
+  padding: var(--chip-padding, calc(var(--padding) * 0.5) calc(var(--padding) * 0.75));
   border: 1px solid;
   background: var(--mini-third-color-dark);
   color: var(--on-color);
@@ -22890,7 +22890,7 @@ input[type="radio"]:checked+label.mini-third-dark {
   line-height: 1;
   margin: 0;
   vertical-align: text-bottom;
-  padding: calc(var(--padding) * 0.5) calc(var(--padding) * 0.75);
+  padding: var(--chip-padding, calc(var(--padding) * 0.5) calc(var(--padding) * 0.75));
   border: 1px solid;
   background: var(--mini-fourth-color);
   color: var(--on-color);
@@ -23067,7 +23067,7 @@ input[type="radio"]:checked+label.mini-fourth {
   line-height: 1;
   margin: 0;
   vertical-align: text-bottom;
-  padding: calc(var(--padding) * 0.5) calc(var(--padding) * 0.75);
+  padding: var(--chip-padding, calc(var(--padding) * 0.5) calc(var(--padding) * 0.75));
   border: 1px solid;
   background: var(--mini-fourth-color-dark);
   color: var(--on-color);
@@ -23244,7 +23244,7 @@ input[type="radio"]:checked+label.mini-fourth-dark {
   line-height: 1;
   margin: 0;
   vertical-align: text-bottom;
-  padding: calc(var(--padding) * 0.5) calc(var(--padding) * 0.75);
+  padding: var(--chip-padding, calc(var(--padding) * 0.5) calc(var(--padding) * 0.75));
   border: 1px solid;
   background: var(--uwa-color);
   color: var(--on-color);
@@ -23421,7 +23421,7 @@ input[type="radio"]:checked+label.uwa {
   line-height: 1;
   margin: 0;
   vertical-align: text-bottom;
-  padding: calc(var(--padding) * 0.5) calc(var(--padding) * 0.75);
+  padding: var(--chip-padding, calc(var(--padding) * 0.5) calc(var(--padding) * 0.75));
   border: 1px solid;
   background: var(--uwa-color-dark);
   color: var(--on-color);
@@ -23598,7 +23598,7 @@ input[type="radio"]:checked+label.uwa-dark {
   line-height: 1;
   margin: 0;
   vertical-align: text-bottom;
-  padding: calc(var(--padding) * 0.5) calc(var(--padding) * 0.75);
+  padding: var(--chip-padding, calc(var(--padding) * 0.5) calc(var(--padding) * 0.75));
   border: 1px solid;
   background: var(--uwa-second-color);
   color: var(--on-color);
@@ -23775,7 +23775,7 @@ input[type="radio"]:checked+label.uwa-second {
   line-height: 1;
   margin: 0;
   vertical-align: text-bottom;
-  padding: calc(var(--padding) * 0.5) calc(var(--padding) * 0.75);
+  padding: var(--chip-padding, calc(var(--padding) * 0.5) calc(var(--padding) * 0.75));
   border: 1px solid;
   background: var(--uwa-third-color);
   color: var(--uwa-third-color-on-dark, var(--on-light-color));
@@ -23952,7 +23952,7 @@ input[type="radio"]:checked+label.uwa-third {
   line-height: 1;
   margin: 0;
   vertical-align: text-bottom;
-  padding: calc(var(--padding) * 0.5) calc(var(--padding) * 0.75);
+  padding: var(--chip-padding, calc(var(--padding) * 0.5) calc(var(--padding) * 0.75));
   border: 1px solid;
   background: var(--uwa-fourth-color);
   color: var(--on-color);
@@ -24129,7 +24129,7 @@ input[type="radio"]:checked+label.uwa-fourth {
   line-height: 1;
   margin: 0;
   vertical-align: text-bottom;
-  padding: calc(var(--padding) * 0.5) calc(var(--padding) * 0.75);
+  padding: var(--chip-padding, calc(var(--padding) * 0.5) calc(var(--padding) * 0.75));
   border: 1px solid;
   background: var(--uwa-link-color);
   color: var(--on-color);
@@ -24306,7 +24306,7 @@ input[type="radio"]:checked+label.uwa-link {
   line-height: 1;
   margin: 0;
   vertical-align: text-bottom;
-  padding: calc(var(--padding) * 0.5) calc(var(--padding) * 0.75);
+  padding: var(--chip-padding, calc(var(--padding) * 0.5) calc(var(--padding) * 0.75));
   border: 1px solid;
   background: var(--light-blue);
   color: var(--light-blue-on-dark, var(--on-light-color));
@@ -24483,7 +24483,7 @@ input[type="radio"]:checked+label.light-blue {
   line-height: 1;
   margin: 0;
   vertical-align: text-bottom;
-  padding: calc(var(--padding) * 0.5) calc(var(--padding) * 0.75);
+  padding: var(--chip-padding, calc(var(--padding) * 0.5) calc(var(--padding) * 0.75));
   border: 1px solid;
   background: var(--blue);
   color: var(--on-color);
@@ -24660,7 +24660,7 @@ input[type="radio"]:checked+label.blue {
   line-height: 1;
   margin: 0;
   vertical-align: text-bottom;
-  padding: calc(var(--padding) * 0.5) calc(var(--padding) * 0.75);
+  padding: var(--chip-padding, calc(var(--padding) * 0.5) calc(var(--padding) * 0.75));
   border: 1px solid;
   background: var(--dark-blue);
   color: var(--on-color);
@@ -24837,7 +24837,7 @@ input[type="radio"]:checked+label.dark-blue {
   line-height: 1;
   margin: 0;
   vertical-align: text-bottom;
-  padding: calc(var(--padding) * 0.5) calc(var(--padding) * 0.75);
+  padding: var(--chip-padding, calc(var(--padding) * 0.5) calc(var(--padding) * 0.75));
   border: 1px solid;
   background: var(--jpm-color);
   color: var(--on-color);
@@ -25014,7 +25014,7 @@ input[type="radio"]:checked+label.jpm {
   line-height: 1;
   margin: 0;
   vertical-align: text-bottom;
-  padding: calc(var(--padding) * 0.5) calc(var(--padding) * 0.75);
+  padding: var(--chip-padding, calc(var(--padding) * 0.5) calc(var(--padding) * 0.75));
   border: 1px solid;
   background: var(--jpm-color-dark);
   color: var(--on-color);
@@ -25191,7 +25191,7 @@ input[type="radio"]:checked+label.jpm-dark {
   line-height: 1;
   margin: 0;
   vertical-align: text-bottom;
-  padding: calc(var(--padding) * 0.5) calc(var(--padding) * 0.75);
+  padding: var(--chip-padding, calc(var(--padding) * 0.5) calc(var(--padding) * 0.75));
   border: 1px solid;
   background: var(--jpm-second-color);
   color: var(--on-color);
@@ -25368,7 +25368,7 @@ input[type="radio"]:checked+label.jpm-second {
   line-height: 1;
   margin: 0;
   vertical-align: text-bottom;
-  padding: calc(var(--padding) * 0.5) calc(var(--padding) * 0.75);
+  padding: var(--chip-padding, calc(var(--padding) * 0.5) calc(var(--padding) * 0.75));
   border: 1px solid;
   background: var(--jpm-second-color-dark);
   color: var(--on-color);
@@ -26351,11 +26351,18 @@ blockquote::after {
   line-height: 1;
   margin: 0;
   vertical-align: text-bottom;
-  padding: calc(var(--padding) * 0.5) calc(var(--padding) * 0.75);
+  padding: var(--chip-padding, calc(var(--padding) * 0.5) calc(var(--padding) * 0.75));
   border: 1px solid;
   background: var(--main-color);
   color: var(--white);
   border-color: var(--main-color);
+}
+
+.chip.S, [class*=-chip].S {
+  --chip-padding: calc(var(--padding) * 0.25) calc(var(--padding) * 0.75);
+}
+.chip.XS, .chip.XXS, [class*=-chip].XS, [class*=-chip].XXS {
+  --chip-padding: calc(var(--padding) * 0.125) calc(var(--padding) * 0.5);
 }
 
 .desc {

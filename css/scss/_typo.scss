@@ -492,6 +492,18 @@ blockquote {
   color: var(--white);
   border-color: var(--main-color);
 }
+// A size class on a chip shrinks its padding with its text, as it does a
+// button's: .S alone made the text smaller and the chip no shorter, since .S
+// also sets a taller line-height (added 2026-12-10). One rule for .chip and
+// every color chip, through the --chip-padding that chip-base reads.
+.chip, [class*="-chip"] {
+  &.S {
+    --chip-padding: calc(var(--padding) * 0.25) calc(var(--padding) * 0.75);
+  }
+  &.XS, &.XXS {
+    --chip-padding: calc(var(--padding) * 0.125) calc(var(--padding) * 0.5);
+  }
+}
 
 // desc text
 .desc {
