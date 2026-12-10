@@ -490,7 +490,11 @@ blockquote {
   @include inline_mixins.chip-base;
   background: var(--main-color);
   color: var(--white);
-  border-color: var(--main-color);
+  // The 1px border is there for size only: transparent, the fill shows
+  // through, so a chip recoloured some other way (an inline background)
+  // gets no stray outline. An outline is opt-in, with a -border class:
+  // `chip danger-border` (2026-12-10).
+  border-color: transparent;
 }
 // A size class on a chip shrinks its padding with its text, as it does a
 // button's: .S alone made the text smaller and the chip no shorter, since .S

@@ -180,7 +180,8 @@ $-bubble-sizes: ('': calc(var(--margin) * 2), '-s': var(--margin));
       @include inline_mixins.chip-base;
       background: $colorcode;
       color: $filltext;
-      border-color: $colorcode;
+      // Transparent: the fill shows through (see .chip in _typo).
+      border-color: transparent;
       &-hover {
         &:hover {
           @extend .#{$colorname}-chip !optional;

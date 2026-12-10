@@ -61,6 +61,12 @@ for `.chip` and every color chip (2026-12-10; `.S` alone used to make the
 text smaller and the chip no shorter). Checkbox chips (`label.chip`,
 `input.chip + label`) have their own size rules in `_forms.scss`.
 
+**A chip's 1px border is transparent** (since 2026-12-10; it was the
+chip's own color): it's there for the size, and the fill shows through, so
+a chip recolored with an inline background gets no stray outline. An
+outline is opt-in with a `-border` class (`chip danger-border`), whose
+`!important` wins.
+
 **New class names reach live sites with their own plugins and themes** (WordPress sites load `mini.css`, some straight from the dev CDN), so check a new name isn't one they already style. Tabs are `.tab-bar` (`_tabs.scss`), not `.tabs`, which WooCommerce and Foundation use.
 
 **New behaviour goes in a new class, not a new rule on a bare element**, which changes every consumer at once: a rule sizing every `input[type=color]` as a swatch would have shrunk jpm's settings colour inputs, which fill their column, so it's `input[type=color].swatch` (2026-12-10).
