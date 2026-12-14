@@ -36,7 +36,7 @@ input, textarea, select {
     }
     &.XXS {
         font-size: calc(var(--p) * 0.5)!important;
-        line-height: calc(var(--p) * 75);
+        line-height: calc(var(--p) * 0.75);
     }
     &.XS {
         font-size: calc(var(--p) * 0.7)!important;
@@ -240,16 +240,18 @@ input[type="checkbox"], input[type="radio"] {
             display: none;
         }
 
-        // color variants — override --chip-color on the label
-        &.chip-main, &.main-chip, &.color-chip              + label { --chip-color: var(--main-color);   }
-        &.chip-second, &.second-chip, &.second-color-chip   + label { --chip-color: var(--second-color); }
-        &.chip-third, &.third-chip, &.third-color-chip      + label { --chip-color: var(--third-color);  }
-        &.chip-fourth, &.fourth-chip, &.fourth-color-chip   + label { --chip-color: var(--fourth-color); }
-        &.chip-success, &.success-chip                      + label { --chip-color: var(--success);      }
-        &.chip-danger, &.danger-chip                        + label { --chip-color: var(--danger);       }
-        &.chip-warning, &.warning-chip                      + label { --chip-color: var(--warning);      }
-        &.chip-grey, &.grey-chip                            + label { --chip-color: var(--grey);         }
-        &.chip-light-grey, &.light-grey-chip                + label { --chip-color: var(--light-grey);   }
+        // color variants — override --chip-color on the label. Every alias
+        // needs its own "+ label": in a selector list it binds to the last
+        // one only (until 2026-12-14 the others coloured the hidden input).
+        &.chip-main + label, &.main-chip + label, &.color-chip + label                { --chip-color: var(--main-color);   }
+        &.chip-second + label, &.second-chip + label, &.second-color-chip + label     { --chip-color: var(--second-color); }
+        &.chip-third + label, &.third-chip + label, &.third-color-chip + label        { --chip-color: var(--third-color);  }
+        &.chip-fourth + label, &.fourth-chip + label, &.fourth-color-chip + label     { --chip-color: var(--fourth-color); }
+        &.chip-success + label, &.success-chip + label                                { --chip-color: var(--success);      }
+        &.chip-danger + label, &.danger-chip + label                                  { --chip-color: var(--danger);       }
+        &.chip-warning + label, &.warning-chip + label                                { --chip-color: var(--warning);      }
+        &.chip-grey + label, &.grey-chip + label                                      { --chip-color: var(--grey);         }
+        &.chip-light-grey + label, &.light-grey-chip + label                          { --chip-color: var(--light-grey);   }
 
     }
 }
@@ -297,4 +299,5 @@ label.chip {
     &.chip-danger, &.danger-chip    { --chip-color: var(--danger);       }
     &.chip-warning, &.warning-chip  { --chip-color: var(--warning);      }
     &.chip-grey, &.grey-chip        { --chip-color: var(--grey);         }
+    &.chip-light-grey, &.light-grey-chip { --chip-color: var(--light-grey); }
 }

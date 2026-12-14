@@ -689,7138 +689,547 @@ body:where(.mini, #mini).dark-mode p a:not(.btn, .wh-btn, .wh-btn-invert, .wh-bt
   flex: 0;
 }
 .flex-0-0 {
-  flex: 0;
-}
-.flex-0-0 {
-  flex: 0;
+  flex: 0 0;
 }
 .flex-0-1 {
-  flex: 1;
+  flex: 0 1;
 }
 .flex-0-2 {
-  flex: 2;
+  flex: 0 2;
 }
 .flex-0-3 {
-  flex: 3;
+  flex: 0 3;
 }
 .flex-0-4 {
-  flex: 4;
+  flex: 0 4;
 }
 .flex-0-5 {
-  flex: 5;
+  flex: 0 5;
 }
 .flex-0-6 {
-  flex: 6;
+  flex: 0 6;
 }
 .flex-0-7 {
-  flex: 7;
+  flex: 0 7;
 }
 .flex-0-8 {
-  flex: 8;
+  flex: 0 8;
 }
 .flex-0-9 {
-  flex: 9;
+  flex: 0 9;
 }
 .flex-0-10 {
-  flex: 10;
+  flex: 0 10;
 }
 .flex-0-11 {
-  flex: 11;
+  flex: 0 11;
 }
 .flex-0-12 {
-  flex: 12;
-}
-.flex-0-1 {
-  flex: 1;
-}
-.flex-0-0 {
-  flex: 0;
-}
-.flex-0-1 {
-  flex: 1;
-}
-.flex-0-2 {
-  flex: 2;
-}
-.flex-0-3 {
-  flex: 3;
-}
-.flex-0-4 {
-  flex: 4;
-}
-.flex-0-5 {
-  flex: 5;
-}
-.flex-0-6 {
-  flex: 6;
-}
-.flex-0-7 {
-  flex: 7;
-}
-.flex-0-8 {
-  flex: 8;
-}
-.flex-0-9 {
-  flex: 9;
-}
-.flex-0-10 {
-  flex: 10;
-}
-.flex-0-11 {
-  flex: 11;
-}
-.flex-0-12 {
-  flex: 12;
-}
-.flex-0-2 {
-  flex: 2;
-}
-.flex-0-0 {
-  flex: 0;
-}
-.flex-0-1 {
-  flex: 1;
-}
-.flex-0-2 {
-  flex: 2;
-}
-.flex-0-3 {
-  flex: 3;
-}
-.flex-0-4 {
-  flex: 4;
-}
-.flex-0-5 {
-  flex: 5;
-}
-.flex-0-6 {
-  flex: 6;
-}
-.flex-0-7 {
-  flex: 7;
-}
-.flex-0-8 {
-  flex: 8;
-}
-.flex-0-9 {
-  flex: 9;
-}
-.flex-0-10 {
-  flex: 10;
-}
-.flex-0-11 {
-  flex: 11;
-}
-.flex-0-12 {
-  flex: 12;
-}
-.flex-0-3 {
-  flex: 3;
-}
-.flex-0-0 {
-  flex: 0;
-}
-.flex-0-1 {
-  flex: 1;
-}
-.flex-0-2 {
-  flex: 2;
-}
-.flex-0-3 {
-  flex: 3;
-}
-.flex-0-4 {
-  flex: 4;
-}
-.flex-0-5 {
-  flex: 5;
-}
-.flex-0-6 {
-  flex: 6;
-}
-.flex-0-7 {
-  flex: 7;
-}
-.flex-0-8 {
-  flex: 8;
-}
-.flex-0-9 {
-  flex: 9;
-}
-.flex-0-10 {
-  flex: 10;
-}
-.flex-0-11 {
-  flex: 11;
-}
-.flex-0-12 {
-  flex: 12;
-}
-.flex-0-4 {
-  flex: 4;
-}
-.flex-0-0 {
-  flex: 0;
-}
-.flex-0-1 {
-  flex: 1;
-}
-.flex-0-2 {
-  flex: 2;
-}
-.flex-0-3 {
-  flex: 3;
-}
-.flex-0-4 {
-  flex: 4;
-}
-.flex-0-5 {
-  flex: 5;
-}
-.flex-0-6 {
-  flex: 6;
-}
-.flex-0-7 {
-  flex: 7;
-}
-.flex-0-8 {
-  flex: 8;
-}
-.flex-0-9 {
-  flex: 9;
-}
-.flex-0-10 {
-  flex: 10;
-}
-.flex-0-11 {
-  flex: 11;
-}
-.flex-0-12 {
-  flex: 12;
-}
-.flex-0-5 {
-  flex: 5;
-}
-.flex-0-0 {
-  flex: 0;
-}
-.flex-0-1 {
-  flex: 1;
-}
-.flex-0-2 {
-  flex: 2;
-}
-.flex-0-3 {
-  flex: 3;
-}
-.flex-0-4 {
-  flex: 4;
-}
-.flex-0-5 {
-  flex: 5;
-}
-.flex-0-6 {
-  flex: 6;
-}
-.flex-0-7 {
-  flex: 7;
-}
-.flex-0-8 {
-  flex: 8;
-}
-.flex-0-9 {
-  flex: 9;
-}
-.flex-0-10 {
-  flex: 10;
-}
-.flex-0-11 {
-  flex: 11;
-}
-.flex-0-12 {
-  flex: 12;
-}
-.flex-0-6 {
-  flex: 6;
-}
-.flex-0-0 {
-  flex: 0;
-}
-.flex-0-1 {
-  flex: 1;
-}
-.flex-0-2 {
-  flex: 2;
-}
-.flex-0-3 {
-  flex: 3;
-}
-.flex-0-4 {
-  flex: 4;
-}
-.flex-0-5 {
-  flex: 5;
-}
-.flex-0-6 {
-  flex: 6;
-}
-.flex-0-7 {
-  flex: 7;
-}
-.flex-0-8 {
-  flex: 8;
-}
-.flex-0-9 {
-  flex: 9;
-}
-.flex-0-10 {
-  flex: 10;
-}
-.flex-0-11 {
-  flex: 11;
-}
-.flex-0-12 {
-  flex: 12;
-}
-.flex-0-7 {
-  flex: 7;
-}
-.flex-0-0 {
-  flex: 0;
-}
-.flex-0-1 {
-  flex: 1;
-}
-.flex-0-2 {
-  flex: 2;
-}
-.flex-0-3 {
-  flex: 3;
-}
-.flex-0-4 {
-  flex: 4;
-}
-.flex-0-5 {
-  flex: 5;
-}
-.flex-0-6 {
-  flex: 6;
-}
-.flex-0-7 {
-  flex: 7;
-}
-.flex-0-8 {
-  flex: 8;
-}
-.flex-0-9 {
-  flex: 9;
-}
-.flex-0-10 {
-  flex: 10;
-}
-.flex-0-11 {
-  flex: 11;
-}
-.flex-0-12 {
-  flex: 12;
-}
-.flex-0-8 {
-  flex: 8;
-}
-.flex-0-0 {
-  flex: 0;
-}
-.flex-0-1 {
-  flex: 1;
-}
-.flex-0-2 {
-  flex: 2;
-}
-.flex-0-3 {
-  flex: 3;
-}
-.flex-0-4 {
-  flex: 4;
-}
-.flex-0-5 {
-  flex: 5;
-}
-.flex-0-6 {
-  flex: 6;
-}
-.flex-0-7 {
-  flex: 7;
-}
-.flex-0-8 {
-  flex: 8;
-}
-.flex-0-9 {
-  flex: 9;
-}
-.flex-0-10 {
-  flex: 10;
-}
-.flex-0-11 {
-  flex: 11;
-}
-.flex-0-12 {
-  flex: 12;
-}
-.flex-0-9 {
-  flex: 9;
-}
-.flex-0-0 {
-  flex: 0;
-}
-.flex-0-1 {
-  flex: 1;
-}
-.flex-0-2 {
-  flex: 2;
-}
-.flex-0-3 {
-  flex: 3;
-}
-.flex-0-4 {
-  flex: 4;
-}
-.flex-0-5 {
-  flex: 5;
-}
-.flex-0-6 {
-  flex: 6;
-}
-.flex-0-7 {
-  flex: 7;
-}
-.flex-0-8 {
-  flex: 8;
-}
-.flex-0-9 {
-  flex: 9;
-}
-.flex-0-10 {
-  flex: 10;
-}
-.flex-0-11 {
-  flex: 11;
-}
-.flex-0-12 {
-  flex: 12;
-}
-.flex-0-10 {
-  flex: 10;
-}
-.flex-0-0 {
-  flex: 0;
-}
-.flex-0-1 {
-  flex: 1;
-}
-.flex-0-2 {
-  flex: 2;
-}
-.flex-0-3 {
-  flex: 3;
-}
-.flex-0-4 {
-  flex: 4;
-}
-.flex-0-5 {
-  flex: 5;
-}
-.flex-0-6 {
-  flex: 6;
-}
-.flex-0-7 {
-  flex: 7;
-}
-.flex-0-8 {
-  flex: 8;
-}
-.flex-0-9 {
-  flex: 9;
-}
-.flex-0-10 {
-  flex: 10;
-}
-.flex-0-11 {
-  flex: 11;
-}
-.flex-0-12 {
-  flex: 12;
-}
-.flex-0-11 {
-  flex: 11;
-}
-.flex-0-0 {
-  flex: 0;
-}
-.flex-0-1 {
-  flex: 1;
-}
-.flex-0-2 {
-  flex: 2;
-}
-.flex-0-3 {
-  flex: 3;
-}
-.flex-0-4 {
-  flex: 4;
-}
-.flex-0-5 {
-  flex: 5;
-}
-.flex-0-6 {
-  flex: 6;
-}
-.flex-0-7 {
-  flex: 7;
-}
-.flex-0-8 {
-  flex: 8;
-}
-.flex-0-9 {
-  flex: 9;
-}
-.flex-0-10 {
-  flex: 10;
-}
-.flex-0-11 {
-  flex: 11;
-}
-.flex-0-12 {
-  flex: 12;
-}
-.flex-0-12 {
-  flex: 12;
-}
-.flex-0-0 {
-  flex: 0;
-}
-.flex-0-1 {
-  flex: 1;
-}
-.flex-0-2 {
-  flex: 2;
-}
-.flex-0-3 {
-  flex: 3;
-}
-.flex-0-4 {
-  flex: 4;
-}
-.flex-0-5 {
-  flex: 5;
-}
-.flex-0-6 {
-  flex: 6;
-}
-.flex-0-7 {
-  flex: 7;
-}
-.flex-0-8 {
-  flex: 8;
-}
-.flex-0-9 {
-  flex: 9;
-}
-.flex-0-10 {
-  flex: 10;
-}
-.flex-0-11 {
-  flex: 11;
-}
-.flex-0-12 {
-  flex: 12;
+  flex: 0 12;
 }
 .flex-1 {
   flex: 1;
 }
 .flex-1-0 {
-  flex: 0;
-}
-.flex-1-0 {
-  flex: 0;
+  flex: 1 0;
 }
 .flex-1-1 {
-  flex: 1;
+  flex: 1 1;
 }
 .flex-1-2 {
-  flex: 2;
+  flex: 1 2;
 }
 .flex-1-3 {
-  flex: 3;
+  flex: 1 3;
 }
 .flex-1-4 {
-  flex: 4;
+  flex: 1 4;
 }
 .flex-1-5 {
-  flex: 5;
+  flex: 1 5;
 }
 .flex-1-6 {
-  flex: 6;
+  flex: 1 6;
 }
 .flex-1-7 {
-  flex: 7;
+  flex: 1 7;
 }
 .flex-1-8 {
-  flex: 8;
+  flex: 1 8;
 }
 .flex-1-9 {
-  flex: 9;
+  flex: 1 9;
 }
 .flex-1-10 {
-  flex: 10;
+  flex: 1 10;
 }
 .flex-1-11 {
-  flex: 11;
+  flex: 1 11;
 }
 .flex-1-12 {
-  flex: 12;
-}
-.flex-1-1 {
-  flex: 1;
-}
-.flex-1-0 {
-  flex: 0;
-}
-.flex-1-1 {
-  flex: 1;
-}
-.flex-1-2 {
-  flex: 2;
-}
-.flex-1-3 {
-  flex: 3;
-}
-.flex-1-4 {
-  flex: 4;
-}
-.flex-1-5 {
-  flex: 5;
-}
-.flex-1-6 {
-  flex: 6;
-}
-.flex-1-7 {
-  flex: 7;
-}
-.flex-1-8 {
-  flex: 8;
-}
-.flex-1-9 {
-  flex: 9;
-}
-.flex-1-10 {
-  flex: 10;
-}
-.flex-1-11 {
-  flex: 11;
-}
-.flex-1-12 {
-  flex: 12;
-}
-.flex-1-2 {
-  flex: 2;
-}
-.flex-1-0 {
-  flex: 0;
-}
-.flex-1-1 {
-  flex: 1;
-}
-.flex-1-2 {
-  flex: 2;
-}
-.flex-1-3 {
-  flex: 3;
-}
-.flex-1-4 {
-  flex: 4;
-}
-.flex-1-5 {
-  flex: 5;
-}
-.flex-1-6 {
-  flex: 6;
-}
-.flex-1-7 {
-  flex: 7;
-}
-.flex-1-8 {
-  flex: 8;
-}
-.flex-1-9 {
-  flex: 9;
-}
-.flex-1-10 {
-  flex: 10;
-}
-.flex-1-11 {
-  flex: 11;
-}
-.flex-1-12 {
-  flex: 12;
-}
-.flex-1-3 {
-  flex: 3;
-}
-.flex-1-0 {
-  flex: 0;
-}
-.flex-1-1 {
-  flex: 1;
-}
-.flex-1-2 {
-  flex: 2;
-}
-.flex-1-3 {
-  flex: 3;
-}
-.flex-1-4 {
-  flex: 4;
-}
-.flex-1-5 {
-  flex: 5;
-}
-.flex-1-6 {
-  flex: 6;
-}
-.flex-1-7 {
-  flex: 7;
-}
-.flex-1-8 {
-  flex: 8;
-}
-.flex-1-9 {
-  flex: 9;
-}
-.flex-1-10 {
-  flex: 10;
-}
-.flex-1-11 {
-  flex: 11;
-}
-.flex-1-12 {
-  flex: 12;
-}
-.flex-1-4 {
-  flex: 4;
-}
-.flex-1-0 {
-  flex: 0;
-}
-.flex-1-1 {
-  flex: 1;
-}
-.flex-1-2 {
-  flex: 2;
-}
-.flex-1-3 {
-  flex: 3;
-}
-.flex-1-4 {
-  flex: 4;
-}
-.flex-1-5 {
-  flex: 5;
-}
-.flex-1-6 {
-  flex: 6;
-}
-.flex-1-7 {
-  flex: 7;
-}
-.flex-1-8 {
-  flex: 8;
-}
-.flex-1-9 {
-  flex: 9;
-}
-.flex-1-10 {
-  flex: 10;
-}
-.flex-1-11 {
-  flex: 11;
-}
-.flex-1-12 {
-  flex: 12;
-}
-.flex-1-5 {
-  flex: 5;
-}
-.flex-1-0 {
-  flex: 0;
-}
-.flex-1-1 {
-  flex: 1;
-}
-.flex-1-2 {
-  flex: 2;
-}
-.flex-1-3 {
-  flex: 3;
-}
-.flex-1-4 {
-  flex: 4;
-}
-.flex-1-5 {
-  flex: 5;
-}
-.flex-1-6 {
-  flex: 6;
-}
-.flex-1-7 {
-  flex: 7;
-}
-.flex-1-8 {
-  flex: 8;
-}
-.flex-1-9 {
-  flex: 9;
-}
-.flex-1-10 {
-  flex: 10;
-}
-.flex-1-11 {
-  flex: 11;
-}
-.flex-1-12 {
-  flex: 12;
-}
-.flex-1-6 {
-  flex: 6;
-}
-.flex-1-0 {
-  flex: 0;
-}
-.flex-1-1 {
-  flex: 1;
-}
-.flex-1-2 {
-  flex: 2;
-}
-.flex-1-3 {
-  flex: 3;
-}
-.flex-1-4 {
-  flex: 4;
-}
-.flex-1-5 {
-  flex: 5;
-}
-.flex-1-6 {
-  flex: 6;
-}
-.flex-1-7 {
-  flex: 7;
-}
-.flex-1-8 {
-  flex: 8;
-}
-.flex-1-9 {
-  flex: 9;
-}
-.flex-1-10 {
-  flex: 10;
-}
-.flex-1-11 {
-  flex: 11;
-}
-.flex-1-12 {
-  flex: 12;
-}
-.flex-1-7 {
-  flex: 7;
-}
-.flex-1-0 {
-  flex: 0;
-}
-.flex-1-1 {
-  flex: 1;
-}
-.flex-1-2 {
-  flex: 2;
-}
-.flex-1-3 {
-  flex: 3;
-}
-.flex-1-4 {
-  flex: 4;
-}
-.flex-1-5 {
-  flex: 5;
-}
-.flex-1-6 {
-  flex: 6;
-}
-.flex-1-7 {
-  flex: 7;
-}
-.flex-1-8 {
-  flex: 8;
-}
-.flex-1-9 {
-  flex: 9;
-}
-.flex-1-10 {
-  flex: 10;
-}
-.flex-1-11 {
-  flex: 11;
-}
-.flex-1-12 {
-  flex: 12;
-}
-.flex-1-8 {
-  flex: 8;
-}
-.flex-1-0 {
-  flex: 0;
-}
-.flex-1-1 {
-  flex: 1;
-}
-.flex-1-2 {
-  flex: 2;
-}
-.flex-1-3 {
-  flex: 3;
-}
-.flex-1-4 {
-  flex: 4;
-}
-.flex-1-5 {
-  flex: 5;
-}
-.flex-1-6 {
-  flex: 6;
-}
-.flex-1-7 {
-  flex: 7;
-}
-.flex-1-8 {
-  flex: 8;
-}
-.flex-1-9 {
-  flex: 9;
-}
-.flex-1-10 {
-  flex: 10;
-}
-.flex-1-11 {
-  flex: 11;
-}
-.flex-1-12 {
-  flex: 12;
-}
-.flex-1-9 {
-  flex: 9;
-}
-.flex-1-0 {
-  flex: 0;
-}
-.flex-1-1 {
-  flex: 1;
-}
-.flex-1-2 {
-  flex: 2;
-}
-.flex-1-3 {
-  flex: 3;
-}
-.flex-1-4 {
-  flex: 4;
-}
-.flex-1-5 {
-  flex: 5;
-}
-.flex-1-6 {
-  flex: 6;
-}
-.flex-1-7 {
-  flex: 7;
-}
-.flex-1-8 {
-  flex: 8;
-}
-.flex-1-9 {
-  flex: 9;
-}
-.flex-1-10 {
-  flex: 10;
-}
-.flex-1-11 {
-  flex: 11;
-}
-.flex-1-12 {
-  flex: 12;
-}
-.flex-1-10 {
-  flex: 10;
-}
-.flex-1-0 {
-  flex: 0;
-}
-.flex-1-1 {
-  flex: 1;
-}
-.flex-1-2 {
-  flex: 2;
-}
-.flex-1-3 {
-  flex: 3;
-}
-.flex-1-4 {
-  flex: 4;
-}
-.flex-1-5 {
-  flex: 5;
-}
-.flex-1-6 {
-  flex: 6;
-}
-.flex-1-7 {
-  flex: 7;
-}
-.flex-1-8 {
-  flex: 8;
-}
-.flex-1-9 {
-  flex: 9;
-}
-.flex-1-10 {
-  flex: 10;
-}
-.flex-1-11 {
-  flex: 11;
-}
-.flex-1-12 {
-  flex: 12;
-}
-.flex-1-11 {
-  flex: 11;
-}
-.flex-1-0 {
-  flex: 0;
-}
-.flex-1-1 {
-  flex: 1;
-}
-.flex-1-2 {
-  flex: 2;
-}
-.flex-1-3 {
-  flex: 3;
-}
-.flex-1-4 {
-  flex: 4;
-}
-.flex-1-5 {
-  flex: 5;
-}
-.flex-1-6 {
-  flex: 6;
-}
-.flex-1-7 {
-  flex: 7;
-}
-.flex-1-8 {
-  flex: 8;
-}
-.flex-1-9 {
-  flex: 9;
-}
-.flex-1-10 {
-  flex: 10;
-}
-.flex-1-11 {
-  flex: 11;
-}
-.flex-1-12 {
-  flex: 12;
-}
-.flex-1-12 {
-  flex: 12;
-}
-.flex-1-0 {
-  flex: 0;
-}
-.flex-1-1 {
-  flex: 1;
-}
-.flex-1-2 {
-  flex: 2;
-}
-.flex-1-3 {
-  flex: 3;
-}
-.flex-1-4 {
-  flex: 4;
-}
-.flex-1-5 {
-  flex: 5;
-}
-.flex-1-6 {
-  flex: 6;
-}
-.flex-1-7 {
-  flex: 7;
-}
-.flex-1-8 {
-  flex: 8;
-}
-.flex-1-9 {
-  flex: 9;
-}
-.flex-1-10 {
-  flex: 10;
-}
-.flex-1-11 {
-  flex: 11;
-}
-.flex-1-12 {
-  flex: 12;
+  flex: 1 12;
 }
 .flex-2 {
   flex: 2;
 }
 .flex-2-0 {
-  flex: 0;
-}
-.flex-2-0 {
-  flex: 0;
+  flex: 2 0;
 }
 .flex-2-1 {
-  flex: 1;
+  flex: 2 1;
 }
 .flex-2-2 {
-  flex: 2;
+  flex: 2 2;
 }
 .flex-2-3 {
-  flex: 3;
+  flex: 2 3;
 }
 .flex-2-4 {
-  flex: 4;
+  flex: 2 4;
 }
 .flex-2-5 {
-  flex: 5;
+  flex: 2 5;
 }
 .flex-2-6 {
-  flex: 6;
+  flex: 2 6;
 }
 .flex-2-7 {
-  flex: 7;
+  flex: 2 7;
 }
 .flex-2-8 {
-  flex: 8;
+  flex: 2 8;
 }
 .flex-2-9 {
-  flex: 9;
+  flex: 2 9;
 }
 .flex-2-10 {
-  flex: 10;
+  flex: 2 10;
 }
 .flex-2-11 {
-  flex: 11;
+  flex: 2 11;
 }
 .flex-2-12 {
-  flex: 12;
-}
-.flex-2-1 {
-  flex: 1;
-}
-.flex-2-0 {
-  flex: 0;
-}
-.flex-2-1 {
-  flex: 1;
-}
-.flex-2-2 {
-  flex: 2;
-}
-.flex-2-3 {
-  flex: 3;
-}
-.flex-2-4 {
-  flex: 4;
-}
-.flex-2-5 {
-  flex: 5;
-}
-.flex-2-6 {
-  flex: 6;
-}
-.flex-2-7 {
-  flex: 7;
-}
-.flex-2-8 {
-  flex: 8;
-}
-.flex-2-9 {
-  flex: 9;
-}
-.flex-2-10 {
-  flex: 10;
-}
-.flex-2-11 {
-  flex: 11;
-}
-.flex-2-12 {
-  flex: 12;
-}
-.flex-2-2 {
-  flex: 2;
-}
-.flex-2-0 {
-  flex: 0;
-}
-.flex-2-1 {
-  flex: 1;
-}
-.flex-2-2 {
-  flex: 2;
-}
-.flex-2-3 {
-  flex: 3;
-}
-.flex-2-4 {
-  flex: 4;
-}
-.flex-2-5 {
-  flex: 5;
-}
-.flex-2-6 {
-  flex: 6;
-}
-.flex-2-7 {
-  flex: 7;
-}
-.flex-2-8 {
-  flex: 8;
-}
-.flex-2-9 {
-  flex: 9;
-}
-.flex-2-10 {
-  flex: 10;
-}
-.flex-2-11 {
-  flex: 11;
-}
-.flex-2-12 {
-  flex: 12;
-}
-.flex-2-3 {
-  flex: 3;
-}
-.flex-2-0 {
-  flex: 0;
-}
-.flex-2-1 {
-  flex: 1;
-}
-.flex-2-2 {
-  flex: 2;
-}
-.flex-2-3 {
-  flex: 3;
-}
-.flex-2-4 {
-  flex: 4;
-}
-.flex-2-5 {
-  flex: 5;
-}
-.flex-2-6 {
-  flex: 6;
-}
-.flex-2-7 {
-  flex: 7;
-}
-.flex-2-8 {
-  flex: 8;
-}
-.flex-2-9 {
-  flex: 9;
-}
-.flex-2-10 {
-  flex: 10;
-}
-.flex-2-11 {
-  flex: 11;
-}
-.flex-2-12 {
-  flex: 12;
-}
-.flex-2-4 {
-  flex: 4;
-}
-.flex-2-0 {
-  flex: 0;
-}
-.flex-2-1 {
-  flex: 1;
-}
-.flex-2-2 {
-  flex: 2;
-}
-.flex-2-3 {
-  flex: 3;
-}
-.flex-2-4 {
-  flex: 4;
-}
-.flex-2-5 {
-  flex: 5;
-}
-.flex-2-6 {
-  flex: 6;
-}
-.flex-2-7 {
-  flex: 7;
-}
-.flex-2-8 {
-  flex: 8;
-}
-.flex-2-9 {
-  flex: 9;
-}
-.flex-2-10 {
-  flex: 10;
-}
-.flex-2-11 {
-  flex: 11;
-}
-.flex-2-12 {
-  flex: 12;
-}
-.flex-2-5 {
-  flex: 5;
-}
-.flex-2-0 {
-  flex: 0;
-}
-.flex-2-1 {
-  flex: 1;
-}
-.flex-2-2 {
-  flex: 2;
-}
-.flex-2-3 {
-  flex: 3;
-}
-.flex-2-4 {
-  flex: 4;
-}
-.flex-2-5 {
-  flex: 5;
-}
-.flex-2-6 {
-  flex: 6;
-}
-.flex-2-7 {
-  flex: 7;
-}
-.flex-2-8 {
-  flex: 8;
-}
-.flex-2-9 {
-  flex: 9;
-}
-.flex-2-10 {
-  flex: 10;
-}
-.flex-2-11 {
-  flex: 11;
-}
-.flex-2-12 {
-  flex: 12;
-}
-.flex-2-6 {
-  flex: 6;
-}
-.flex-2-0 {
-  flex: 0;
-}
-.flex-2-1 {
-  flex: 1;
-}
-.flex-2-2 {
-  flex: 2;
-}
-.flex-2-3 {
-  flex: 3;
-}
-.flex-2-4 {
-  flex: 4;
-}
-.flex-2-5 {
-  flex: 5;
-}
-.flex-2-6 {
-  flex: 6;
-}
-.flex-2-7 {
-  flex: 7;
-}
-.flex-2-8 {
-  flex: 8;
-}
-.flex-2-9 {
-  flex: 9;
-}
-.flex-2-10 {
-  flex: 10;
-}
-.flex-2-11 {
-  flex: 11;
-}
-.flex-2-12 {
-  flex: 12;
-}
-.flex-2-7 {
-  flex: 7;
-}
-.flex-2-0 {
-  flex: 0;
-}
-.flex-2-1 {
-  flex: 1;
-}
-.flex-2-2 {
-  flex: 2;
-}
-.flex-2-3 {
-  flex: 3;
-}
-.flex-2-4 {
-  flex: 4;
-}
-.flex-2-5 {
-  flex: 5;
-}
-.flex-2-6 {
-  flex: 6;
-}
-.flex-2-7 {
-  flex: 7;
-}
-.flex-2-8 {
-  flex: 8;
-}
-.flex-2-9 {
-  flex: 9;
-}
-.flex-2-10 {
-  flex: 10;
-}
-.flex-2-11 {
-  flex: 11;
-}
-.flex-2-12 {
-  flex: 12;
-}
-.flex-2-8 {
-  flex: 8;
-}
-.flex-2-0 {
-  flex: 0;
-}
-.flex-2-1 {
-  flex: 1;
-}
-.flex-2-2 {
-  flex: 2;
-}
-.flex-2-3 {
-  flex: 3;
-}
-.flex-2-4 {
-  flex: 4;
-}
-.flex-2-5 {
-  flex: 5;
-}
-.flex-2-6 {
-  flex: 6;
-}
-.flex-2-7 {
-  flex: 7;
-}
-.flex-2-8 {
-  flex: 8;
-}
-.flex-2-9 {
-  flex: 9;
-}
-.flex-2-10 {
-  flex: 10;
-}
-.flex-2-11 {
-  flex: 11;
-}
-.flex-2-12 {
-  flex: 12;
-}
-.flex-2-9 {
-  flex: 9;
-}
-.flex-2-0 {
-  flex: 0;
-}
-.flex-2-1 {
-  flex: 1;
-}
-.flex-2-2 {
-  flex: 2;
-}
-.flex-2-3 {
-  flex: 3;
-}
-.flex-2-4 {
-  flex: 4;
-}
-.flex-2-5 {
-  flex: 5;
-}
-.flex-2-6 {
-  flex: 6;
-}
-.flex-2-7 {
-  flex: 7;
-}
-.flex-2-8 {
-  flex: 8;
-}
-.flex-2-9 {
-  flex: 9;
-}
-.flex-2-10 {
-  flex: 10;
-}
-.flex-2-11 {
-  flex: 11;
-}
-.flex-2-12 {
-  flex: 12;
-}
-.flex-2-10 {
-  flex: 10;
-}
-.flex-2-0 {
-  flex: 0;
-}
-.flex-2-1 {
-  flex: 1;
-}
-.flex-2-2 {
-  flex: 2;
-}
-.flex-2-3 {
-  flex: 3;
-}
-.flex-2-4 {
-  flex: 4;
-}
-.flex-2-5 {
-  flex: 5;
-}
-.flex-2-6 {
-  flex: 6;
-}
-.flex-2-7 {
-  flex: 7;
-}
-.flex-2-8 {
-  flex: 8;
-}
-.flex-2-9 {
-  flex: 9;
-}
-.flex-2-10 {
-  flex: 10;
-}
-.flex-2-11 {
-  flex: 11;
-}
-.flex-2-12 {
-  flex: 12;
-}
-.flex-2-11 {
-  flex: 11;
-}
-.flex-2-0 {
-  flex: 0;
-}
-.flex-2-1 {
-  flex: 1;
-}
-.flex-2-2 {
-  flex: 2;
-}
-.flex-2-3 {
-  flex: 3;
-}
-.flex-2-4 {
-  flex: 4;
-}
-.flex-2-5 {
-  flex: 5;
-}
-.flex-2-6 {
-  flex: 6;
-}
-.flex-2-7 {
-  flex: 7;
-}
-.flex-2-8 {
-  flex: 8;
-}
-.flex-2-9 {
-  flex: 9;
-}
-.flex-2-10 {
-  flex: 10;
-}
-.flex-2-11 {
-  flex: 11;
-}
-.flex-2-12 {
-  flex: 12;
-}
-.flex-2-12 {
-  flex: 12;
-}
-.flex-2-0 {
-  flex: 0;
-}
-.flex-2-1 {
-  flex: 1;
-}
-.flex-2-2 {
-  flex: 2;
-}
-.flex-2-3 {
-  flex: 3;
-}
-.flex-2-4 {
-  flex: 4;
-}
-.flex-2-5 {
-  flex: 5;
-}
-.flex-2-6 {
-  flex: 6;
-}
-.flex-2-7 {
-  flex: 7;
-}
-.flex-2-8 {
-  flex: 8;
-}
-.flex-2-9 {
-  flex: 9;
-}
-.flex-2-10 {
-  flex: 10;
-}
-.flex-2-11 {
-  flex: 11;
-}
-.flex-2-12 {
-  flex: 12;
+  flex: 2 12;
 }
 .flex-3 {
   flex: 3;
 }
 .flex-3-0 {
-  flex: 0;
-}
-.flex-3-0 {
-  flex: 0;
+  flex: 3 0;
 }
 .flex-3-1 {
-  flex: 1;
+  flex: 3 1;
 }
 .flex-3-2 {
-  flex: 2;
+  flex: 3 2;
 }
 .flex-3-3 {
-  flex: 3;
+  flex: 3 3;
 }
 .flex-3-4 {
-  flex: 4;
+  flex: 3 4;
 }
 .flex-3-5 {
-  flex: 5;
+  flex: 3 5;
 }
 .flex-3-6 {
-  flex: 6;
+  flex: 3 6;
 }
 .flex-3-7 {
-  flex: 7;
+  flex: 3 7;
 }
 .flex-3-8 {
-  flex: 8;
+  flex: 3 8;
 }
 .flex-3-9 {
-  flex: 9;
+  flex: 3 9;
 }
 .flex-3-10 {
-  flex: 10;
+  flex: 3 10;
 }
 .flex-3-11 {
-  flex: 11;
+  flex: 3 11;
 }
 .flex-3-12 {
-  flex: 12;
-}
-.flex-3-1 {
-  flex: 1;
-}
-.flex-3-0 {
-  flex: 0;
-}
-.flex-3-1 {
-  flex: 1;
-}
-.flex-3-2 {
-  flex: 2;
-}
-.flex-3-3 {
-  flex: 3;
-}
-.flex-3-4 {
-  flex: 4;
-}
-.flex-3-5 {
-  flex: 5;
-}
-.flex-3-6 {
-  flex: 6;
-}
-.flex-3-7 {
-  flex: 7;
-}
-.flex-3-8 {
-  flex: 8;
-}
-.flex-3-9 {
-  flex: 9;
-}
-.flex-3-10 {
-  flex: 10;
-}
-.flex-3-11 {
-  flex: 11;
-}
-.flex-3-12 {
-  flex: 12;
-}
-.flex-3-2 {
-  flex: 2;
-}
-.flex-3-0 {
-  flex: 0;
-}
-.flex-3-1 {
-  flex: 1;
-}
-.flex-3-2 {
-  flex: 2;
-}
-.flex-3-3 {
-  flex: 3;
-}
-.flex-3-4 {
-  flex: 4;
-}
-.flex-3-5 {
-  flex: 5;
-}
-.flex-3-6 {
-  flex: 6;
-}
-.flex-3-7 {
-  flex: 7;
-}
-.flex-3-8 {
-  flex: 8;
-}
-.flex-3-9 {
-  flex: 9;
-}
-.flex-3-10 {
-  flex: 10;
-}
-.flex-3-11 {
-  flex: 11;
-}
-.flex-3-12 {
-  flex: 12;
-}
-.flex-3-3 {
-  flex: 3;
-}
-.flex-3-0 {
-  flex: 0;
-}
-.flex-3-1 {
-  flex: 1;
-}
-.flex-3-2 {
-  flex: 2;
-}
-.flex-3-3 {
-  flex: 3;
-}
-.flex-3-4 {
-  flex: 4;
-}
-.flex-3-5 {
-  flex: 5;
-}
-.flex-3-6 {
-  flex: 6;
-}
-.flex-3-7 {
-  flex: 7;
-}
-.flex-3-8 {
-  flex: 8;
-}
-.flex-3-9 {
-  flex: 9;
-}
-.flex-3-10 {
-  flex: 10;
-}
-.flex-3-11 {
-  flex: 11;
-}
-.flex-3-12 {
-  flex: 12;
-}
-.flex-3-4 {
-  flex: 4;
-}
-.flex-3-0 {
-  flex: 0;
-}
-.flex-3-1 {
-  flex: 1;
-}
-.flex-3-2 {
-  flex: 2;
-}
-.flex-3-3 {
-  flex: 3;
-}
-.flex-3-4 {
-  flex: 4;
-}
-.flex-3-5 {
-  flex: 5;
-}
-.flex-3-6 {
-  flex: 6;
-}
-.flex-3-7 {
-  flex: 7;
-}
-.flex-3-8 {
-  flex: 8;
-}
-.flex-3-9 {
-  flex: 9;
-}
-.flex-3-10 {
-  flex: 10;
-}
-.flex-3-11 {
-  flex: 11;
-}
-.flex-3-12 {
-  flex: 12;
-}
-.flex-3-5 {
-  flex: 5;
-}
-.flex-3-0 {
-  flex: 0;
-}
-.flex-3-1 {
-  flex: 1;
-}
-.flex-3-2 {
-  flex: 2;
-}
-.flex-3-3 {
-  flex: 3;
-}
-.flex-3-4 {
-  flex: 4;
-}
-.flex-3-5 {
-  flex: 5;
-}
-.flex-3-6 {
-  flex: 6;
-}
-.flex-3-7 {
-  flex: 7;
-}
-.flex-3-8 {
-  flex: 8;
-}
-.flex-3-9 {
-  flex: 9;
-}
-.flex-3-10 {
-  flex: 10;
-}
-.flex-3-11 {
-  flex: 11;
-}
-.flex-3-12 {
-  flex: 12;
-}
-.flex-3-6 {
-  flex: 6;
-}
-.flex-3-0 {
-  flex: 0;
-}
-.flex-3-1 {
-  flex: 1;
-}
-.flex-3-2 {
-  flex: 2;
-}
-.flex-3-3 {
-  flex: 3;
-}
-.flex-3-4 {
-  flex: 4;
-}
-.flex-3-5 {
-  flex: 5;
-}
-.flex-3-6 {
-  flex: 6;
-}
-.flex-3-7 {
-  flex: 7;
-}
-.flex-3-8 {
-  flex: 8;
-}
-.flex-3-9 {
-  flex: 9;
-}
-.flex-3-10 {
-  flex: 10;
-}
-.flex-3-11 {
-  flex: 11;
-}
-.flex-3-12 {
-  flex: 12;
-}
-.flex-3-7 {
-  flex: 7;
-}
-.flex-3-0 {
-  flex: 0;
-}
-.flex-3-1 {
-  flex: 1;
-}
-.flex-3-2 {
-  flex: 2;
-}
-.flex-3-3 {
-  flex: 3;
-}
-.flex-3-4 {
-  flex: 4;
-}
-.flex-3-5 {
-  flex: 5;
-}
-.flex-3-6 {
-  flex: 6;
-}
-.flex-3-7 {
-  flex: 7;
-}
-.flex-3-8 {
-  flex: 8;
-}
-.flex-3-9 {
-  flex: 9;
-}
-.flex-3-10 {
-  flex: 10;
-}
-.flex-3-11 {
-  flex: 11;
-}
-.flex-3-12 {
-  flex: 12;
-}
-.flex-3-8 {
-  flex: 8;
-}
-.flex-3-0 {
-  flex: 0;
-}
-.flex-3-1 {
-  flex: 1;
-}
-.flex-3-2 {
-  flex: 2;
-}
-.flex-3-3 {
-  flex: 3;
-}
-.flex-3-4 {
-  flex: 4;
-}
-.flex-3-5 {
-  flex: 5;
-}
-.flex-3-6 {
-  flex: 6;
-}
-.flex-3-7 {
-  flex: 7;
-}
-.flex-3-8 {
-  flex: 8;
-}
-.flex-3-9 {
-  flex: 9;
-}
-.flex-3-10 {
-  flex: 10;
-}
-.flex-3-11 {
-  flex: 11;
-}
-.flex-3-12 {
-  flex: 12;
-}
-.flex-3-9 {
-  flex: 9;
-}
-.flex-3-0 {
-  flex: 0;
-}
-.flex-3-1 {
-  flex: 1;
-}
-.flex-3-2 {
-  flex: 2;
-}
-.flex-3-3 {
-  flex: 3;
-}
-.flex-3-4 {
-  flex: 4;
-}
-.flex-3-5 {
-  flex: 5;
-}
-.flex-3-6 {
-  flex: 6;
-}
-.flex-3-7 {
-  flex: 7;
-}
-.flex-3-8 {
-  flex: 8;
-}
-.flex-3-9 {
-  flex: 9;
-}
-.flex-3-10 {
-  flex: 10;
-}
-.flex-3-11 {
-  flex: 11;
-}
-.flex-3-12 {
-  flex: 12;
-}
-.flex-3-10 {
-  flex: 10;
-}
-.flex-3-0 {
-  flex: 0;
-}
-.flex-3-1 {
-  flex: 1;
-}
-.flex-3-2 {
-  flex: 2;
-}
-.flex-3-3 {
-  flex: 3;
-}
-.flex-3-4 {
-  flex: 4;
-}
-.flex-3-5 {
-  flex: 5;
-}
-.flex-3-6 {
-  flex: 6;
-}
-.flex-3-7 {
-  flex: 7;
-}
-.flex-3-8 {
-  flex: 8;
-}
-.flex-3-9 {
-  flex: 9;
-}
-.flex-3-10 {
-  flex: 10;
-}
-.flex-3-11 {
-  flex: 11;
-}
-.flex-3-12 {
-  flex: 12;
-}
-.flex-3-11 {
-  flex: 11;
-}
-.flex-3-0 {
-  flex: 0;
-}
-.flex-3-1 {
-  flex: 1;
-}
-.flex-3-2 {
-  flex: 2;
-}
-.flex-3-3 {
-  flex: 3;
-}
-.flex-3-4 {
-  flex: 4;
-}
-.flex-3-5 {
-  flex: 5;
-}
-.flex-3-6 {
-  flex: 6;
-}
-.flex-3-7 {
-  flex: 7;
-}
-.flex-3-8 {
-  flex: 8;
-}
-.flex-3-9 {
-  flex: 9;
-}
-.flex-3-10 {
-  flex: 10;
-}
-.flex-3-11 {
-  flex: 11;
-}
-.flex-3-12 {
-  flex: 12;
-}
-.flex-3-12 {
-  flex: 12;
-}
-.flex-3-0 {
-  flex: 0;
-}
-.flex-3-1 {
-  flex: 1;
-}
-.flex-3-2 {
-  flex: 2;
-}
-.flex-3-3 {
-  flex: 3;
-}
-.flex-3-4 {
-  flex: 4;
-}
-.flex-3-5 {
-  flex: 5;
-}
-.flex-3-6 {
-  flex: 6;
-}
-.flex-3-7 {
-  flex: 7;
-}
-.flex-3-8 {
-  flex: 8;
-}
-.flex-3-9 {
-  flex: 9;
-}
-.flex-3-10 {
-  flex: 10;
-}
-.flex-3-11 {
-  flex: 11;
-}
-.flex-3-12 {
-  flex: 12;
+  flex: 3 12;
 }
 .flex-4 {
   flex: 4;
 }
 .flex-4-0 {
-  flex: 0;
-}
-.flex-4-0 {
-  flex: 0;
+  flex: 4 0;
 }
 .flex-4-1 {
-  flex: 1;
+  flex: 4 1;
 }
 .flex-4-2 {
-  flex: 2;
+  flex: 4 2;
 }
 .flex-4-3 {
-  flex: 3;
+  flex: 4 3;
 }
 .flex-4-4 {
-  flex: 4;
+  flex: 4 4;
 }
 .flex-4-5 {
-  flex: 5;
+  flex: 4 5;
 }
 .flex-4-6 {
-  flex: 6;
+  flex: 4 6;
 }
 .flex-4-7 {
-  flex: 7;
+  flex: 4 7;
 }
 .flex-4-8 {
-  flex: 8;
+  flex: 4 8;
 }
 .flex-4-9 {
-  flex: 9;
+  flex: 4 9;
 }
 .flex-4-10 {
-  flex: 10;
+  flex: 4 10;
 }
 .flex-4-11 {
-  flex: 11;
+  flex: 4 11;
 }
 .flex-4-12 {
-  flex: 12;
-}
-.flex-4-1 {
-  flex: 1;
-}
-.flex-4-0 {
-  flex: 0;
-}
-.flex-4-1 {
-  flex: 1;
-}
-.flex-4-2 {
-  flex: 2;
-}
-.flex-4-3 {
-  flex: 3;
-}
-.flex-4-4 {
-  flex: 4;
-}
-.flex-4-5 {
-  flex: 5;
-}
-.flex-4-6 {
-  flex: 6;
-}
-.flex-4-7 {
-  flex: 7;
-}
-.flex-4-8 {
-  flex: 8;
-}
-.flex-4-9 {
-  flex: 9;
-}
-.flex-4-10 {
-  flex: 10;
-}
-.flex-4-11 {
-  flex: 11;
-}
-.flex-4-12 {
-  flex: 12;
-}
-.flex-4-2 {
-  flex: 2;
-}
-.flex-4-0 {
-  flex: 0;
-}
-.flex-4-1 {
-  flex: 1;
-}
-.flex-4-2 {
-  flex: 2;
-}
-.flex-4-3 {
-  flex: 3;
-}
-.flex-4-4 {
-  flex: 4;
-}
-.flex-4-5 {
-  flex: 5;
-}
-.flex-4-6 {
-  flex: 6;
-}
-.flex-4-7 {
-  flex: 7;
-}
-.flex-4-8 {
-  flex: 8;
-}
-.flex-4-9 {
-  flex: 9;
-}
-.flex-4-10 {
-  flex: 10;
-}
-.flex-4-11 {
-  flex: 11;
-}
-.flex-4-12 {
-  flex: 12;
-}
-.flex-4-3 {
-  flex: 3;
-}
-.flex-4-0 {
-  flex: 0;
-}
-.flex-4-1 {
-  flex: 1;
-}
-.flex-4-2 {
-  flex: 2;
-}
-.flex-4-3 {
-  flex: 3;
-}
-.flex-4-4 {
-  flex: 4;
-}
-.flex-4-5 {
-  flex: 5;
-}
-.flex-4-6 {
-  flex: 6;
-}
-.flex-4-7 {
-  flex: 7;
-}
-.flex-4-8 {
-  flex: 8;
-}
-.flex-4-9 {
-  flex: 9;
-}
-.flex-4-10 {
-  flex: 10;
-}
-.flex-4-11 {
-  flex: 11;
-}
-.flex-4-12 {
-  flex: 12;
-}
-.flex-4-4 {
-  flex: 4;
-}
-.flex-4-0 {
-  flex: 0;
-}
-.flex-4-1 {
-  flex: 1;
-}
-.flex-4-2 {
-  flex: 2;
-}
-.flex-4-3 {
-  flex: 3;
-}
-.flex-4-4 {
-  flex: 4;
-}
-.flex-4-5 {
-  flex: 5;
-}
-.flex-4-6 {
-  flex: 6;
-}
-.flex-4-7 {
-  flex: 7;
-}
-.flex-4-8 {
-  flex: 8;
-}
-.flex-4-9 {
-  flex: 9;
-}
-.flex-4-10 {
-  flex: 10;
-}
-.flex-4-11 {
-  flex: 11;
-}
-.flex-4-12 {
-  flex: 12;
-}
-.flex-4-5 {
-  flex: 5;
-}
-.flex-4-0 {
-  flex: 0;
-}
-.flex-4-1 {
-  flex: 1;
-}
-.flex-4-2 {
-  flex: 2;
-}
-.flex-4-3 {
-  flex: 3;
-}
-.flex-4-4 {
-  flex: 4;
-}
-.flex-4-5 {
-  flex: 5;
-}
-.flex-4-6 {
-  flex: 6;
-}
-.flex-4-7 {
-  flex: 7;
-}
-.flex-4-8 {
-  flex: 8;
-}
-.flex-4-9 {
-  flex: 9;
-}
-.flex-4-10 {
-  flex: 10;
-}
-.flex-4-11 {
-  flex: 11;
-}
-.flex-4-12 {
-  flex: 12;
-}
-.flex-4-6 {
-  flex: 6;
-}
-.flex-4-0 {
-  flex: 0;
-}
-.flex-4-1 {
-  flex: 1;
-}
-.flex-4-2 {
-  flex: 2;
-}
-.flex-4-3 {
-  flex: 3;
-}
-.flex-4-4 {
-  flex: 4;
-}
-.flex-4-5 {
-  flex: 5;
-}
-.flex-4-6 {
-  flex: 6;
-}
-.flex-4-7 {
-  flex: 7;
-}
-.flex-4-8 {
-  flex: 8;
-}
-.flex-4-9 {
-  flex: 9;
-}
-.flex-4-10 {
-  flex: 10;
-}
-.flex-4-11 {
-  flex: 11;
-}
-.flex-4-12 {
-  flex: 12;
-}
-.flex-4-7 {
-  flex: 7;
-}
-.flex-4-0 {
-  flex: 0;
-}
-.flex-4-1 {
-  flex: 1;
-}
-.flex-4-2 {
-  flex: 2;
-}
-.flex-4-3 {
-  flex: 3;
-}
-.flex-4-4 {
-  flex: 4;
-}
-.flex-4-5 {
-  flex: 5;
-}
-.flex-4-6 {
-  flex: 6;
-}
-.flex-4-7 {
-  flex: 7;
-}
-.flex-4-8 {
-  flex: 8;
-}
-.flex-4-9 {
-  flex: 9;
-}
-.flex-4-10 {
-  flex: 10;
-}
-.flex-4-11 {
-  flex: 11;
-}
-.flex-4-12 {
-  flex: 12;
-}
-.flex-4-8 {
-  flex: 8;
-}
-.flex-4-0 {
-  flex: 0;
-}
-.flex-4-1 {
-  flex: 1;
-}
-.flex-4-2 {
-  flex: 2;
-}
-.flex-4-3 {
-  flex: 3;
-}
-.flex-4-4 {
-  flex: 4;
-}
-.flex-4-5 {
-  flex: 5;
-}
-.flex-4-6 {
-  flex: 6;
-}
-.flex-4-7 {
-  flex: 7;
-}
-.flex-4-8 {
-  flex: 8;
-}
-.flex-4-9 {
-  flex: 9;
-}
-.flex-4-10 {
-  flex: 10;
-}
-.flex-4-11 {
-  flex: 11;
-}
-.flex-4-12 {
-  flex: 12;
-}
-.flex-4-9 {
-  flex: 9;
-}
-.flex-4-0 {
-  flex: 0;
-}
-.flex-4-1 {
-  flex: 1;
-}
-.flex-4-2 {
-  flex: 2;
-}
-.flex-4-3 {
-  flex: 3;
-}
-.flex-4-4 {
-  flex: 4;
-}
-.flex-4-5 {
-  flex: 5;
-}
-.flex-4-6 {
-  flex: 6;
-}
-.flex-4-7 {
-  flex: 7;
-}
-.flex-4-8 {
-  flex: 8;
-}
-.flex-4-9 {
-  flex: 9;
-}
-.flex-4-10 {
-  flex: 10;
-}
-.flex-4-11 {
-  flex: 11;
-}
-.flex-4-12 {
-  flex: 12;
-}
-.flex-4-10 {
-  flex: 10;
-}
-.flex-4-0 {
-  flex: 0;
-}
-.flex-4-1 {
-  flex: 1;
-}
-.flex-4-2 {
-  flex: 2;
-}
-.flex-4-3 {
-  flex: 3;
-}
-.flex-4-4 {
-  flex: 4;
-}
-.flex-4-5 {
-  flex: 5;
-}
-.flex-4-6 {
-  flex: 6;
-}
-.flex-4-7 {
-  flex: 7;
-}
-.flex-4-8 {
-  flex: 8;
-}
-.flex-4-9 {
-  flex: 9;
-}
-.flex-4-10 {
-  flex: 10;
-}
-.flex-4-11 {
-  flex: 11;
-}
-.flex-4-12 {
-  flex: 12;
-}
-.flex-4-11 {
-  flex: 11;
-}
-.flex-4-0 {
-  flex: 0;
-}
-.flex-4-1 {
-  flex: 1;
-}
-.flex-4-2 {
-  flex: 2;
-}
-.flex-4-3 {
-  flex: 3;
-}
-.flex-4-4 {
-  flex: 4;
-}
-.flex-4-5 {
-  flex: 5;
-}
-.flex-4-6 {
-  flex: 6;
-}
-.flex-4-7 {
-  flex: 7;
-}
-.flex-4-8 {
-  flex: 8;
-}
-.flex-4-9 {
-  flex: 9;
-}
-.flex-4-10 {
-  flex: 10;
-}
-.flex-4-11 {
-  flex: 11;
-}
-.flex-4-12 {
-  flex: 12;
-}
-.flex-4-12 {
-  flex: 12;
-}
-.flex-4-0 {
-  flex: 0;
-}
-.flex-4-1 {
-  flex: 1;
-}
-.flex-4-2 {
-  flex: 2;
-}
-.flex-4-3 {
-  flex: 3;
-}
-.flex-4-4 {
-  flex: 4;
-}
-.flex-4-5 {
-  flex: 5;
-}
-.flex-4-6 {
-  flex: 6;
-}
-.flex-4-7 {
-  flex: 7;
-}
-.flex-4-8 {
-  flex: 8;
-}
-.flex-4-9 {
-  flex: 9;
-}
-.flex-4-10 {
-  flex: 10;
-}
-.flex-4-11 {
-  flex: 11;
-}
-.flex-4-12 {
-  flex: 12;
+  flex: 4 12;
 }
 .flex-5 {
   flex: 5;
 }
 .flex-5-0 {
-  flex: 0;
-}
-.flex-5-0 {
-  flex: 0;
+  flex: 5 0;
 }
 .flex-5-1 {
-  flex: 1;
+  flex: 5 1;
 }
 .flex-5-2 {
-  flex: 2;
+  flex: 5 2;
 }
 .flex-5-3 {
-  flex: 3;
+  flex: 5 3;
 }
 .flex-5-4 {
-  flex: 4;
+  flex: 5 4;
 }
 .flex-5-5 {
-  flex: 5;
+  flex: 5 5;
 }
 .flex-5-6 {
-  flex: 6;
+  flex: 5 6;
 }
 .flex-5-7 {
-  flex: 7;
+  flex: 5 7;
 }
 .flex-5-8 {
-  flex: 8;
+  flex: 5 8;
 }
 .flex-5-9 {
-  flex: 9;
+  flex: 5 9;
 }
 .flex-5-10 {
-  flex: 10;
+  flex: 5 10;
 }
 .flex-5-11 {
-  flex: 11;
+  flex: 5 11;
 }
 .flex-5-12 {
-  flex: 12;
-}
-.flex-5-1 {
-  flex: 1;
-}
-.flex-5-0 {
-  flex: 0;
-}
-.flex-5-1 {
-  flex: 1;
-}
-.flex-5-2 {
-  flex: 2;
-}
-.flex-5-3 {
-  flex: 3;
-}
-.flex-5-4 {
-  flex: 4;
-}
-.flex-5-5 {
-  flex: 5;
-}
-.flex-5-6 {
-  flex: 6;
-}
-.flex-5-7 {
-  flex: 7;
-}
-.flex-5-8 {
-  flex: 8;
-}
-.flex-5-9 {
-  flex: 9;
-}
-.flex-5-10 {
-  flex: 10;
-}
-.flex-5-11 {
-  flex: 11;
-}
-.flex-5-12 {
-  flex: 12;
-}
-.flex-5-2 {
-  flex: 2;
-}
-.flex-5-0 {
-  flex: 0;
-}
-.flex-5-1 {
-  flex: 1;
-}
-.flex-5-2 {
-  flex: 2;
-}
-.flex-5-3 {
-  flex: 3;
-}
-.flex-5-4 {
-  flex: 4;
-}
-.flex-5-5 {
-  flex: 5;
-}
-.flex-5-6 {
-  flex: 6;
-}
-.flex-5-7 {
-  flex: 7;
-}
-.flex-5-8 {
-  flex: 8;
-}
-.flex-5-9 {
-  flex: 9;
-}
-.flex-5-10 {
-  flex: 10;
-}
-.flex-5-11 {
-  flex: 11;
-}
-.flex-5-12 {
-  flex: 12;
-}
-.flex-5-3 {
-  flex: 3;
-}
-.flex-5-0 {
-  flex: 0;
-}
-.flex-5-1 {
-  flex: 1;
-}
-.flex-5-2 {
-  flex: 2;
-}
-.flex-5-3 {
-  flex: 3;
-}
-.flex-5-4 {
-  flex: 4;
-}
-.flex-5-5 {
-  flex: 5;
-}
-.flex-5-6 {
-  flex: 6;
-}
-.flex-5-7 {
-  flex: 7;
-}
-.flex-5-8 {
-  flex: 8;
-}
-.flex-5-9 {
-  flex: 9;
-}
-.flex-5-10 {
-  flex: 10;
-}
-.flex-5-11 {
-  flex: 11;
-}
-.flex-5-12 {
-  flex: 12;
-}
-.flex-5-4 {
-  flex: 4;
-}
-.flex-5-0 {
-  flex: 0;
-}
-.flex-5-1 {
-  flex: 1;
-}
-.flex-5-2 {
-  flex: 2;
-}
-.flex-5-3 {
-  flex: 3;
-}
-.flex-5-4 {
-  flex: 4;
-}
-.flex-5-5 {
-  flex: 5;
-}
-.flex-5-6 {
-  flex: 6;
-}
-.flex-5-7 {
-  flex: 7;
-}
-.flex-5-8 {
-  flex: 8;
-}
-.flex-5-9 {
-  flex: 9;
-}
-.flex-5-10 {
-  flex: 10;
-}
-.flex-5-11 {
-  flex: 11;
-}
-.flex-5-12 {
-  flex: 12;
-}
-.flex-5-5 {
-  flex: 5;
-}
-.flex-5-0 {
-  flex: 0;
-}
-.flex-5-1 {
-  flex: 1;
-}
-.flex-5-2 {
-  flex: 2;
-}
-.flex-5-3 {
-  flex: 3;
-}
-.flex-5-4 {
-  flex: 4;
-}
-.flex-5-5 {
-  flex: 5;
-}
-.flex-5-6 {
-  flex: 6;
-}
-.flex-5-7 {
-  flex: 7;
-}
-.flex-5-8 {
-  flex: 8;
-}
-.flex-5-9 {
-  flex: 9;
-}
-.flex-5-10 {
-  flex: 10;
-}
-.flex-5-11 {
-  flex: 11;
-}
-.flex-5-12 {
-  flex: 12;
-}
-.flex-5-6 {
-  flex: 6;
-}
-.flex-5-0 {
-  flex: 0;
-}
-.flex-5-1 {
-  flex: 1;
-}
-.flex-5-2 {
-  flex: 2;
-}
-.flex-5-3 {
-  flex: 3;
-}
-.flex-5-4 {
-  flex: 4;
-}
-.flex-5-5 {
-  flex: 5;
-}
-.flex-5-6 {
-  flex: 6;
-}
-.flex-5-7 {
-  flex: 7;
-}
-.flex-5-8 {
-  flex: 8;
-}
-.flex-5-9 {
-  flex: 9;
-}
-.flex-5-10 {
-  flex: 10;
-}
-.flex-5-11 {
-  flex: 11;
-}
-.flex-5-12 {
-  flex: 12;
-}
-.flex-5-7 {
-  flex: 7;
-}
-.flex-5-0 {
-  flex: 0;
-}
-.flex-5-1 {
-  flex: 1;
-}
-.flex-5-2 {
-  flex: 2;
-}
-.flex-5-3 {
-  flex: 3;
-}
-.flex-5-4 {
-  flex: 4;
-}
-.flex-5-5 {
-  flex: 5;
-}
-.flex-5-6 {
-  flex: 6;
-}
-.flex-5-7 {
-  flex: 7;
-}
-.flex-5-8 {
-  flex: 8;
-}
-.flex-5-9 {
-  flex: 9;
-}
-.flex-5-10 {
-  flex: 10;
-}
-.flex-5-11 {
-  flex: 11;
-}
-.flex-5-12 {
-  flex: 12;
-}
-.flex-5-8 {
-  flex: 8;
-}
-.flex-5-0 {
-  flex: 0;
-}
-.flex-5-1 {
-  flex: 1;
-}
-.flex-5-2 {
-  flex: 2;
-}
-.flex-5-3 {
-  flex: 3;
-}
-.flex-5-4 {
-  flex: 4;
-}
-.flex-5-5 {
-  flex: 5;
-}
-.flex-5-6 {
-  flex: 6;
-}
-.flex-5-7 {
-  flex: 7;
-}
-.flex-5-8 {
-  flex: 8;
-}
-.flex-5-9 {
-  flex: 9;
-}
-.flex-5-10 {
-  flex: 10;
-}
-.flex-5-11 {
-  flex: 11;
-}
-.flex-5-12 {
-  flex: 12;
-}
-.flex-5-9 {
-  flex: 9;
-}
-.flex-5-0 {
-  flex: 0;
-}
-.flex-5-1 {
-  flex: 1;
-}
-.flex-5-2 {
-  flex: 2;
-}
-.flex-5-3 {
-  flex: 3;
-}
-.flex-5-4 {
-  flex: 4;
-}
-.flex-5-5 {
-  flex: 5;
-}
-.flex-5-6 {
-  flex: 6;
-}
-.flex-5-7 {
-  flex: 7;
-}
-.flex-5-8 {
-  flex: 8;
-}
-.flex-5-9 {
-  flex: 9;
-}
-.flex-5-10 {
-  flex: 10;
-}
-.flex-5-11 {
-  flex: 11;
-}
-.flex-5-12 {
-  flex: 12;
-}
-.flex-5-10 {
-  flex: 10;
-}
-.flex-5-0 {
-  flex: 0;
-}
-.flex-5-1 {
-  flex: 1;
-}
-.flex-5-2 {
-  flex: 2;
-}
-.flex-5-3 {
-  flex: 3;
-}
-.flex-5-4 {
-  flex: 4;
-}
-.flex-5-5 {
-  flex: 5;
-}
-.flex-5-6 {
-  flex: 6;
-}
-.flex-5-7 {
-  flex: 7;
-}
-.flex-5-8 {
-  flex: 8;
-}
-.flex-5-9 {
-  flex: 9;
-}
-.flex-5-10 {
-  flex: 10;
-}
-.flex-5-11 {
-  flex: 11;
-}
-.flex-5-12 {
-  flex: 12;
-}
-.flex-5-11 {
-  flex: 11;
-}
-.flex-5-0 {
-  flex: 0;
-}
-.flex-5-1 {
-  flex: 1;
-}
-.flex-5-2 {
-  flex: 2;
-}
-.flex-5-3 {
-  flex: 3;
-}
-.flex-5-4 {
-  flex: 4;
-}
-.flex-5-5 {
-  flex: 5;
-}
-.flex-5-6 {
-  flex: 6;
-}
-.flex-5-7 {
-  flex: 7;
-}
-.flex-5-8 {
-  flex: 8;
-}
-.flex-5-9 {
-  flex: 9;
-}
-.flex-5-10 {
-  flex: 10;
-}
-.flex-5-11 {
-  flex: 11;
-}
-.flex-5-12 {
-  flex: 12;
-}
-.flex-5-12 {
-  flex: 12;
-}
-.flex-5-0 {
-  flex: 0;
-}
-.flex-5-1 {
-  flex: 1;
-}
-.flex-5-2 {
-  flex: 2;
-}
-.flex-5-3 {
-  flex: 3;
-}
-.flex-5-4 {
-  flex: 4;
-}
-.flex-5-5 {
-  flex: 5;
-}
-.flex-5-6 {
-  flex: 6;
-}
-.flex-5-7 {
-  flex: 7;
-}
-.flex-5-8 {
-  flex: 8;
-}
-.flex-5-9 {
-  flex: 9;
-}
-.flex-5-10 {
-  flex: 10;
-}
-.flex-5-11 {
-  flex: 11;
-}
-.flex-5-12 {
-  flex: 12;
+  flex: 5 12;
 }
 .flex-6 {
   flex: 6;
 }
 .flex-6-0 {
-  flex: 0;
-}
-.flex-6-0 {
-  flex: 0;
+  flex: 6 0;
 }
 .flex-6-1 {
-  flex: 1;
+  flex: 6 1;
 }
 .flex-6-2 {
-  flex: 2;
+  flex: 6 2;
 }
 .flex-6-3 {
-  flex: 3;
+  flex: 6 3;
 }
 .flex-6-4 {
-  flex: 4;
+  flex: 6 4;
 }
 .flex-6-5 {
-  flex: 5;
+  flex: 6 5;
 }
 .flex-6-6 {
-  flex: 6;
+  flex: 6 6;
 }
 .flex-6-7 {
-  flex: 7;
+  flex: 6 7;
 }
 .flex-6-8 {
-  flex: 8;
+  flex: 6 8;
 }
 .flex-6-9 {
-  flex: 9;
+  flex: 6 9;
 }
 .flex-6-10 {
-  flex: 10;
+  flex: 6 10;
 }
 .flex-6-11 {
-  flex: 11;
+  flex: 6 11;
 }
 .flex-6-12 {
-  flex: 12;
-}
-.flex-6-1 {
-  flex: 1;
-}
-.flex-6-0 {
-  flex: 0;
-}
-.flex-6-1 {
-  flex: 1;
-}
-.flex-6-2 {
-  flex: 2;
-}
-.flex-6-3 {
-  flex: 3;
-}
-.flex-6-4 {
-  flex: 4;
-}
-.flex-6-5 {
-  flex: 5;
-}
-.flex-6-6 {
-  flex: 6;
-}
-.flex-6-7 {
-  flex: 7;
-}
-.flex-6-8 {
-  flex: 8;
-}
-.flex-6-9 {
-  flex: 9;
-}
-.flex-6-10 {
-  flex: 10;
-}
-.flex-6-11 {
-  flex: 11;
-}
-.flex-6-12 {
-  flex: 12;
-}
-.flex-6-2 {
-  flex: 2;
-}
-.flex-6-0 {
-  flex: 0;
-}
-.flex-6-1 {
-  flex: 1;
-}
-.flex-6-2 {
-  flex: 2;
-}
-.flex-6-3 {
-  flex: 3;
-}
-.flex-6-4 {
-  flex: 4;
-}
-.flex-6-5 {
-  flex: 5;
-}
-.flex-6-6 {
-  flex: 6;
-}
-.flex-6-7 {
-  flex: 7;
-}
-.flex-6-8 {
-  flex: 8;
-}
-.flex-6-9 {
-  flex: 9;
-}
-.flex-6-10 {
-  flex: 10;
-}
-.flex-6-11 {
-  flex: 11;
-}
-.flex-6-12 {
-  flex: 12;
-}
-.flex-6-3 {
-  flex: 3;
-}
-.flex-6-0 {
-  flex: 0;
-}
-.flex-6-1 {
-  flex: 1;
-}
-.flex-6-2 {
-  flex: 2;
-}
-.flex-6-3 {
-  flex: 3;
-}
-.flex-6-4 {
-  flex: 4;
-}
-.flex-6-5 {
-  flex: 5;
-}
-.flex-6-6 {
-  flex: 6;
-}
-.flex-6-7 {
-  flex: 7;
-}
-.flex-6-8 {
-  flex: 8;
-}
-.flex-6-9 {
-  flex: 9;
-}
-.flex-6-10 {
-  flex: 10;
-}
-.flex-6-11 {
-  flex: 11;
-}
-.flex-6-12 {
-  flex: 12;
-}
-.flex-6-4 {
-  flex: 4;
-}
-.flex-6-0 {
-  flex: 0;
-}
-.flex-6-1 {
-  flex: 1;
-}
-.flex-6-2 {
-  flex: 2;
-}
-.flex-6-3 {
-  flex: 3;
-}
-.flex-6-4 {
-  flex: 4;
-}
-.flex-6-5 {
-  flex: 5;
-}
-.flex-6-6 {
-  flex: 6;
-}
-.flex-6-7 {
-  flex: 7;
-}
-.flex-6-8 {
-  flex: 8;
-}
-.flex-6-9 {
-  flex: 9;
-}
-.flex-6-10 {
-  flex: 10;
-}
-.flex-6-11 {
-  flex: 11;
-}
-.flex-6-12 {
-  flex: 12;
-}
-.flex-6-5 {
-  flex: 5;
-}
-.flex-6-0 {
-  flex: 0;
-}
-.flex-6-1 {
-  flex: 1;
-}
-.flex-6-2 {
-  flex: 2;
-}
-.flex-6-3 {
-  flex: 3;
-}
-.flex-6-4 {
-  flex: 4;
-}
-.flex-6-5 {
-  flex: 5;
-}
-.flex-6-6 {
-  flex: 6;
-}
-.flex-6-7 {
-  flex: 7;
-}
-.flex-6-8 {
-  flex: 8;
-}
-.flex-6-9 {
-  flex: 9;
-}
-.flex-6-10 {
-  flex: 10;
-}
-.flex-6-11 {
-  flex: 11;
-}
-.flex-6-12 {
-  flex: 12;
-}
-.flex-6-6 {
-  flex: 6;
-}
-.flex-6-0 {
-  flex: 0;
-}
-.flex-6-1 {
-  flex: 1;
-}
-.flex-6-2 {
-  flex: 2;
-}
-.flex-6-3 {
-  flex: 3;
-}
-.flex-6-4 {
-  flex: 4;
-}
-.flex-6-5 {
-  flex: 5;
-}
-.flex-6-6 {
-  flex: 6;
-}
-.flex-6-7 {
-  flex: 7;
-}
-.flex-6-8 {
-  flex: 8;
-}
-.flex-6-9 {
-  flex: 9;
-}
-.flex-6-10 {
-  flex: 10;
-}
-.flex-6-11 {
-  flex: 11;
-}
-.flex-6-12 {
-  flex: 12;
-}
-.flex-6-7 {
-  flex: 7;
-}
-.flex-6-0 {
-  flex: 0;
-}
-.flex-6-1 {
-  flex: 1;
-}
-.flex-6-2 {
-  flex: 2;
-}
-.flex-6-3 {
-  flex: 3;
-}
-.flex-6-4 {
-  flex: 4;
-}
-.flex-6-5 {
-  flex: 5;
-}
-.flex-6-6 {
-  flex: 6;
-}
-.flex-6-7 {
-  flex: 7;
-}
-.flex-6-8 {
-  flex: 8;
-}
-.flex-6-9 {
-  flex: 9;
-}
-.flex-6-10 {
-  flex: 10;
-}
-.flex-6-11 {
-  flex: 11;
-}
-.flex-6-12 {
-  flex: 12;
-}
-.flex-6-8 {
-  flex: 8;
-}
-.flex-6-0 {
-  flex: 0;
-}
-.flex-6-1 {
-  flex: 1;
-}
-.flex-6-2 {
-  flex: 2;
-}
-.flex-6-3 {
-  flex: 3;
-}
-.flex-6-4 {
-  flex: 4;
-}
-.flex-6-5 {
-  flex: 5;
-}
-.flex-6-6 {
-  flex: 6;
-}
-.flex-6-7 {
-  flex: 7;
-}
-.flex-6-8 {
-  flex: 8;
-}
-.flex-6-9 {
-  flex: 9;
-}
-.flex-6-10 {
-  flex: 10;
-}
-.flex-6-11 {
-  flex: 11;
-}
-.flex-6-12 {
-  flex: 12;
-}
-.flex-6-9 {
-  flex: 9;
-}
-.flex-6-0 {
-  flex: 0;
-}
-.flex-6-1 {
-  flex: 1;
-}
-.flex-6-2 {
-  flex: 2;
-}
-.flex-6-3 {
-  flex: 3;
-}
-.flex-6-4 {
-  flex: 4;
-}
-.flex-6-5 {
-  flex: 5;
-}
-.flex-6-6 {
-  flex: 6;
-}
-.flex-6-7 {
-  flex: 7;
-}
-.flex-6-8 {
-  flex: 8;
-}
-.flex-6-9 {
-  flex: 9;
-}
-.flex-6-10 {
-  flex: 10;
-}
-.flex-6-11 {
-  flex: 11;
-}
-.flex-6-12 {
-  flex: 12;
-}
-.flex-6-10 {
-  flex: 10;
-}
-.flex-6-0 {
-  flex: 0;
-}
-.flex-6-1 {
-  flex: 1;
-}
-.flex-6-2 {
-  flex: 2;
-}
-.flex-6-3 {
-  flex: 3;
-}
-.flex-6-4 {
-  flex: 4;
-}
-.flex-6-5 {
-  flex: 5;
-}
-.flex-6-6 {
-  flex: 6;
-}
-.flex-6-7 {
-  flex: 7;
-}
-.flex-6-8 {
-  flex: 8;
-}
-.flex-6-9 {
-  flex: 9;
-}
-.flex-6-10 {
-  flex: 10;
-}
-.flex-6-11 {
-  flex: 11;
-}
-.flex-6-12 {
-  flex: 12;
-}
-.flex-6-11 {
-  flex: 11;
-}
-.flex-6-0 {
-  flex: 0;
-}
-.flex-6-1 {
-  flex: 1;
-}
-.flex-6-2 {
-  flex: 2;
-}
-.flex-6-3 {
-  flex: 3;
-}
-.flex-6-4 {
-  flex: 4;
-}
-.flex-6-5 {
-  flex: 5;
-}
-.flex-6-6 {
-  flex: 6;
-}
-.flex-6-7 {
-  flex: 7;
-}
-.flex-6-8 {
-  flex: 8;
-}
-.flex-6-9 {
-  flex: 9;
-}
-.flex-6-10 {
-  flex: 10;
-}
-.flex-6-11 {
-  flex: 11;
-}
-.flex-6-12 {
-  flex: 12;
-}
-.flex-6-12 {
-  flex: 12;
-}
-.flex-6-0 {
-  flex: 0;
-}
-.flex-6-1 {
-  flex: 1;
-}
-.flex-6-2 {
-  flex: 2;
-}
-.flex-6-3 {
-  flex: 3;
-}
-.flex-6-4 {
-  flex: 4;
-}
-.flex-6-5 {
-  flex: 5;
-}
-.flex-6-6 {
-  flex: 6;
-}
-.flex-6-7 {
-  flex: 7;
-}
-.flex-6-8 {
-  flex: 8;
-}
-.flex-6-9 {
-  flex: 9;
-}
-.flex-6-10 {
-  flex: 10;
-}
-.flex-6-11 {
-  flex: 11;
-}
-.flex-6-12 {
-  flex: 12;
+  flex: 6 12;
 }
 .flex-7 {
   flex: 7;
 }
 .flex-7-0 {
-  flex: 0;
-}
-.flex-7-0 {
-  flex: 0;
+  flex: 7 0;
 }
 .flex-7-1 {
-  flex: 1;
+  flex: 7 1;
 }
 .flex-7-2 {
-  flex: 2;
+  flex: 7 2;
 }
 .flex-7-3 {
-  flex: 3;
+  flex: 7 3;
 }
 .flex-7-4 {
-  flex: 4;
+  flex: 7 4;
 }
 .flex-7-5 {
-  flex: 5;
+  flex: 7 5;
 }
 .flex-7-6 {
-  flex: 6;
+  flex: 7 6;
 }
 .flex-7-7 {
-  flex: 7;
+  flex: 7 7;
 }
 .flex-7-8 {
-  flex: 8;
+  flex: 7 8;
 }
 .flex-7-9 {
-  flex: 9;
+  flex: 7 9;
 }
 .flex-7-10 {
-  flex: 10;
+  flex: 7 10;
 }
 .flex-7-11 {
-  flex: 11;
+  flex: 7 11;
 }
 .flex-7-12 {
-  flex: 12;
-}
-.flex-7-1 {
-  flex: 1;
-}
-.flex-7-0 {
-  flex: 0;
-}
-.flex-7-1 {
-  flex: 1;
-}
-.flex-7-2 {
-  flex: 2;
-}
-.flex-7-3 {
-  flex: 3;
-}
-.flex-7-4 {
-  flex: 4;
-}
-.flex-7-5 {
-  flex: 5;
-}
-.flex-7-6 {
-  flex: 6;
-}
-.flex-7-7 {
-  flex: 7;
-}
-.flex-7-8 {
-  flex: 8;
-}
-.flex-7-9 {
-  flex: 9;
-}
-.flex-7-10 {
-  flex: 10;
-}
-.flex-7-11 {
-  flex: 11;
-}
-.flex-7-12 {
-  flex: 12;
-}
-.flex-7-2 {
-  flex: 2;
-}
-.flex-7-0 {
-  flex: 0;
-}
-.flex-7-1 {
-  flex: 1;
-}
-.flex-7-2 {
-  flex: 2;
-}
-.flex-7-3 {
-  flex: 3;
-}
-.flex-7-4 {
-  flex: 4;
-}
-.flex-7-5 {
-  flex: 5;
-}
-.flex-7-6 {
-  flex: 6;
-}
-.flex-7-7 {
-  flex: 7;
-}
-.flex-7-8 {
-  flex: 8;
-}
-.flex-7-9 {
-  flex: 9;
-}
-.flex-7-10 {
-  flex: 10;
-}
-.flex-7-11 {
-  flex: 11;
-}
-.flex-7-12 {
-  flex: 12;
-}
-.flex-7-3 {
-  flex: 3;
-}
-.flex-7-0 {
-  flex: 0;
-}
-.flex-7-1 {
-  flex: 1;
-}
-.flex-7-2 {
-  flex: 2;
-}
-.flex-7-3 {
-  flex: 3;
-}
-.flex-7-4 {
-  flex: 4;
-}
-.flex-7-5 {
-  flex: 5;
-}
-.flex-7-6 {
-  flex: 6;
-}
-.flex-7-7 {
-  flex: 7;
-}
-.flex-7-8 {
-  flex: 8;
-}
-.flex-7-9 {
-  flex: 9;
-}
-.flex-7-10 {
-  flex: 10;
-}
-.flex-7-11 {
-  flex: 11;
-}
-.flex-7-12 {
-  flex: 12;
-}
-.flex-7-4 {
-  flex: 4;
-}
-.flex-7-0 {
-  flex: 0;
-}
-.flex-7-1 {
-  flex: 1;
-}
-.flex-7-2 {
-  flex: 2;
-}
-.flex-7-3 {
-  flex: 3;
-}
-.flex-7-4 {
-  flex: 4;
-}
-.flex-7-5 {
-  flex: 5;
-}
-.flex-7-6 {
-  flex: 6;
-}
-.flex-7-7 {
-  flex: 7;
-}
-.flex-7-8 {
-  flex: 8;
-}
-.flex-7-9 {
-  flex: 9;
-}
-.flex-7-10 {
-  flex: 10;
-}
-.flex-7-11 {
-  flex: 11;
-}
-.flex-7-12 {
-  flex: 12;
-}
-.flex-7-5 {
-  flex: 5;
-}
-.flex-7-0 {
-  flex: 0;
-}
-.flex-7-1 {
-  flex: 1;
-}
-.flex-7-2 {
-  flex: 2;
-}
-.flex-7-3 {
-  flex: 3;
-}
-.flex-7-4 {
-  flex: 4;
-}
-.flex-7-5 {
-  flex: 5;
-}
-.flex-7-6 {
-  flex: 6;
-}
-.flex-7-7 {
-  flex: 7;
-}
-.flex-7-8 {
-  flex: 8;
-}
-.flex-7-9 {
-  flex: 9;
-}
-.flex-7-10 {
-  flex: 10;
-}
-.flex-7-11 {
-  flex: 11;
-}
-.flex-7-12 {
-  flex: 12;
-}
-.flex-7-6 {
-  flex: 6;
-}
-.flex-7-0 {
-  flex: 0;
-}
-.flex-7-1 {
-  flex: 1;
-}
-.flex-7-2 {
-  flex: 2;
-}
-.flex-7-3 {
-  flex: 3;
-}
-.flex-7-4 {
-  flex: 4;
-}
-.flex-7-5 {
-  flex: 5;
-}
-.flex-7-6 {
-  flex: 6;
-}
-.flex-7-7 {
-  flex: 7;
-}
-.flex-7-8 {
-  flex: 8;
-}
-.flex-7-9 {
-  flex: 9;
-}
-.flex-7-10 {
-  flex: 10;
-}
-.flex-7-11 {
-  flex: 11;
-}
-.flex-7-12 {
-  flex: 12;
-}
-.flex-7-7 {
-  flex: 7;
-}
-.flex-7-0 {
-  flex: 0;
-}
-.flex-7-1 {
-  flex: 1;
-}
-.flex-7-2 {
-  flex: 2;
-}
-.flex-7-3 {
-  flex: 3;
-}
-.flex-7-4 {
-  flex: 4;
-}
-.flex-7-5 {
-  flex: 5;
-}
-.flex-7-6 {
-  flex: 6;
-}
-.flex-7-7 {
-  flex: 7;
-}
-.flex-7-8 {
-  flex: 8;
-}
-.flex-7-9 {
-  flex: 9;
-}
-.flex-7-10 {
-  flex: 10;
-}
-.flex-7-11 {
-  flex: 11;
-}
-.flex-7-12 {
-  flex: 12;
-}
-.flex-7-8 {
-  flex: 8;
-}
-.flex-7-0 {
-  flex: 0;
-}
-.flex-7-1 {
-  flex: 1;
-}
-.flex-7-2 {
-  flex: 2;
-}
-.flex-7-3 {
-  flex: 3;
-}
-.flex-7-4 {
-  flex: 4;
-}
-.flex-7-5 {
-  flex: 5;
-}
-.flex-7-6 {
-  flex: 6;
-}
-.flex-7-7 {
-  flex: 7;
-}
-.flex-7-8 {
-  flex: 8;
-}
-.flex-7-9 {
-  flex: 9;
-}
-.flex-7-10 {
-  flex: 10;
-}
-.flex-7-11 {
-  flex: 11;
-}
-.flex-7-12 {
-  flex: 12;
-}
-.flex-7-9 {
-  flex: 9;
-}
-.flex-7-0 {
-  flex: 0;
-}
-.flex-7-1 {
-  flex: 1;
-}
-.flex-7-2 {
-  flex: 2;
-}
-.flex-7-3 {
-  flex: 3;
-}
-.flex-7-4 {
-  flex: 4;
-}
-.flex-7-5 {
-  flex: 5;
-}
-.flex-7-6 {
-  flex: 6;
-}
-.flex-7-7 {
-  flex: 7;
-}
-.flex-7-8 {
-  flex: 8;
-}
-.flex-7-9 {
-  flex: 9;
-}
-.flex-7-10 {
-  flex: 10;
-}
-.flex-7-11 {
-  flex: 11;
-}
-.flex-7-12 {
-  flex: 12;
-}
-.flex-7-10 {
-  flex: 10;
-}
-.flex-7-0 {
-  flex: 0;
-}
-.flex-7-1 {
-  flex: 1;
-}
-.flex-7-2 {
-  flex: 2;
-}
-.flex-7-3 {
-  flex: 3;
-}
-.flex-7-4 {
-  flex: 4;
-}
-.flex-7-5 {
-  flex: 5;
-}
-.flex-7-6 {
-  flex: 6;
-}
-.flex-7-7 {
-  flex: 7;
-}
-.flex-7-8 {
-  flex: 8;
-}
-.flex-7-9 {
-  flex: 9;
-}
-.flex-7-10 {
-  flex: 10;
-}
-.flex-7-11 {
-  flex: 11;
-}
-.flex-7-12 {
-  flex: 12;
-}
-.flex-7-11 {
-  flex: 11;
-}
-.flex-7-0 {
-  flex: 0;
-}
-.flex-7-1 {
-  flex: 1;
-}
-.flex-7-2 {
-  flex: 2;
-}
-.flex-7-3 {
-  flex: 3;
-}
-.flex-7-4 {
-  flex: 4;
-}
-.flex-7-5 {
-  flex: 5;
-}
-.flex-7-6 {
-  flex: 6;
-}
-.flex-7-7 {
-  flex: 7;
-}
-.flex-7-8 {
-  flex: 8;
-}
-.flex-7-9 {
-  flex: 9;
-}
-.flex-7-10 {
-  flex: 10;
-}
-.flex-7-11 {
-  flex: 11;
-}
-.flex-7-12 {
-  flex: 12;
-}
-.flex-7-12 {
-  flex: 12;
-}
-.flex-7-0 {
-  flex: 0;
-}
-.flex-7-1 {
-  flex: 1;
-}
-.flex-7-2 {
-  flex: 2;
-}
-.flex-7-3 {
-  flex: 3;
-}
-.flex-7-4 {
-  flex: 4;
-}
-.flex-7-5 {
-  flex: 5;
-}
-.flex-7-6 {
-  flex: 6;
-}
-.flex-7-7 {
-  flex: 7;
-}
-.flex-7-8 {
-  flex: 8;
-}
-.flex-7-9 {
-  flex: 9;
-}
-.flex-7-10 {
-  flex: 10;
-}
-.flex-7-11 {
-  flex: 11;
-}
-.flex-7-12 {
-  flex: 12;
+  flex: 7 12;
 }
 .flex-8 {
   flex: 8;
 }
 .flex-8-0 {
-  flex: 0;
-}
-.flex-8-0 {
-  flex: 0;
+  flex: 8 0;
 }
 .flex-8-1 {
-  flex: 1;
+  flex: 8 1;
 }
 .flex-8-2 {
-  flex: 2;
+  flex: 8 2;
 }
 .flex-8-3 {
-  flex: 3;
+  flex: 8 3;
 }
 .flex-8-4 {
-  flex: 4;
+  flex: 8 4;
 }
 .flex-8-5 {
-  flex: 5;
+  flex: 8 5;
 }
 .flex-8-6 {
-  flex: 6;
+  flex: 8 6;
 }
 .flex-8-7 {
-  flex: 7;
+  flex: 8 7;
 }
 .flex-8-8 {
-  flex: 8;
+  flex: 8 8;
 }
 .flex-8-9 {
-  flex: 9;
+  flex: 8 9;
 }
 .flex-8-10 {
-  flex: 10;
+  flex: 8 10;
 }
 .flex-8-11 {
-  flex: 11;
+  flex: 8 11;
 }
 .flex-8-12 {
-  flex: 12;
-}
-.flex-8-1 {
-  flex: 1;
-}
-.flex-8-0 {
-  flex: 0;
-}
-.flex-8-1 {
-  flex: 1;
-}
-.flex-8-2 {
-  flex: 2;
-}
-.flex-8-3 {
-  flex: 3;
-}
-.flex-8-4 {
-  flex: 4;
-}
-.flex-8-5 {
-  flex: 5;
-}
-.flex-8-6 {
-  flex: 6;
-}
-.flex-8-7 {
-  flex: 7;
-}
-.flex-8-8 {
-  flex: 8;
-}
-.flex-8-9 {
-  flex: 9;
-}
-.flex-8-10 {
-  flex: 10;
-}
-.flex-8-11 {
-  flex: 11;
-}
-.flex-8-12 {
-  flex: 12;
-}
-.flex-8-2 {
-  flex: 2;
-}
-.flex-8-0 {
-  flex: 0;
-}
-.flex-8-1 {
-  flex: 1;
-}
-.flex-8-2 {
-  flex: 2;
-}
-.flex-8-3 {
-  flex: 3;
-}
-.flex-8-4 {
-  flex: 4;
-}
-.flex-8-5 {
-  flex: 5;
-}
-.flex-8-6 {
-  flex: 6;
-}
-.flex-8-7 {
-  flex: 7;
-}
-.flex-8-8 {
-  flex: 8;
-}
-.flex-8-9 {
-  flex: 9;
-}
-.flex-8-10 {
-  flex: 10;
-}
-.flex-8-11 {
-  flex: 11;
-}
-.flex-8-12 {
-  flex: 12;
-}
-.flex-8-3 {
-  flex: 3;
-}
-.flex-8-0 {
-  flex: 0;
-}
-.flex-8-1 {
-  flex: 1;
-}
-.flex-8-2 {
-  flex: 2;
-}
-.flex-8-3 {
-  flex: 3;
-}
-.flex-8-4 {
-  flex: 4;
-}
-.flex-8-5 {
-  flex: 5;
-}
-.flex-8-6 {
-  flex: 6;
-}
-.flex-8-7 {
-  flex: 7;
-}
-.flex-8-8 {
-  flex: 8;
-}
-.flex-8-9 {
-  flex: 9;
-}
-.flex-8-10 {
-  flex: 10;
-}
-.flex-8-11 {
-  flex: 11;
-}
-.flex-8-12 {
-  flex: 12;
-}
-.flex-8-4 {
-  flex: 4;
-}
-.flex-8-0 {
-  flex: 0;
-}
-.flex-8-1 {
-  flex: 1;
-}
-.flex-8-2 {
-  flex: 2;
-}
-.flex-8-3 {
-  flex: 3;
-}
-.flex-8-4 {
-  flex: 4;
-}
-.flex-8-5 {
-  flex: 5;
-}
-.flex-8-6 {
-  flex: 6;
-}
-.flex-8-7 {
-  flex: 7;
-}
-.flex-8-8 {
-  flex: 8;
-}
-.flex-8-9 {
-  flex: 9;
-}
-.flex-8-10 {
-  flex: 10;
-}
-.flex-8-11 {
-  flex: 11;
-}
-.flex-8-12 {
-  flex: 12;
-}
-.flex-8-5 {
-  flex: 5;
-}
-.flex-8-0 {
-  flex: 0;
-}
-.flex-8-1 {
-  flex: 1;
-}
-.flex-8-2 {
-  flex: 2;
-}
-.flex-8-3 {
-  flex: 3;
-}
-.flex-8-4 {
-  flex: 4;
-}
-.flex-8-5 {
-  flex: 5;
-}
-.flex-8-6 {
-  flex: 6;
-}
-.flex-8-7 {
-  flex: 7;
-}
-.flex-8-8 {
-  flex: 8;
-}
-.flex-8-9 {
-  flex: 9;
-}
-.flex-8-10 {
-  flex: 10;
-}
-.flex-8-11 {
-  flex: 11;
-}
-.flex-8-12 {
-  flex: 12;
-}
-.flex-8-6 {
-  flex: 6;
-}
-.flex-8-0 {
-  flex: 0;
-}
-.flex-8-1 {
-  flex: 1;
-}
-.flex-8-2 {
-  flex: 2;
-}
-.flex-8-3 {
-  flex: 3;
-}
-.flex-8-4 {
-  flex: 4;
-}
-.flex-8-5 {
-  flex: 5;
-}
-.flex-8-6 {
-  flex: 6;
-}
-.flex-8-7 {
-  flex: 7;
-}
-.flex-8-8 {
-  flex: 8;
-}
-.flex-8-9 {
-  flex: 9;
-}
-.flex-8-10 {
-  flex: 10;
-}
-.flex-8-11 {
-  flex: 11;
-}
-.flex-8-12 {
-  flex: 12;
-}
-.flex-8-7 {
-  flex: 7;
-}
-.flex-8-0 {
-  flex: 0;
-}
-.flex-8-1 {
-  flex: 1;
-}
-.flex-8-2 {
-  flex: 2;
-}
-.flex-8-3 {
-  flex: 3;
-}
-.flex-8-4 {
-  flex: 4;
-}
-.flex-8-5 {
-  flex: 5;
-}
-.flex-8-6 {
-  flex: 6;
-}
-.flex-8-7 {
-  flex: 7;
-}
-.flex-8-8 {
-  flex: 8;
-}
-.flex-8-9 {
-  flex: 9;
-}
-.flex-8-10 {
-  flex: 10;
-}
-.flex-8-11 {
-  flex: 11;
-}
-.flex-8-12 {
-  flex: 12;
-}
-.flex-8-8 {
-  flex: 8;
-}
-.flex-8-0 {
-  flex: 0;
-}
-.flex-8-1 {
-  flex: 1;
-}
-.flex-8-2 {
-  flex: 2;
-}
-.flex-8-3 {
-  flex: 3;
-}
-.flex-8-4 {
-  flex: 4;
-}
-.flex-8-5 {
-  flex: 5;
-}
-.flex-8-6 {
-  flex: 6;
-}
-.flex-8-7 {
-  flex: 7;
-}
-.flex-8-8 {
-  flex: 8;
-}
-.flex-8-9 {
-  flex: 9;
-}
-.flex-8-10 {
-  flex: 10;
-}
-.flex-8-11 {
-  flex: 11;
-}
-.flex-8-12 {
-  flex: 12;
-}
-.flex-8-9 {
-  flex: 9;
-}
-.flex-8-0 {
-  flex: 0;
-}
-.flex-8-1 {
-  flex: 1;
-}
-.flex-8-2 {
-  flex: 2;
-}
-.flex-8-3 {
-  flex: 3;
-}
-.flex-8-4 {
-  flex: 4;
-}
-.flex-8-5 {
-  flex: 5;
-}
-.flex-8-6 {
-  flex: 6;
-}
-.flex-8-7 {
-  flex: 7;
-}
-.flex-8-8 {
-  flex: 8;
-}
-.flex-8-9 {
-  flex: 9;
-}
-.flex-8-10 {
-  flex: 10;
-}
-.flex-8-11 {
-  flex: 11;
-}
-.flex-8-12 {
-  flex: 12;
-}
-.flex-8-10 {
-  flex: 10;
-}
-.flex-8-0 {
-  flex: 0;
-}
-.flex-8-1 {
-  flex: 1;
-}
-.flex-8-2 {
-  flex: 2;
-}
-.flex-8-3 {
-  flex: 3;
-}
-.flex-8-4 {
-  flex: 4;
-}
-.flex-8-5 {
-  flex: 5;
-}
-.flex-8-6 {
-  flex: 6;
-}
-.flex-8-7 {
-  flex: 7;
-}
-.flex-8-8 {
-  flex: 8;
-}
-.flex-8-9 {
-  flex: 9;
-}
-.flex-8-10 {
-  flex: 10;
-}
-.flex-8-11 {
-  flex: 11;
-}
-.flex-8-12 {
-  flex: 12;
-}
-.flex-8-11 {
-  flex: 11;
-}
-.flex-8-0 {
-  flex: 0;
-}
-.flex-8-1 {
-  flex: 1;
-}
-.flex-8-2 {
-  flex: 2;
-}
-.flex-8-3 {
-  flex: 3;
-}
-.flex-8-4 {
-  flex: 4;
-}
-.flex-8-5 {
-  flex: 5;
-}
-.flex-8-6 {
-  flex: 6;
-}
-.flex-8-7 {
-  flex: 7;
-}
-.flex-8-8 {
-  flex: 8;
-}
-.flex-8-9 {
-  flex: 9;
-}
-.flex-8-10 {
-  flex: 10;
-}
-.flex-8-11 {
-  flex: 11;
-}
-.flex-8-12 {
-  flex: 12;
-}
-.flex-8-12 {
-  flex: 12;
-}
-.flex-8-0 {
-  flex: 0;
-}
-.flex-8-1 {
-  flex: 1;
-}
-.flex-8-2 {
-  flex: 2;
-}
-.flex-8-3 {
-  flex: 3;
-}
-.flex-8-4 {
-  flex: 4;
-}
-.flex-8-5 {
-  flex: 5;
-}
-.flex-8-6 {
-  flex: 6;
-}
-.flex-8-7 {
-  flex: 7;
-}
-.flex-8-8 {
-  flex: 8;
-}
-.flex-8-9 {
-  flex: 9;
-}
-.flex-8-10 {
-  flex: 10;
-}
-.flex-8-11 {
-  flex: 11;
-}
-.flex-8-12 {
-  flex: 12;
+  flex: 8 12;
 }
 .flex-9 {
   flex: 9;
 }
 .flex-9-0 {
-  flex: 0;
-}
-.flex-9-0 {
-  flex: 0;
+  flex: 9 0;
 }
 .flex-9-1 {
-  flex: 1;
+  flex: 9 1;
 }
 .flex-9-2 {
-  flex: 2;
+  flex: 9 2;
 }
 .flex-9-3 {
-  flex: 3;
+  flex: 9 3;
 }
 .flex-9-4 {
-  flex: 4;
+  flex: 9 4;
 }
 .flex-9-5 {
-  flex: 5;
+  flex: 9 5;
 }
 .flex-9-6 {
-  flex: 6;
+  flex: 9 6;
 }
 .flex-9-7 {
-  flex: 7;
+  flex: 9 7;
 }
 .flex-9-8 {
-  flex: 8;
+  flex: 9 8;
 }
 .flex-9-9 {
-  flex: 9;
+  flex: 9 9;
 }
 .flex-9-10 {
-  flex: 10;
+  flex: 9 10;
 }
 .flex-9-11 {
-  flex: 11;
+  flex: 9 11;
 }
 .flex-9-12 {
-  flex: 12;
-}
-.flex-9-1 {
-  flex: 1;
-}
-.flex-9-0 {
-  flex: 0;
-}
-.flex-9-1 {
-  flex: 1;
-}
-.flex-9-2 {
-  flex: 2;
-}
-.flex-9-3 {
-  flex: 3;
-}
-.flex-9-4 {
-  flex: 4;
-}
-.flex-9-5 {
-  flex: 5;
-}
-.flex-9-6 {
-  flex: 6;
-}
-.flex-9-7 {
-  flex: 7;
-}
-.flex-9-8 {
-  flex: 8;
-}
-.flex-9-9 {
-  flex: 9;
-}
-.flex-9-10 {
-  flex: 10;
-}
-.flex-9-11 {
-  flex: 11;
-}
-.flex-9-12 {
-  flex: 12;
-}
-.flex-9-2 {
-  flex: 2;
-}
-.flex-9-0 {
-  flex: 0;
-}
-.flex-9-1 {
-  flex: 1;
-}
-.flex-9-2 {
-  flex: 2;
-}
-.flex-9-3 {
-  flex: 3;
-}
-.flex-9-4 {
-  flex: 4;
-}
-.flex-9-5 {
-  flex: 5;
-}
-.flex-9-6 {
-  flex: 6;
-}
-.flex-9-7 {
-  flex: 7;
-}
-.flex-9-8 {
-  flex: 8;
-}
-.flex-9-9 {
-  flex: 9;
-}
-.flex-9-10 {
-  flex: 10;
-}
-.flex-9-11 {
-  flex: 11;
-}
-.flex-9-12 {
-  flex: 12;
-}
-.flex-9-3 {
-  flex: 3;
-}
-.flex-9-0 {
-  flex: 0;
-}
-.flex-9-1 {
-  flex: 1;
-}
-.flex-9-2 {
-  flex: 2;
-}
-.flex-9-3 {
-  flex: 3;
-}
-.flex-9-4 {
-  flex: 4;
-}
-.flex-9-5 {
-  flex: 5;
-}
-.flex-9-6 {
-  flex: 6;
-}
-.flex-9-7 {
-  flex: 7;
-}
-.flex-9-8 {
-  flex: 8;
-}
-.flex-9-9 {
-  flex: 9;
-}
-.flex-9-10 {
-  flex: 10;
-}
-.flex-9-11 {
-  flex: 11;
-}
-.flex-9-12 {
-  flex: 12;
-}
-.flex-9-4 {
-  flex: 4;
-}
-.flex-9-0 {
-  flex: 0;
-}
-.flex-9-1 {
-  flex: 1;
-}
-.flex-9-2 {
-  flex: 2;
-}
-.flex-9-3 {
-  flex: 3;
-}
-.flex-9-4 {
-  flex: 4;
-}
-.flex-9-5 {
-  flex: 5;
-}
-.flex-9-6 {
-  flex: 6;
-}
-.flex-9-7 {
-  flex: 7;
-}
-.flex-9-8 {
-  flex: 8;
-}
-.flex-9-9 {
-  flex: 9;
-}
-.flex-9-10 {
-  flex: 10;
-}
-.flex-9-11 {
-  flex: 11;
-}
-.flex-9-12 {
-  flex: 12;
-}
-.flex-9-5 {
-  flex: 5;
-}
-.flex-9-0 {
-  flex: 0;
-}
-.flex-9-1 {
-  flex: 1;
-}
-.flex-9-2 {
-  flex: 2;
-}
-.flex-9-3 {
-  flex: 3;
-}
-.flex-9-4 {
-  flex: 4;
-}
-.flex-9-5 {
-  flex: 5;
-}
-.flex-9-6 {
-  flex: 6;
-}
-.flex-9-7 {
-  flex: 7;
-}
-.flex-9-8 {
-  flex: 8;
-}
-.flex-9-9 {
-  flex: 9;
-}
-.flex-9-10 {
-  flex: 10;
-}
-.flex-9-11 {
-  flex: 11;
-}
-.flex-9-12 {
-  flex: 12;
-}
-.flex-9-6 {
-  flex: 6;
-}
-.flex-9-0 {
-  flex: 0;
-}
-.flex-9-1 {
-  flex: 1;
-}
-.flex-9-2 {
-  flex: 2;
-}
-.flex-9-3 {
-  flex: 3;
-}
-.flex-9-4 {
-  flex: 4;
-}
-.flex-9-5 {
-  flex: 5;
-}
-.flex-9-6 {
-  flex: 6;
-}
-.flex-9-7 {
-  flex: 7;
-}
-.flex-9-8 {
-  flex: 8;
-}
-.flex-9-9 {
-  flex: 9;
-}
-.flex-9-10 {
-  flex: 10;
-}
-.flex-9-11 {
-  flex: 11;
-}
-.flex-9-12 {
-  flex: 12;
-}
-.flex-9-7 {
-  flex: 7;
-}
-.flex-9-0 {
-  flex: 0;
-}
-.flex-9-1 {
-  flex: 1;
-}
-.flex-9-2 {
-  flex: 2;
-}
-.flex-9-3 {
-  flex: 3;
-}
-.flex-9-4 {
-  flex: 4;
-}
-.flex-9-5 {
-  flex: 5;
-}
-.flex-9-6 {
-  flex: 6;
-}
-.flex-9-7 {
-  flex: 7;
-}
-.flex-9-8 {
-  flex: 8;
-}
-.flex-9-9 {
-  flex: 9;
-}
-.flex-9-10 {
-  flex: 10;
-}
-.flex-9-11 {
-  flex: 11;
-}
-.flex-9-12 {
-  flex: 12;
-}
-.flex-9-8 {
-  flex: 8;
-}
-.flex-9-0 {
-  flex: 0;
-}
-.flex-9-1 {
-  flex: 1;
-}
-.flex-9-2 {
-  flex: 2;
-}
-.flex-9-3 {
-  flex: 3;
-}
-.flex-9-4 {
-  flex: 4;
-}
-.flex-9-5 {
-  flex: 5;
-}
-.flex-9-6 {
-  flex: 6;
-}
-.flex-9-7 {
-  flex: 7;
-}
-.flex-9-8 {
-  flex: 8;
-}
-.flex-9-9 {
-  flex: 9;
-}
-.flex-9-10 {
-  flex: 10;
-}
-.flex-9-11 {
-  flex: 11;
-}
-.flex-9-12 {
-  flex: 12;
-}
-.flex-9-9 {
-  flex: 9;
-}
-.flex-9-0 {
-  flex: 0;
-}
-.flex-9-1 {
-  flex: 1;
-}
-.flex-9-2 {
-  flex: 2;
-}
-.flex-9-3 {
-  flex: 3;
-}
-.flex-9-4 {
-  flex: 4;
-}
-.flex-9-5 {
-  flex: 5;
-}
-.flex-9-6 {
-  flex: 6;
-}
-.flex-9-7 {
-  flex: 7;
-}
-.flex-9-8 {
-  flex: 8;
-}
-.flex-9-9 {
-  flex: 9;
-}
-.flex-9-10 {
-  flex: 10;
-}
-.flex-9-11 {
-  flex: 11;
-}
-.flex-9-12 {
-  flex: 12;
-}
-.flex-9-10 {
-  flex: 10;
-}
-.flex-9-0 {
-  flex: 0;
-}
-.flex-9-1 {
-  flex: 1;
-}
-.flex-9-2 {
-  flex: 2;
-}
-.flex-9-3 {
-  flex: 3;
-}
-.flex-9-4 {
-  flex: 4;
-}
-.flex-9-5 {
-  flex: 5;
-}
-.flex-9-6 {
-  flex: 6;
-}
-.flex-9-7 {
-  flex: 7;
-}
-.flex-9-8 {
-  flex: 8;
-}
-.flex-9-9 {
-  flex: 9;
-}
-.flex-9-10 {
-  flex: 10;
-}
-.flex-9-11 {
-  flex: 11;
-}
-.flex-9-12 {
-  flex: 12;
-}
-.flex-9-11 {
-  flex: 11;
-}
-.flex-9-0 {
-  flex: 0;
-}
-.flex-9-1 {
-  flex: 1;
-}
-.flex-9-2 {
-  flex: 2;
-}
-.flex-9-3 {
-  flex: 3;
-}
-.flex-9-4 {
-  flex: 4;
-}
-.flex-9-5 {
-  flex: 5;
-}
-.flex-9-6 {
-  flex: 6;
-}
-.flex-9-7 {
-  flex: 7;
-}
-.flex-9-8 {
-  flex: 8;
-}
-.flex-9-9 {
-  flex: 9;
-}
-.flex-9-10 {
-  flex: 10;
-}
-.flex-9-11 {
-  flex: 11;
-}
-.flex-9-12 {
-  flex: 12;
-}
-.flex-9-12 {
-  flex: 12;
-}
-.flex-9-0 {
-  flex: 0;
-}
-.flex-9-1 {
-  flex: 1;
-}
-.flex-9-2 {
-  flex: 2;
-}
-.flex-9-3 {
-  flex: 3;
-}
-.flex-9-4 {
-  flex: 4;
-}
-.flex-9-5 {
-  flex: 5;
-}
-.flex-9-6 {
-  flex: 6;
-}
-.flex-9-7 {
-  flex: 7;
-}
-.flex-9-8 {
-  flex: 8;
-}
-.flex-9-9 {
-  flex: 9;
-}
-.flex-9-10 {
-  flex: 10;
-}
-.flex-9-11 {
-  flex: 11;
-}
-.flex-9-12 {
-  flex: 12;
+  flex: 9 12;
 }
 .flex-10 {
   flex: 10;
 }
 .flex-10-0 {
-  flex: 0;
-}
-.flex-10-0 {
-  flex: 0;
+  flex: 10 0;
 }
 .flex-10-1 {
-  flex: 1;
+  flex: 10 1;
 }
 .flex-10-2 {
-  flex: 2;
+  flex: 10 2;
 }
 .flex-10-3 {
-  flex: 3;
+  flex: 10 3;
 }
 .flex-10-4 {
-  flex: 4;
+  flex: 10 4;
 }
 .flex-10-5 {
-  flex: 5;
+  flex: 10 5;
 }
 .flex-10-6 {
-  flex: 6;
+  flex: 10 6;
 }
 .flex-10-7 {
-  flex: 7;
+  flex: 10 7;
 }
 .flex-10-8 {
-  flex: 8;
+  flex: 10 8;
 }
 .flex-10-9 {
-  flex: 9;
+  flex: 10 9;
 }
 .flex-10-10 {
-  flex: 10;
+  flex: 10 10;
 }
 .flex-10-11 {
-  flex: 11;
+  flex: 10 11;
 }
 .flex-10-12 {
-  flex: 12;
-}
-.flex-10-1 {
-  flex: 1;
-}
-.flex-10-0 {
-  flex: 0;
-}
-.flex-10-1 {
-  flex: 1;
-}
-.flex-10-2 {
-  flex: 2;
-}
-.flex-10-3 {
-  flex: 3;
-}
-.flex-10-4 {
-  flex: 4;
-}
-.flex-10-5 {
-  flex: 5;
-}
-.flex-10-6 {
-  flex: 6;
-}
-.flex-10-7 {
-  flex: 7;
-}
-.flex-10-8 {
-  flex: 8;
-}
-.flex-10-9 {
-  flex: 9;
-}
-.flex-10-10 {
-  flex: 10;
-}
-.flex-10-11 {
-  flex: 11;
-}
-.flex-10-12 {
-  flex: 12;
-}
-.flex-10-2 {
-  flex: 2;
-}
-.flex-10-0 {
-  flex: 0;
-}
-.flex-10-1 {
-  flex: 1;
-}
-.flex-10-2 {
-  flex: 2;
-}
-.flex-10-3 {
-  flex: 3;
-}
-.flex-10-4 {
-  flex: 4;
-}
-.flex-10-5 {
-  flex: 5;
-}
-.flex-10-6 {
-  flex: 6;
-}
-.flex-10-7 {
-  flex: 7;
-}
-.flex-10-8 {
-  flex: 8;
-}
-.flex-10-9 {
-  flex: 9;
-}
-.flex-10-10 {
-  flex: 10;
-}
-.flex-10-11 {
-  flex: 11;
-}
-.flex-10-12 {
-  flex: 12;
-}
-.flex-10-3 {
-  flex: 3;
-}
-.flex-10-0 {
-  flex: 0;
-}
-.flex-10-1 {
-  flex: 1;
-}
-.flex-10-2 {
-  flex: 2;
-}
-.flex-10-3 {
-  flex: 3;
-}
-.flex-10-4 {
-  flex: 4;
-}
-.flex-10-5 {
-  flex: 5;
-}
-.flex-10-6 {
-  flex: 6;
-}
-.flex-10-7 {
-  flex: 7;
-}
-.flex-10-8 {
-  flex: 8;
-}
-.flex-10-9 {
-  flex: 9;
-}
-.flex-10-10 {
-  flex: 10;
-}
-.flex-10-11 {
-  flex: 11;
-}
-.flex-10-12 {
-  flex: 12;
-}
-.flex-10-4 {
-  flex: 4;
-}
-.flex-10-0 {
-  flex: 0;
-}
-.flex-10-1 {
-  flex: 1;
-}
-.flex-10-2 {
-  flex: 2;
-}
-.flex-10-3 {
-  flex: 3;
-}
-.flex-10-4 {
-  flex: 4;
-}
-.flex-10-5 {
-  flex: 5;
-}
-.flex-10-6 {
-  flex: 6;
-}
-.flex-10-7 {
-  flex: 7;
-}
-.flex-10-8 {
-  flex: 8;
-}
-.flex-10-9 {
-  flex: 9;
-}
-.flex-10-10 {
-  flex: 10;
-}
-.flex-10-11 {
-  flex: 11;
-}
-.flex-10-12 {
-  flex: 12;
-}
-.flex-10-5 {
-  flex: 5;
-}
-.flex-10-0 {
-  flex: 0;
-}
-.flex-10-1 {
-  flex: 1;
-}
-.flex-10-2 {
-  flex: 2;
-}
-.flex-10-3 {
-  flex: 3;
-}
-.flex-10-4 {
-  flex: 4;
-}
-.flex-10-5 {
-  flex: 5;
-}
-.flex-10-6 {
-  flex: 6;
-}
-.flex-10-7 {
-  flex: 7;
-}
-.flex-10-8 {
-  flex: 8;
-}
-.flex-10-9 {
-  flex: 9;
-}
-.flex-10-10 {
-  flex: 10;
-}
-.flex-10-11 {
-  flex: 11;
-}
-.flex-10-12 {
-  flex: 12;
-}
-.flex-10-6 {
-  flex: 6;
-}
-.flex-10-0 {
-  flex: 0;
-}
-.flex-10-1 {
-  flex: 1;
-}
-.flex-10-2 {
-  flex: 2;
-}
-.flex-10-3 {
-  flex: 3;
-}
-.flex-10-4 {
-  flex: 4;
-}
-.flex-10-5 {
-  flex: 5;
-}
-.flex-10-6 {
-  flex: 6;
-}
-.flex-10-7 {
-  flex: 7;
-}
-.flex-10-8 {
-  flex: 8;
-}
-.flex-10-9 {
-  flex: 9;
-}
-.flex-10-10 {
-  flex: 10;
-}
-.flex-10-11 {
-  flex: 11;
-}
-.flex-10-12 {
-  flex: 12;
-}
-.flex-10-7 {
-  flex: 7;
-}
-.flex-10-0 {
-  flex: 0;
-}
-.flex-10-1 {
-  flex: 1;
-}
-.flex-10-2 {
-  flex: 2;
-}
-.flex-10-3 {
-  flex: 3;
-}
-.flex-10-4 {
-  flex: 4;
-}
-.flex-10-5 {
-  flex: 5;
-}
-.flex-10-6 {
-  flex: 6;
-}
-.flex-10-7 {
-  flex: 7;
-}
-.flex-10-8 {
-  flex: 8;
-}
-.flex-10-9 {
-  flex: 9;
-}
-.flex-10-10 {
-  flex: 10;
-}
-.flex-10-11 {
-  flex: 11;
-}
-.flex-10-12 {
-  flex: 12;
-}
-.flex-10-8 {
-  flex: 8;
-}
-.flex-10-0 {
-  flex: 0;
-}
-.flex-10-1 {
-  flex: 1;
-}
-.flex-10-2 {
-  flex: 2;
-}
-.flex-10-3 {
-  flex: 3;
-}
-.flex-10-4 {
-  flex: 4;
-}
-.flex-10-5 {
-  flex: 5;
-}
-.flex-10-6 {
-  flex: 6;
-}
-.flex-10-7 {
-  flex: 7;
-}
-.flex-10-8 {
-  flex: 8;
-}
-.flex-10-9 {
-  flex: 9;
-}
-.flex-10-10 {
-  flex: 10;
-}
-.flex-10-11 {
-  flex: 11;
-}
-.flex-10-12 {
-  flex: 12;
-}
-.flex-10-9 {
-  flex: 9;
-}
-.flex-10-0 {
-  flex: 0;
-}
-.flex-10-1 {
-  flex: 1;
-}
-.flex-10-2 {
-  flex: 2;
-}
-.flex-10-3 {
-  flex: 3;
-}
-.flex-10-4 {
-  flex: 4;
-}
-.flex-10-5 {
-  flex: 5;
-}
-.flex-10-6 {
-  flex: 6;
-}
-.flex-10-7 {
-  flex: 7;
-}
-.flex-10-8 {
-  flex: 8;
-}
-.flex-10-9 {
-  flex: 9;
-}
-.flex-10-10 {
-  flex: 10;
-}
-.flex-10-11 {
-  flex: 11;
-}
-.flex-10-12 {
-  flex: 12;
-}
-.flex-10-10 {
-  flex: 10;
-}
-.flex-10-0 {
-  flex: 0;
-}
-.flex-10-1 {
-  flex: 1;
-}
-.flex-10-2 {
-  flex: 2;
-}
-.flex-10-3 {
-  flex: 3;
-}
-.flex-10-4 {
-  flex: 4;
-}
-.flex-10-5 {
-  flex: 5;
-}
-.flex-10-6 {
-  flex: 6;
-}
-.flex-10-7 {
-  flex: 7;
-}
-.flex-10-8 {
-  flex: 8;
-}
-.flex-10-9 {
-  flex: 9;
-}
-.flex-10-10 {
-  flex: 10;
-}
-.flex-10-11 {
-  flex: 11;
-}
-.flex-10-12 {
-  flex: 12;
-}
-.flex-10-11 {
-  flex: 11;
-}
-.flex-10-0 {
-  flex: 0;
-}
-.flex-10-1 {
-  flex: 1;
-}
-.flex-10-2 {
-  flex: 2;
-}
-.flex-10-3 {
-  flex: 3;
-}
-.flex-10-4 {
-  flex: 4;
-}
-.flex-10-5 {
-  flex: 5;
-}
-.flex-10-6 {
-  flex: 6;
-}
-.flex-10-7 {
-  flex: 7;
-}
-.flex-10-8 {
-  flex: 8;
-}
-.flex-10-9 {
-  flex: 9;
-}
-.flex-10-10 {
-  flex: 10;
-}
-.flex-10-11 {
-  flex: 11;
-}
-.flex-10-12 {
-  flex: 12;
-}
-.flex-10-12 {
-  flex: 12;
-}
-.flex-10-0 {
-  flex: 0;
-}
-.flex-10-1 {
-  flex: 1;
-}
-.flex-10-2 {
-  flex: 2;
-}
-.flex-10-3 {
-  flex: 3;
-}
-.flex-10-4 {
-  flex: 4;
-}
-.flex-10-5 {
-  flex: 5;
-}
-.flex-10-6 {
-  flex: 6;
-}
-.flex-10-7 {
-  flex: 7;
-}
-.flex-10-8 {
-  flex: 8;
-}
-.flex-10-9 {
-  flex: 9;
-}
-.flex-10-10 {
-  flex: 10;
-}
-.flex-10-11 {
-  flex: 11;
-}
-.flex-10-12 {
-  flex: 12;
+  flex: 10 12;
 }
 .flex-11 {
   flex: 11;
 }
 .flex-11-0 {
-  flex: 0;
-}
-.flex-11-0 {
-  flex: 0;
+  flex: 11 0;
 }
 .flex-11-1 {
-  flex: 1;
+  flex: 11 1;
 }
 .flex-11-2 {
-  flex: 2;
+  flex: 11 2;
 }
 .flex-11-3 {
-  flex: 3;
+  flex: 11 3;
 }
 .flex-11-4 {
-  flex: 4;
+  flex: 11 4;
 }
 .flex-11-5 {
-  flex: 5;
+  flex: 11 5;
 }
 .flex-11-6 {
-  flex: 6;
+  flex: 11 6;
 }
 .flex-11-7 {
-  flex: 7;
+  flex: 11 7;
 }
 .flex-11-8 {
-  flex: 8;
+  flex: 11 8;
 }
 .flex-11-9 {
-  flex: 9;
+  flex: 11 9;
 }
 .flex-11-10 {
-  flex: 10;
+  flex: 11 10;
 }
 .flex-11-11 {
-  flex: 11;
+  flex: 11 11;
 }
 .flex-11-12 {
-  flex: 12;
-}
-.flex-11-1 {
-  flex: 1;
-}
-.flex-11-0 {
-  flex: 0;
-}
-.flex-11-1 {
-  flex: 1;
-}
-.flex-11-2 {
-  flex: 2;
-}
-.flex-11-3 {
-  flex: 3;
-}
-.flex-11-4 {
-  flex: 4;
-}
-.flex-11-5 {
-  flex: 5;
-}
-.flex-11-6 {
-  flex: 6;
-}
-.flex-11-7 {
-  flex: 7;
-}
-.flex-11-8 {
-  flex: 8;
-}
-.flex-11-9 {
-  flex: 9;
-}
-.flex-11-10 {
-  flex: 10;
-}
-.flex-11-11 {
-  flex: 11;
-}
-.flex-11-12 {
-  flex: 12;
-}
-.flex-11-2 {
-  flex: 2;
-}
-.flex-11-0 {
-  flex: 0;
-}
-.flex-11-1 {
-  flex: 1;
-}
-.flex-11-2 {
-  flex: 2;
-}
-.flex-11-3 {
-  flex: 3;
-}
-.flex-11-4 {
-  flex: 4;
-}
-.flex-11-5 {
-  flex: 5;
-}
-.flex-11-6 {
-  flex: 6;
-}
-.flex-11-7 {
-  flex: 7;
-}
-.flex-11-8 {
-  flex: 8;
-}
-.flex-11-9 {
-  flex: 9;
-}
-.flex-11-10 {
-  flex: 10;
-}
-.flex-11-11 {
-  flex: 11;
-}
-.flex-11-12 {
-  flex: 12;
-}
-.flex-11-3 {
-  flex: 3;
-}
-.flex-11-0 {
-  flex: 0;
-}
-.flex-11-1 {
-  flex: 1;
-}
-.flex-11-2 {
-  flex: 2;
-}
-.flex-11-3 {
-  flex: 3;
-}
-.flex-11-4 {
-  flex: 4;
-}
-.flex-11-5 {
-  flex: 5;
-}
-.flex-11-6 {
-  flex: 6;
-}
-.flex-11-7 {
-  flex: 7;
-}
-.flex-11-8 {
-  flex: 8;
-}
-.flex-11-9 {
-  flex: 9;
-}
-.flex-11-10 {
-  flex: 10;
-}
-.flex-11-11 {
-  flex: 11;
-}
-.flex-11-12 {
-  flex: 12;
-}
-.flex-11-4 {
-  flex: 4;
-}
-.flex-11-0 {
-  flex: 0;
-}
-.flex-11-1 {
-  flex: 1;
-}
-.flex-11-2 {
-  flex: 2;
-}
-.flex-11-3 {
-  flex: 3;
-}
-.flex-11-4 {
-  flex: 4;
-}
-.flex-11-5 {
-  flex: 5;
-}
-.flex-11-6 {
-  flex: 6;
-}
-.flex-11-7 {
-  flex: 7;
-}
-.flex-11-8 {
-  flex: 8;
-}
-.flex-11-9 {
-  flex: 9;
-}
-.flex-11-10 {
-  flex: 10;
-}
-.flex-11-11 {
-  flex: 11;
-}
-.flex-11-12 {
-  flex: 12;
-}
-.flex-11-5 {
-  flex: 5;
-}
-.flex-11-0 {
-  flex: 0;
-}
-.flex-11-1 {
-  flex: 1;
-}
-.flex-11-2 {
-  flex: 2;
-}
-.flex-11-3 {
-  flex: 3;
-}
-.flex-11-4 {
-  flex: 4;
-}
-.flex-11-5 {
-  flex: 5;
-}
-.flex-11-6 {
-  flex: 6;
-}
-.flex-11-7 {
-  flex: 7;
-}
-.flex-11-8 {
-  flex: 8;
-}
-.flex-11-9 {
-  flex: 9;
-}
-.flex-11-10 {
-  flex: 10;
-}
-.flex-11-11 {
-  flex: 11;
-}
-.flex-11-12 {
-  flex: 12;
-}
-.flex-11-6 {
-  flex: 6;
-}
-.flex-11-0 {
-  flex: 0;
-}
-.flex-11-1 {
-  flex: 1;
-}
-.flex-11-2 {
-  flex: 2;
-}
-.flex-11-3 {
-  flex: 3;
-}
-.flex-11-4 {
-  flex: 4;
-}
-.flex-11-5 {
-  flex: 5;
-}
-.flex-11-6 {
-  flex: 6;
-}
-.flex-11-7 {
-  flex: 7;
-}
-.flex-11-8 {
-  flex: 8;
-}
-.flex-11-9 {
-  flex: 9;
-}
-.flex-11-10 {
-  flex: 10;
-}
-.flex-11-11 {
-  flex: 11;
-}
-.flex-11-12 {
-  flex: 12;
-}
-.flex-11-7 {
-  flex: 7;
-}
-.flex-11-0 {
-  flex: 0;
-}
-.flex-11-1 {
-  flex: 1;
-}
-.flex-11-2 {
-  flex: 2;
-}
-.flex-11-3 {
-  flex: 3;
-}
-.flex-11-4 {
-  flex: 4;
-}
-.flex-11-5 {
-  flex: 5;
-}
-.flex-11-6 {
-  flex: 6;
-}
-.flex-11-7 {
-  flex: 7;
-}
-.flex-11-8 {
-  flex: 8;
-}
-.flex-11-9 {
-  flex: 9;
-}
-.flex-11-10 {
-  flex: 10;
-}
-.flex-11-11 {
-  flex: 11;
-}
-.flex-11-12 {
-  flex: 12;
-}
-.flex-11-8 {
-  flex: 8;
-}
-.flex-11-0 {
-  flex: 0;
-}
-.flex-11-1 {
-  flex: 1;
-}
-.flex-11-2 {
-  flex: 2;
-}
-.flex-11-3 {
-  flex: 3;
-}
-.flex-11-4 {
-  flex: 4;
-}
-.flex-11-5 {
-  flex: 5;
-}
-.flex-11-6 {
-  flex: 6;
-}
-.flex-11-7 {
-  flex: 7;
-}
-.flex-11-8 {
-  flex: 8;
-}
-.flex-11-9 {
-  flex: 9;
-}
-.flex-11-10 {
-  flex: 10;
-}
-.flex-11-11 {
-  flex: 11;
-}
-.flex-11-12 {
-  flex: 12;
-}
-.flex-11-9 {
-  flex: 9;
-}
-.flex-11-0 {
-  flex: 0;
-}
-.flex-11-1 {
-  flex: 1;
-}
-.flex-11-2 {
-  flex: 2;
-}
-.flex-11-3 {
-  flex: 3;
-}
-.flex-11-4 {
-  flex: 4;
-}
-.flex-11-5 {
-  flex: 5;
-}
-.flex-11-6 {
-  flex: 6;
-}
-.flex-11-7 {
-  flex: 7;
-}
-.flex-11-8 {
-  flex: 8;
-}
-.flex-11-9 {
-  flex: 9;
-}
-.flex-11-10 {
-  flex: 10;
-}
-.flex-11-11 {
-  flex: 11;
-}
-.flex-11-12 {
-  flex: 12;
-}
-.flex-11-10 {
-  flex: 10;
-}
-.flex-11-0 {
-  flex: 0;
-}
-.flex-11-1 {
-  flex: 1;
-}
-.flex-11-2 {
-  flex: 2;
-}
-.flex-11-3 {
-  flex: 3;
-}
-.flex-11-4 {
-  flex: 4;
-}
-.flex-11-5 {
-  flex: 5;
-}
-.flex-11-6 {
-  flex: 6;
-}
-.flex-11-7 {
-  flex: 7;
-}
-.flex-11-8 {
-  flex: 8;
-}
-.flex-11-9 {
-  flex: 9;
-}
-.flex-11-10 {
-  flex: 10;
-}
-.flex-11-11 {
-  flex: 11;
-}
-.flex-11-12 {
-  flex: 12;
-}
-.flex-11-11 {
-  flex: 11;
-}
-.flex-11-0 {
-  flex: 0;
-}
-.flex-11-1 {
-  flex: 1;
-}
-.flex-11-2 {
-  flex: 2;
-}
-.flex-11-3 {
-  flex: 3;
-}
-.flex-11-4 {
-  flex: 4;
-}
-.flex-11-5 {
-  flex: 5;
-}
-.flex-11-6 {
-  flex: 6;
-}
-.flex-11-7 {
-  flex: 7;
-}
-.flex-11-8 {
-  flex: 8;
-}
-.flex-11-9 {
-  flex: 9;
-}
-.flex-11-10 {
-  flex: 10;
-}
-.flex-11-11 {
-  flex: 11;
-}
-.flex-11-12 {
-  flex: 12;
-}
-.flex-11-12 {
-  flex: 12;
-}
-.flex-11-0 {
-  flex: 0;
-}
-.flex-11-1 {
-  flex: 1;
-}
-.flex-11-2 {
-  flex: 2;
-}
-.flex-11-3 {
-  flex: 3;
-}
-.flex-11-4 {
-  flex: 4;
-}
-.flex-11-5 {
-  flex: 5;
-}
-.flex-11-6 {
-  flex: 6;
-}
-.flex-11-7 {
-  flex: 7;
-}
-.flex-11-8 {
-  flex: 8;
-}
-.flex-11-9 {
-  flex: 9;
-}
-.flex-11-10 {
-  flex: 10;
-}
-.flex-11-11 {
-  flex: 11;
-}
-.flex-11-12 {
-  flex: 12;
+  flex: 11 12;
 }
 .flex-12 {
   flex: 12;
 }
 .flex-12-0 {
-  flex: 0;
-}
-.flex-12-0 {
-  flex: 0;
+  flex: 12 0;
 }
 .flex-12-1 {
-  flex: 1;
+  flex: 12 1;
 }
 .flex-12-2 {
-  flex: 2;
+  flex: 12 2;
 }
 .flex-12-3 {
-  flex: 3;
+  flex: 12 3;
 }
 .flex-12-4 {
-  flex: 4;
+  flex: 12 4;
 }
 .flex-12-5 {
-  flex: 5;
+  flex: 12 5;
 }
 .flex-12-6 {
-  flex: 6;
+  flex: 12 6;
 }
 .flex-12-7 {
-  flex: 7;
+  flex: 12 7;
 }
 .flex-12-8 {
-  flex: 8;
+  flex: 12 8;
 }
 .flex-12-9 {
-  flex: 9;
+  flex: 12 9;
 }
 .flex-12-10 {
-  flex: 10;
+  flex: 12 10;
 }
 .flex-12-11 {
-  flex: 11;
+  flex: 12 11;
 }
 .flex-12-12 {
-  flex: 12;
-}
-.flex-12-1 {
-  flex: 1;
-}
-.flex-12-0 {
-  flex: 0;
-}
-.flex-12-1 {
-  flex: 1;
-}
-.flex-12-2 {
-  flex: 2;
-}
-.flex-12-3 {
-  flex: 3;
-}
-.flex-12-4 {
-  flex: 4;
-}
-.flex-12-5 {
-  flex: 5;
-}
-.flex-12-6 {
-  flex: 6;
-}
-.flex-12-7 {
-  flex: 7;
-}
-.flex-12-8 {
-  flex: 8;
-}
-.flex-12-9 {
-  flex: 9;
-}
-.flex-12-10 {
-  flex: 10;
-}
-.flex-12-11 {
-  flex: 11;
-}
-.flex-12-12 {
-  flex: 12;
-}
-.flex-12-2 {
-  flex: 2;
-}
-.flex-12-0 {
-  flex: 0;
-}
-.flex-12-1 {
-  flex: 1;
-}
-.flex-12-2 {
-  flex: 2;
-}
-.flex-12-3 {
-  flex: 3;
-}
-.flex-12-4 {
-  flex: 4;
-}
-.flex-12-5 {
-  flex: 5;
-}
-.flex-12-6 {
-  flex: 6;
-}
-.flex-12-7 {
-  flex: 7;
-}
-.flex-12-8 {
-  flex: 8;
-}
-.flex-12-9 {
-  flex: 9;
-}
-.flex-12-10 {
-  flex: 10;
-}
-.flex-12-11 {
-  flex: 11;
-}
-.flex-12-12 {
-  flex: 12;
-}
-.flex-12-3 {
-  flex: 3;
-}
-.flex-12-0 {
-  flex: 0;
-}
-.flex-12-1 {
-  flex: 1;
-}
-.flex-12-2 {
-  flex: 2;
-}
-.flex-12-3 {
-  flex: 3;
-}
-.flex-12-4 {
-  flex: 4;
-}
-.flex-12-5 {
-  flex: 5;
-}
-.flex-12-6 {
-  flex: 6;
-}
-.flex-12-7 {
-  flex: 7;
-}
-.flex-12-8 {
-  flex: 8;
-}
-.flex-12-9 {
-  flex: 9;
-}
-.flex-12-10 {
-  flex: 10;
-}
-.flex-12-11 {
-  flex: 11;
-}
-.flex-12-12 {
-  flex: 12;
-}
-.flex-12-4 {
-  flex: 4;
-}
-.flex-12-0 {
-  flex: 0;
-}
-.flex-12-1 {
-  flex: 1;
-}
-.flex-12-2 {
-  flex: 2;
-}
-.flex-12-3 {
-  flex: 3;
-}
-.flex-12-4 {
-  flex: 4;
-}
-.flex-12-5 {
-  flex: 5;
-}
-.flex-12-6 {
-  flex: 6;
-}
-.flex-12-7 {
-  flex: 7;
-}
-.flex-12-8 {
-  flex: 8;
-}
-.flex-12-9 {
-  flex: 9;
-}
-.flex-12-10 {
-  flex: 10;
-}
-.flex-12-11 {
-  flex: 11;
-}
-.flex-12-12 {
-  flex: 12;
-}
-.flex-12-5 {
-  flex: 5;
-}
-.flex-12-0 {
-  flex: 0;
-}
-.flex-12-1 {
-  flex: 1;
-}
-.flex-12-2 {
-  flex: 2;
-}
-.flex-12-3 {
-  flex: 3;
-}
-.flex-12-4 {
-  flex: 4;
-}
-.flex-12-5 {
-  flex: 5;
-}
-.flex-12-6 {
-  flex: 6;
-}
-.flex-12-7 {
-  flex: 7;
-}
-.flex-12-8 {
-  flex: 8;
-}
-.flex-12-9 {
-  flex: 9;
-}
-.flex-12-10 {
-  flex: 10;
-}
-.flex-12-11 {
-  flex: 11;
-}
-.flex-12-12 {
-  flex: 12;
-}
-.flex-12-6 {
-  flex: 6;
-}
-.flex-12-0 {
-  flex: 0;
-}
-.flex-12-1 {
-  flex: 1;
-}
-.flex-12-2 {
-  flex: 2;
-}
-.flex-12-3 {
-  flex: 3;
-}
-.flex-12-4 {
-  flex: 4;
-}
-.flex-12-5 {
-  flex: 5;
-}
-.flex-12-6 {
-  flex: 6;
-}
-.flex-12-7 {
-  flex: 7;
-}
-.flex-12-8 {
-  flex: 8;
-}
-.flex-12-9 {
-  flex: 9;
-}
-.flex-12-10 {
-  flex: 10;
-}
-.flex-12-11 {
-  flex: 11;
-}
-.flex-12-12 {
-  flex: 12;
-}
-.flex-12-7 {
-  flex: 7;
-}
-.flex-12-0 {
-  flex: 0;
-}
-.flex-12-1 {
-  flex: 1;
-}
-.flex-12-2 {
-  flex: 2;
-}
-.flex-12-3 {
-  flex: 3;
-}
-.flex-12-4 {
-  flex: 4;
-}
-.flex-12-5 {
-  flex: 5;
-}
-.flex-12-6 {
-  flex: 6;
-}
-.flex-12-7 {
-  flex: 7;
-}
-.flex-12-8 {
-  flex: 8;
-}
-.flex-12-9 {
-  flex: 9;
-}
-.flex-12-10 {
-  flex: 10;
-}
-.flex-12-11 {
-  flex: 11;
-}
-.flex-12-12 {
-  flex: 12;
-}
-.flex-12-8 {
-  flex: 8;
-}
-.flex-12-0 {
-  flex: 0;
-}
-.flex-12-1 {
-  flex: 1;
-}
-.flex-12-2 {
-  flex: 2;
-}
-.flex-12-3 {
-  flex: 3;
-}
-.flex-12-4 {
-  flex: 4;
-}
-.flex-12-5 {
-  flex: 5;
-}
-.flex-12-6 {
-  flex: 6;
-}
-.flex-12-7 {
-  flex: 7;
-}
-.flex-12-8 {
-  flex: 8;
-}
-.flex-12-9 {
-  flex: 9;
-}
-.flex-12-10 {
-  flex: 10;
-}
-.flex-12-11 {
-  flex: 11;
-}
-.flex-12-12 {
-  flex: 12;
-}
-.flex-12-9 {
-  flex: 9;
-}
-.flex-12-0 {
-  flex: 0;
-}
-.flex-12-1 {
-  flex: 1;
-}
-.flex-12-2 {
-  flex: 2;
-}
-.flex-12-3 {
-  flex: 3;
-}
-.flex-12-4 {
-  flex: 4;
-}
-.flex-12-5 {
-  flex: 5;
-}
-.flex-12-6 {
-  flex: 6;
-}
-.flex-12-7 {
-  flex: 7;
-}
-.flex-12-8 {
-  flex: 8;
-}
-.flex-12-9 {
-  flex: 9;
-}
-.flex-12-10 {
-  flex: 10;
-}
-.flex-12-11 {
-  flex: 11;
-}
-.flex-12-12 {
-  flex: 12;
-}
-.flex-12-10 {
-  flex: 10;
-}
-.flex-12-0 {
-  flex: 0;
-}
-.flex-12-1 {
-  flex: 1;
-}
-.flex-12-2 {
-  flex: 2;
-}
-.flex-12-3 {
-  flex: 3;
-}
-.flex-12-4 {
-  flex: 4;
-}
-.flex-12-5 {
-  flex: 5;
-}
-.flex-12-6 {
-  flex: 6;
-}
-.flex-12-7 {
-  flex: 7;
-}
-.flex-12-8 {
-  flex: 8;
-}
-.flex-12-9 {
-  flex: 9;
-}
-.flex-12-10 {
-  flex: 10;
-}
-.flex-12-11 {
-  flex: 11;
-}
-.flex-12-12 {
-  flex: 12;
-}
-.flex-12-11 {
-  flex: 11;
-}
-.flex-12-0 {
-  flex: 0;
-}
-.flex-12-1 {
-  flex: 1;
-}
-.flex-12-2 {
-  flex: 2;
-}
-.flex-12-3 {
-  flex: 3;
-}
-.flex-12-4 {
-  flex: 4;
-}
-.flex-12-5 {
-  flex: 5;
-}
-.flex-12-6 {
-  flex: 6;
-}
-.flex-12-7 {
-  flex: 7;
-}
-.flex-12-8 {
-  flex: 8;
-}
-.flex-12-9 {
-  flex: 9;
-}
-.flex-12-10 {
-  flex: 10;
-}
-.flex-12-11 {
-  flex: 11;
-}
-.flex-12-12 {
-  flex: 12;
-}
-.flex-12-12 {
-  flex: 12;
-}
-.flex-12-0 {
-  flex: 0;
-}
-.flex-12-1 {
-  flex: 1;
-}
-.flex-12-2 {
-  flex: 2;
-}
-.flex-12-3 {
-  flex: 3;
-}
-.flex-12-4 {
-  flex: 4;
-}
-.flex-12-5 {
-  flex: 5;
-}
-.flex-12-6 {
-  flex: 6;
-}
-.flex-12-7 {
-  flex: 7;
-}
-.flex-12-8 {
-  flex: 8;
-}
-.flex-12-9 {
-  flex: 9;
-}
-.flex-12-10 {
-  flex: 10;
-}
-.flex-12-11 {
-  flex: 11;
-}
-.flex-12-12 {
-  flex: 12;
+  flex: 12 12;
 }
 .flex-direction-row {
   flex-direction: row !important;
@@ -7917,19 +1326,24 @@ body:where(.mini, #mini).dark-mode p a:not(.btn, .wh-btn, .wh-btn-invert, .wh-bt
 }
 
 @media (min-width: 0) {
-  zero- .none, zero- .display-none {
+  .zero-none, .zero-display-none {
     display: none !important;
   }
-  zero- .flex, zero- .display-flex {
+  .zero-flex, .zero-display-flex {
     display: flex !important;
+    gap: var(--gap-y) var(--gap-x);
   }
-  zero- .block, zero- .display-block {
+  .zero-inline-flex, .zero-display-inline-flex {
+    display: inline-flex !important;
+    gap: var(--gap-y) var(--gap-x);
+  }
+  .zero-block, .zero-display-block {
     display: block !important;
   }
-  zero- .inline-block, zero- .display-inline-block {
+  .zero-inline-block, .zero-display-inline-block {
     display: inline-block !important;
   }
-  zero- .inline, zero- .display-inline {
+  .zero-inline, .zero-display-inline {
     display: inline !important;
   }
   .zero-order-1 {
@@ -7968,261 +1382,231 @@ body:where(.mini, #mini).dark-mode p a:not(.btn, .wh-btn, .wh-btn-invert, .wh-bt
   .zero-order-12 {
     order: 12 !important;
   }
-  .zero-gap,
-  .zero-g {
+  .zero-gap, .zero-g {
     --gap-x: calc( var(--basic-gap) * 1 );
     --gap-y: calc( var(--basic-gap) * 1 );
   }
-  .zero-gap-0,
-  .zero-g-0 {
+  .zero-gap-0, .zero-g-0 {
     --gap-x: calc( var(--basic-gap) * 0 )!important;
     --gap-y: calc( var(--basic-gap) * 0 )!important;
   }
-  .zero-gapy-0,
-  .zero-gap-y-0 {
+  .zero-gapy-0, .zero-gap-y-0 {
     --gap-y: calc( var(--basic-gap) * 0 )!important;
   }
-  .zero-gapx-0,
-  .zero-gap-x-0 {
+  .zero-gapx-0, .zero-gap-x-0 {
     --gap-x: calc( var(--basic-gap) * 0 )!important;
   }
-  .zero-gap-025,
-  .zero-g-025 {
+  .zero-gap-025, .zero-g-025 {
     --gap-x: calc( var(--basic-gap) * 0.25 )!important;
     --gap-y: calc( var(--basic-gap) * 0.25 )!important;
   }
-  .zero-gapy-025,
-  .zero-gap-y-025 {
+  .zero-gapy-025, .zero-gap-y-025 {
     --gap-y: calc( var(--basic-gap) * 0.25 )!important;
   }
-  .zero-gapx-025,
-  .zero-gap-x-025 {
+  .zero-gapx-025, .zero-gap-x-025 {
     --gap-x: calc( var(--basic-gap) * 0.25 )!important;
   }
-  .zero-gap-05,
-  .zero-g-05 {
+  .zero-gap-05, .zero-g-05 {
     --gap-x: calc( var(--basic-gap) * 0.5 )!important;
     --gap-y: calc( var(--basic-gap) * 0.5 )!important;
   }
-  .zero-gapy-05,
-  .zero-gap-y-05 {
+  .zero-gapy-05, .zero-gap-y-05 {
     --gap-y: calc( var(--basic-gap) * 0.5 )!important;
   }
-  .zero-gapx-05,
-  .zero-gap-x-05 {
+  .zero-gapx-05, .zero-gap-x-05 {
     --gap-x: calc( var(--basic-gap) * 0.5 )!important;
   }
-  .zero-gap-075,
-  .zero-g-075 {
+  .zero-gap-075, .zero-g-075 {
     --gap-x: calc( var(--basic-gap) * 0.75 )!important;
     --gap-y: calc( var(--basic-gap) * 0.75 )!important;
   }
-  .zero-gapy-075,
-  .zero-gap-y-075 {
+  .zero-gapy-075, .zero-gap-y-075 {
     --gap-y: calc( var(--basic-gap) * 0.75 )!important;
   }
-  .zero-gapx-075,
-  .zero-gap-x-075 {
+  .zero-gapx-075, .zero-gap-x-075 {
     --gap-x: calc( var(--basic-gap) * 0.75 )!important;
   }
-  .zero-gap-1,
-  .zero-g-1 {
+  .zero-gap-1, .zero-g-1 {
     --gap-x: calc( var(--basic-gap) * 1 )!important;
     --gap-y: calc( var(--basic-gap) * 1 )!important;
   }
-  .zero-gapy-1,
-  .zero-gap-y-1 {
+  .zero-gapy-1, .zero-gap-y-1 {
     --gap-y: calc( var(--basic-gap) * 1 )!important;
   }
-  .zero-gapx-1,
-  .zero-gap-x-1 {
+  .zero-gapx-1, .zero-gap-x-1 {
     --gap-x: calc( var(--basic-gap) * 1 )!important;
   }
-  .zero-gap-15,
-  .zero-g-15 {
+  .zero-gap-15, .zero-g-15 {
     --gap-x: calc( var(--basic-gap) * 1.5 )!important;
     --gap-y: calc( var(--basic-gap) * 1.5 )!important;
   }
-  .zero-gapy-15,
-  .zero-gap-y-15 {
+  .zero-gapy-15, .zero-gap-y-15 {
     --gap-y: calc( var(--basic-gap) * 1.5 )!important;
   }
-  .zero-gapx-15,
-  .zero-gap-x-15 {
+  .zero-gapx-15, .zero-gap-x-15 {
     --gap-x: calc( var(--basic-gap) * 1.5 )!important;
   }
-  .zero-gap-2,
-  .zero-g-2 {
+  .zero-gap-2, .zero-g-2 {
     --gap-x: calc( var(--basic-gap) * 2 )!important;
     --gap-y: calc( var(--basic-gap) * 2 )!important;
   }
-  .zero-gapy-2,
-  .zero-gap-y-2 {
+  .zero-gapy-2, .zero-gap-y-2 {
     --gap-y: calc( var(--basic-gap) * 2 )!important;
   }
-  .zero-gapx-2,
-  .zero-gap-x-2 {
+  .zero-gapx-2, .zero-gap-x-2 {
     --gap-x: calc( var(--basic-gap) * 2 )!important;
   }
-  .zero-gap-3,
-  .zero-g-3 {
+  .zero-gap-3, .zero-g-3 {
     --gap-x: calc( var(--basic-gap) * 3 )!important;
     --gap-y: calc( var(--basic-gap) * 3 )!important;
   }
-  .zero-gapy-3,
-  .zero-gap-y-3 {
+  .zero-gapy-3, .zero-gap-y-3 {
     --gap-y: calc( var(--basic-gap) * 3 )!important;
   }
-  .zero-gapx-3,
-  .zero-gap-x-3 {
+  .zero-gapx-3, .zero-gap-x-3 {
     --gap-x: calc( var(--basic-gap) * 3 )!important;
   }
-  .zero-gap-4,
-  .zero-g-4 {
+  .zero-gap-4, .zero-g-4 {
     --gap-x: calc( var(--basic-gap) * 4 )!important;
     --gap-y: calc( var(--basic-gap) * 4 )!important;
   }
-  .zero-gapy-4,
-  .zero-gap-y-4 {
+  .zero-gapy-4, .zero-gap-y-4 {
     --gap-y: calc( var(--basic-gap) * 4 )!important;
   }
-  .zero-gapx-4,
-  .zero-gap-x-4 {
+  .zero-gapx-4, .zero-gap-x-4 {
     --gap-x: calc( var(--basic-gap) * 4 )!important;
   }
-  .zero-gap-5,
-  .zero-g-5 {
+  .zero-gap-5, .zero-g-5 {
     --gap-x: calc( var(--basic-gap) * 5 )!important;
     --gap-y: calc( var(--basic-gap) * 5 )!important;
   }
-  .zero-gapy-5,
-  .zero-gap-y-5 {
+  .zero-gapy-5, .zero-gap-y-5 {
     --gap-y: calc( var(--basic-gap) * 5 )!important;
   }
-  .zero-gapx-5,
-  .zero-gap-x-5 {
+  .zero-gapx-5, .zero-gap-x-5 {
     --gap-x: calc( var(--basic-gap) * 5 )!important;
   }
-  .zero-gap-10,
-  .zero-g-10 {
+  .zero-gap-10, .zero-g-10 {
     --gap-x: calc( var(--basic-gap) * 10 )!important;
     --gap-y: calc( var(--basic-gap) * 10 )!important;
   }
-  .zero-gapy-10,
-  .zero-gap-y-10 {
+  .zero-gapy-10, .zero-gap-y-10 {
     --gap-y: calc( var(--basic-gap) * 10 )!important;
   }
-  .zero-gapx-10,
-  .zero-gap-x-10 {
+  .zero-gapx-10, .zero-gap-x-10 {
     --gap-x: calc( var(--basic-gap) * 10 )!important;
   }
-  .zero-gap-20,
-  .zero-g-20 {
+  .zero-gap-20, .zero-g-20 {
     --gap-x: calc( var(--basic-gap) * 20 )!important;
     --gap-y: calc( var(--basic-gap) * 20 )!important;
   }
-  .zero-gapy-20,
-  .zero-gap-y-20 {
+  .zero-gapy-20, .zero-gap-y-20 {
     --gap-y: calc( var(--basic-gap) * 20 )!important;
   }
-  .zero-gapx-20,
-  .zero-gap-x-20 {
+  .zero-gapx-20, .zero-gap-x-20 {
     --gap-x: calc( var(--basic-gap) * 20 )!important;
   }
-  zero- .flex-direction-row {
+  .zero-flex-direction-row {
     flex-direction: row !important;
   }
-  zero- .flex-direction-row-reverse {
+  .zero-flex-direction-row-reverse {
     flex-direction: row-reverse !important;
   }
-  zero- .flex-direction-column {
+  .zero-flex-direction-column {
     flex-direction: column !important;
   }
-  zero- .flex-direction-column-reverse {
+  .zero-flex-direction-column-reverse {
     flex-direction: column-reverse !important;
   }
-  zero- .flex-wrap-wrap {
+  .zero-flex-row {
+    flex-direction: row !important;
+  }
+  .zero-flex-column {
+    flex-direction: column !important;
+  }
+  .zero-flex-wrap {
     flex-wrap: wrap !important;
   }
-  zero- .flex-wrap {
+  .zero-flex-no-wrap, .zero-flex-nowrap {
     flex-wrap: nowrap !important;
   }
-  zero- .flex-no-wrap, zero- .flex-nowrap {
-    flex-wrap: nowrap !important;
-  }
-  zero- .flex-flow-row-wrap {
+  .zero-flex-flow-row-wrap {
     flex-flow: row wrap;
   }
-  zero- .flex-flow-row-nowrap {
+  .zero-flex-flow-row-nowrap {
     flex-flow: row nowrap;
   }
-  zero- .flex-flow-column-wrap {
+  .zero-flex-flow-column-wrap {
     flex-flow: column wrap;
   }
-  zero- .flex-flow-column-nowrap {
+  .zero-flex-flow-column-nowrap {
     flex-flow: column nowrap;
   }
-  zero- .justify-content-start {
+  .zero-justify-content-start {
     justify-content: flex-start !important;
   }
-  zero- .justify-content-end {
+  .zero-justify-content-end {
     justify-content: flex-end !important;
   }
-  zero- .justify-content-center {
+  .zero-justify-content-center {
     justify-content: center !important;
   }
-  zero- .justify-content-between {
+  .zero-justify-content-between {
     justify-content: space-between !important;
   }
-  zero- .justify-content-around {
+  .zero-justify-content-around {
     justify-content: space-around !important;
   }
-  zero- .align-content-start {
+  .zero-align-content-start {
     align-content: flex-start !important;
   }
-  zero- .align-content-end {
+  .zero-align-content-end {
     align-content: flex-end !important;
   }
-  zero- .align-content-center {
+  .zero-align-content-center {
     align-content: center !important;
   }
-  zero- .align-content-stretch {
+  .zero-align-content-stretch {
     align-content: stretch !important;
   }
-  zero- .align-content-between {
+  .zero-align-content-between {
     align-content: space-between !important;
   }
-  zero- .align-content-around {
+  .zero-align-content-around {
     align-content: space-around !important;
   }
-  zero- .align-items-start {
+  .zero-align-items-start {
     align-items: flex-start !important;
   }
-  zero- .align-items-end {
+  .zero-align-items-end {
     align-items: flex-end !important;
   }
-  zero- .align-items-center {
+  .zero-align-items-center {
     align-items: center !important;
   }
-  zero- .align-items-stretch {
+  .zero-align-items-stretch {
     align-items: stretch !important;
   }
 }
-
 @media (min-width: 576px) {
-  sm- .none, sm- .display-none {
+  .sm-none, .sm-display-none {
     display: none !important;
   }
-  sm- .flex, sm- .display-flex {
+  .sm-flex, .sm-display-flex {
     display: flex !important;
+    gap: var(--gap-y) var(--gap-x);
   }
-  sm- .block, sm- .display-block {
+  .sm-inline-flex, .sm-display-inline-flex {
+    display: inline-flex !important;
+    gap: var(--gap-y) var(--gap-x);
+  }
+  .sm-block, .sm-display-block {
     display: block !important;
   }
-  sm- .inline-block, sm- .display-inline-block {
+  .sm-inline-block, .sm-display-inline-block {
     display: inline-block !important;
   }
-  sm- .inline, sm- .display-inline {
+  .sm-inline, .sm-display-inline {
     display: inline !important;
   }
   .sm-order-1 {
@@ -8261,261 +1645,231 @@ body:where(.mini, #mini).dark-mode p a:not(.btn, .wh-btn, .wh-btn-invert, .wh-bt
   .sm-order-12 {
     order: 12 !important;
   }
-  .sm-gap,
-  .sm-g {
+  .sm-gap, .sm-g {
     --gap-x: calc( var(--basic-gap) * 1 );
     --gap-y: calc( var(--basic-gap) * 1 );
   }
-  .sm-gap-0,
-  .sm-g-0 {
+  .sm-gap-0, .sm-g-0 {
     --gap-x: calc( var(--basic-gap) * 0 )!important;
     --gap-y: calc( var(--basic-gap) * 0 )!important;
   }
-  .sm-gapy-0,
-  .sm-gap-y-0 {
+  .sm-gapy-0, .sm-gap-y-0 {
     --gap-y: calc( var(--basic-gap) * 0 )!important;
   }
-  .sm-gapx-0,
-  .sm-gap-x-0 {
+  .sm-gapx-0, .sm-gap-x-0 {
     --gap-x: calc( var(--basic-gap) * 0 )!important;
   }
-  .sm-gap-025,
-  .sm-g-025 {
+  .sm-gap-025, .sm-g-025 {
     --gap-x: calc( var(--basic-gap) * 0.25 )!important;
     --gap-y: calc( var(--basic-gap) * 0.25 )!important;
   }
-  .sm-gapy-025,
-  .sm-gap-y-025 {
+  .sm-gapy-025, .sm-gap-y-025 {
     --gap-y: calc( var(--basic-gap) * 0.25 )!important;
   }
-  .sm-gapx-025,
-  .sm-gap-x-025 {
+  .sm-gapx-025, .sm-gap-x-025 {
     --gap-x: calc( var(--basic-gap) * 0.25 )!important;
   }
-  .sm-gap-05,
-  .sm-g-05 {
+  .sm-gap-05, .sm-g-05 {
     --gap-x: calc( var(--basic-gap) * 0.5 )!important;
     --gap-y: calc( var(--basic-gap) * 0.5 )!important;
   }
-  .sm-gapy-05,
-  .sm-gap-y-05 {
+  .sm-gapy-05, .sm-gap-y-05 {
     --gap-y: calc( var(--basic-gap) * 0.5 )!important;
   }
-  .sm-gapx-05,
-  .sm-gap-x-05 {
+  .sm-gapx-05, .sm-gap-x-05 {
     --gap-x: calc( var(--basic-gap) * 0.5 )!important;
   }
-  .sm-gap-075,
-  .sm-g-075 {
+  .sm-gap-075, .sm-g-075 {
     --gap-x: calc( var(--basic-gap) * 0.75 )!important;
     --gap-y: calc( var(--basic-gap) * 0.75 )!important;
   }
-  .sm-gapy-075,
-  .sm-gap-y-075 {
+  .sm-gapy-075, .sm-gap-y-075 {
     --gap-y: calc( var(--basic-gap) * 0.75 )!important;
   }
-  .sm-gapx-075,
-  .sm-gap-x-075 {
+  .sm-gapx-075, .sm-gap-x-075 {
     --gap-x: calc( var(--basic-gap) * 0.75 )!important;
   }
-  .sm-gap-1,
-  .sm-g-1 {
+  .sm-gap-1, .sm-g-1 {
     --gap-x: calc( var(--basic-gap) * 1 )!important;
     --gap-y: calc( var(--basic-gap) * 1 )!important;
   }
-  .sm-gapy-1,
-  .sm-gap-y-1 {
+  .sm-gapy-1, .sm-gap-y-1 {
     --gap-y: calc( var(--basic-gap) * 1 )!important;
   }
-  .sm-gapx-1,
-  .sm-gap-x-1 {
+  .sm-gapx-1, .sm-gap-x-1 {
     --gap-x: calc( var(--basic-gap) * 1 )!important;
   }
-  .sm-gap-15,
-  .sm-g-15 {
+  .sm-gap-15, .sm-g-15 {
     --gap-x: calc( var(--basic-gap) * 1.5 )!important;
     --gap-y: calc( var(--basic-gap) * 1.5 )!important;
   }
-  .sm-gapy-15,
-  .sm-gap-y-15 {
+  .sm-gapy-15, .sm-gap-y-15 {
     --gap-y: calc( var(--basic-gap) * 1.5 )!important;
   }
-  .sm-gapx-15,
-  .sm-gap-x-15 {
+  .sm-gapx-15, .sm-gap-x-15 {
     --gap-x: calc( var(--basic-gap) * 1.5 )!important;
   }
-  .sm-gap-2,
-  .sm-g-2 {
+  .sm-gap-2, .sm-g-2 {
     --gap-x: calc( var(--basic-gap) * 2 )!important;
     --gap-y: calc( var(--basic-gap) * 2 )!important;
   }
-  .sm-gapy-2,
-  .sm-gap-y-2 {
+  .sm-gapy-2, .sm-gap-y-2 {
     --gap-y: calc( var(--basic-gap) * 2 )!important;
   }
-  .sm-gapx-2,
-  .sm-gap-x-2 {
+  .sm-gapx-2, .sm-gap-x-2 {
     --gap-x: calc( var(--basic-gap) * 2 )!important;
   }
-  .sm-gap-3,
-  .sm-g-3 {
+  .sm-gap-3, .sm-g-3 {
     --gap-x: calc( var(--basic-gap) * 3 )!important;
     --gap-y: calc( var(--basic-gap) * 3 )!important;
   }
-  .sm-gapy-3,
-  .sm-gap-y-3 {
+  .sm-gapy-3, .sm-gap-y-3 {
     --gap-y: calc( var(--basic-gap) * 3 )!important;
   }
-  .sm-gapx-3,
-  .sm-gap-x-3 {
+  .sm-gapx-3, .sm-gap-x-3 {
     --gap-x: calc( var(--basic-gap) * 3 )!important;
   }
-  .sm-gap-4,
-  .sm-g-4 {
+  .sm-gap-4, .sm-g-4 {
     --gap-x: calc( var(--basic-gap) * 4 )!important;
     --gap-y: calc( var(--basic-gap) * 4 )!important;
   }
-  .sm-gapy-4,
-  .sm-gap-y-4 {
+  .sm-gapy-4, .sm-gap-y-4 {
     --gap-y: calc( var(--basic-gap) * 4 )!important;
   }
-  .sm-gapx-4,
-  .sm-gap-x-4 {
+  .sm-gapx-4, .sm-gap-x-4 {
     --gap-x: calc( var(--basic-gap) * 4 )!important;
   }
-  .sm-gap-5,
-  .sm-g-5 {
+  .sm-gap-5, .sm-g-5 {
     --gap-x: calc( var(--basic-gap) * 5 )!important;
     --gap-y: calc( var(--basic-gap) * 5 )!important;
   }
-  .sm-gapy-5,
-  .sm-gap-y-5 {
+  .sm-gapy-5, .sm-gap-y-5 {
     --gap-y: calc( var(--basic-gap) * 5 )!important;
   }
-  .sm-gapx-5,
-  .sm-gap-x-5 {
+  .sm-gapx-5, .sm-gap-x-5 {
     --gap-x: calc( var(--basic-gap) * 5 )!important;
   }
-  .sm-gap-10,
-  .sm-g-10 {
+  .sm-gap-10, .sm-g-10 {
     --gap-x: calc( var(--basic-gap) * 10 )!important;
     --gap-y: calc( var(--basic-gap) * 10 )!important;
   }
-  .sm-gapy-10,
-  .sm-gap-y-10 {
+  .sm-gapy-10, .sm-gap-y-10 {
     --gap-y: calc( var(--basic-gap) * 10 )!important;
   }
-  .sm-gapx-10,
-  .sm-gap-x-10 {
+  .sm-gapx-10, .sm-gap-x-10 {
     --gap-x: calc( var(--basic-gap) * 10 )!important;
   }
-  .sm-gap-20,
-  .sm-g-20 {
+  .sm-gap-20, .sm-g-20 {
     --gap-x: calc( var(--basic-gap) * 20 )!important;
     --gap-y: calc( var(--basic-gap) * 20 )!important;
   }
-  .sm-gapy-20,
-  .sm-gap-y-20 {
+  .sm-gapy-20, .sm-gap-y-20 {
     --gap-y: calc( var(--basic-gap) * 20 )!important;
   }
-  .sm-gapx-20,
-  .sm-gap-x-20 {
+  .sm-gapx-20, .sm-gap-x-20 {
     --gap-x: calc( var(--basic-gap) * 20 )!important;
   }
-  sm- .flex-direction-row {
+  .sm-flex-direction-row {
     flex-direction: row !important;
   }
-  sm- .flex-direction-row-reverse {
+  .sm-flex-direction-row-reverse {
     flex-direction: row-reverse !important;
   }
-  sm- .flex-direction-column {
+  .sm-flex-direction-column {
     flex-direction: column !important;
   }
-  sm- .flex-direction-column-reverse {
+  .sm-flex-direction-column-reverse {
     flex-direction: column-reverse !important;
   }
-  sm- .flex-wrap-wrap {
+  .sm-flex-row {
+    flex-direction: row !important;
+  }
+  .sm-flex-column {
+    flex-direction: column !important;
+  }
+  .sm-flex-wrap {
     flex-wrap: wrap !important;
   }
-  sm- .flex-wrap {
+  .sm-flex-no-wrap, .sm-flex-nowrap {
     flex-wrap: nowrap !important;
   }
-  sm- .flex-no-wrap, sm- .flex-nowrap {
-    flex-wrap: nowrap !important;
-  }
-  sm- .flex-flow-row-wrap {
+  .sm-flex-flow-row-wrap {
     flex-flow: row wrap;
   }
-  sm- .flex-flow-row-nowrap {
+  .sm-flex-flow-row-nowrap {
     flex-flow: row nowrap;
   }
-  sm- .flex-flow-column-wrap {
+  .sm-flex-flow-column-wrap {
     flex-flow: column wrap;
   }
-  sm- .flex-flow-column-nowrap {
+  .sm-flex-flow-column-nowrap {
     flex-flow: column nowrap;
   }
-  sm- .justify-content-start {
+  .sm-justify-content-start {
     justify-content: flex-start !important;
   }
-  sm- .justify-content-end {
+  .sm-justify-content-end {
     justify-content: flex-end !important;
   }
-  sm- .justify-content-center {
+  .sm-justify-content-center {
     justify-content: center !important;
   }
-  sm- .justify-content-between {
+  .sm-justify-content-between {
     justify-content: space-between !important;
   }
-  sm- .justify-content-around {
+  .sm-justify-content-around {
     justify-content: space-around !important;
   }
-  sm- .align-content-start {
+  .sm-align-content-start {
     align-content: flex-start !important;
   }
-  sm- .align-content-end {
+  .sm-align-content-end {
     align-content: flex-end !important;
   }
-  sm- .align-content-center {
+  .sm-align-content-center {
     align-content: center !important;
   }
-  sm- .align-content-stretch {
+  .sm-align-content-stretch {
     align-content: stretch !important;
   }
-  sm- .align-content-between {
+  .sm-align-content-between {
     align-content: space-between !important;
   }
-  sm- .align-content-around {
+  .sm-align-content-around {
     align-content: space-around !important;
   }
-  sm- .align-items-start {
+  .sm-align-items-start {
     align-items: flex-start !important;
   }
-  sm- .align-items-end {
+  .sm-align-items-end {
     align-items: flex-end !important;
   }
-  sm- .align-items-center {
+  .sm-align-items-center {
     align-items: center !important;
   }
-  sm- .align-items-stretch {
+  .sm-align-items-stretch {
     align-items: stretch !important;
   }
 }
-
 @media (min-width: 768px) {
-  md- .none, md- .display-none {
+  .md-none, .md-display-none {
     display: none !important;
   }
-  md- .flex, md- .display-flex {
+  .md-flex, .md-display-flex {
     display: flex !important;
+    gap: var(--gap-y) var(--gap-x);
   }
-  md- .block, md- .display-block {
+  .md-inline-flex, .md-display-inline-flex {
+    display: inline-flex !important;
+    gap: var(--gap-y) var(--gap-x);
+  }
+  .md-block, .md-display-block {
     display: block !important;
   }
-  md- .inline-block, md- .display-inline-block {
+  .md-inline-block, .md-display-inline-block {
     display: inline-block !important;
   }
-  md- .inline, md- .display-inline {
+  .md-inline, .md-display-inline {
     display: inline !important;
   }
   .md-order-1 {
@@ -8554,261 +1908,231 @@ body:where(.mini, #mini).dark-mode p a:not(.btn, .wh-btn, .wh-btn-invert, .wh-bt
   .md-order-12 {
     order: 12 !important;
   }
-  .md-gap,
-  .md-g {
+  .md-gap, .md-g {
     --gap-x: calc( var(--basic-gap) * 1 );
     --gap-y: calc( var(--basic-gap) * 1 );
   }
-  .md-gap-0,
-  .md-g-0 {
+  .md-gap-0, .md-g-0 {
     --gap-x: calc( var(--basic-gap) * 0 )!important;
     --gap-y: calc( var(--basic-gap) * 0 )!important;
   }
-  .md-gapy-0,
-  .md-gap-y-0 {
+  .md-gapy-0, .md-gap-y-0 {
     --gap-y: calc( var(--basic-gap) * 0 )!important;
   }
-  .md-gapx-0,
-  .md-gap-x-0 {
+  .md-gapx-0, .md-gap-x-0 {
     --gap-x: calc( var(--basic-gap) * 0 )!important;
   }
-  .md-gap-025,
-  .md-g-025 {
+  .md-gap-025, .md-g-025 {
     --gap-x: calc( var(--basic-gap) * 0.25 )!important;
     --gap-y: calc( var(--basic-gap) * 0.25 )!important;
   }
-  .md-gapy-025,
-  .md-gap-y-025 {
+  .md-gapy-025, .md-gap-y-025 {
     --gap-y: calc( var(--basic-gap) * 0.25 )!important;
   }
-  .md-gapx-025,
-  .md-gap-x-025 {
+  .md-gapx-025, .md-gap-x-025 {
     --gap-x: calc( var(--basic-gap) * 0.25 )!important;
   }
-  .md-gap-05,
-  .md-g-05 {
+  .md-gap-05, .md-g-05 {
     --gap-x: calc( var(--basic-gap) * 0.5 )!important;
     --gap-y: calc( var(--basic-gap) * 0.5 )!important;
   }
-  .md-gapy-05,
-  .md-gap-y-05 {
+  .md-gapy-05, .md-gap-y-05 {
     --gap-y: calc( var(--basic-gap) * 0.5 )!important;
   }
-  .md-gapx-05,
-  .md-gap-x-05 {
+  .md-gapx-05, .md-gap-x-05 {
     --gap-x: calc( var(--basic-gap) * 0.5 )!important;
   }
-  .md-gap-075,
-  .md-g-075 {
+  .md-gap-075, .md-g-075 {
     --gap-x: calc( var(--basic-gap) * 0.75 )!important;
     --gap-y: calc( var(--basic-gap) * 0.75 )!important;
   }
-  .md-gapy-075,
-  .md-gap-y-075 {
+  .md-gapy-075, .md-gap-y-075 {
     --gap-y: calc( var(--basic-gap) * 0.75 )!important;
   }
-  .md-gapx-075,
-  .md-gap-x-075 {
+  .md-gapx-075, .md-gap-x-075 {
     --gap-x: calc( var(--basic-gap) * 0.75 )!important;
   }
-  .md-gap-1,
-  .md-g-1 {
+  .md-gap-1, .md-g-1 {
     --gap-x: calc( var(--basic-gap) * 1 )!important;
     --gap-y: calc( var(--basic-gap) * 1 )!important;
   }
-  .md-gapy-1,
-  .md-gap-y-1 {
+  .md-gapy-1, .md-gap-y-1 {
     --gap-y: calc( var(--basic-gap) * 1 )!important;
   }
-  .md-gapx-1,
-  .md-gap-x-1 {
+  .md-gapx-1, .md-gap-x-1 {
     --gap-x: calc( var(--basic-gap) * 1 )!important;
   }
-  .md-gap-15,
-  .md-g-15 {
+  .md-gap-15, .md-g-15 {
     --gap-x: calc( var(--basic-gap) * 1.5 )!important;
     --gap-y: calc( var(--basic-gap) * 1.5 )!important;
   }
-  .md-gapy-15,
-  .md-gap-y-15 {
+  .md-gapy-15, .md-gap-y-15 {
     --gap-y: calc( var(--basic-gap) * 1.5 )!important;
   }
-  .md-gapx-15,
-  .md-gap-x-15 {
+  .md-gapx-15, .md-gap-x-15 {
     --gap-x: calc( var(--basic-gap) * 1.5 )!important;
   }
-  .md-gap-2,
-  .md-g-2 {
+  .md-gap-2, .md-g-2 {
     --gap-x: calc( var(--basic-gap) * 2 )!important;
     --gap-y: calc( var(--basic-gap) * 2 )!important;
   }
-  .md-gapy-2,
-  .md-gap-y-2 {
+  .md-gapy-2, .md-gap-y-2 {
     --gap-y: calc( var(--basic-gap) * 2 )!important;
   }
-  .md-gapx-2,
-  .md-gap-x-2 {
+  .md-gapx-2, .md-gap-x-2 {
     --gap-x: calc( var(--basic-gap) * 2 )!important;
   }
-  .md-gap-3,
-  .md-g-3 {
+  .md-gap-3, .md-g-3 {
     --gap-x: calc( var(--basic-gap) * 3 )!important;
     --gap-y: calc( var(--basic-gap) * 3 )!important;
   }
-  .md-gapy-3,
-  .md-gap-y-3 {
+  .md-gapy-3, .md-gap-y-3 {
     --gap-y: calc( var(--basic-gap) * 3 )!important;
   }
-  .md-gapx-3,
-  .md-gap-x-3 {
+  .md-gapx-3, .md-gap-x-3 {
     --gap-x: calc( var(--basic-gap) * 3 )!important;
   }
-  .md-gap-4,
-  .md-g-4 {
+  .md-gap-4, .md-g-4 {
     --gap-x: calc( var(--basic-gap) * 4 )!important;
     --gap-y: calc( var(--basic-gap) * 4 )!important;
   }
-  .md-gapy-4,
-  .md-gap-y-4 {
+  .md-gapy-4, .md-gap-y-4 {
     --gap-y: calc( var(--basic-gap) * 4 )!important;
   }
-  .md-gapx-4,
-  .md-gap-x-4 {
+  .md-gapx-4, .md-gap-x-4 {
     --gap-x: calc( var(--basic-gap) * 4 )!important;
   }
-  .md-gap-5,
-  .md-g-5 {
+  .md-gap-5, .md-g-5 {
     --gap-x: calc( var(--basic-gap) * 5 )!important;
     --gap-y: calc( var(--basic-gap) * 5 )!important;
   }
-  .md-gapy-5,
-  .md-gap-y-5 {
+  .md-gapy-5, .md-gap-y-5 {
     --gap-y: calc( var(--basic-gap) * 5 )!important;
   }
-  .md-gapx-5,
-  .md-gap-x-5 {
+  .md-gapx-5, .md-gap-x-5 {
     --gap-x: calc( var(--basic-gap) * 5 )!important;
   }
-  .md-gap-10,
-  .md-g-10 {
+  .md-gap-10, .md-g-10 {
     --gap-x: calc( var(--basic-gap) * 10 )!important;
     --gap-y: calc( var(--basic-gap) * 10 )!important;
   }
-  .md-gapy-10,
-  .md-gap-y-10 {
+  .md-gapy-10, .md-gap-y-10 {
     --gap-y: calc( var(--basic-gap) * 10 )!important;
   }
-  .md-gapx-10,
-  .md-gap-x-10 {
+  .md-gapx-10, .md-gap-x-10 {
     --gap-x: calc( var(--basic-gap) * 10 )!important;
   }
-  .md-gap-20,
-  .md-g-20 {
+  .md-gap-20, .md-g-20 {
     --gap-x: calc( var(--basic-gap) * 20 )!important;
     --gap-y: calc( var(--basic-gap) * 20 )!important;
   }
-  .md-gapy-20,
-  .md-gap-y-20 {
+  .md-gapy-20, .md-gap-y-20 {
     --gap-y: calc( var(--basic-gap) * 20 )!important;
   }
-  .md-gapx-20,
-  .md-gap-x-20 {
+  .md-gapx-20, .md-gap-x-20 {
     --gap-x: calc( var(--basic-gap) * 20 )!important;
   }
-  md- .flex-direction-row {
+  .md-flex-direction-row {
     flex-direction: row !important;
   }
-  md- .flex-direction-row-reverse {
+  .md-flex-direction-row-reverse {
     flex-direction: row-reverse !important;
   }
-  md- .flex-direction-column {
+  .md-flex-direction-column {
     flex-direction: column !important;
   }
-  md- .flex-direction-column-reverse {
+  .md-flex-direction-column-reverse {
     flex-direction: column-reverse !important;
   }
-  md- .flex-wrap-wrap {
+  .md-flex-row {
+    flex-direction: row !important;
+  }
+  .md-flex-column {
+    flex-direction: column !important;
+  }
+  .md-flex-wrap {
     flex-wrap: wrap !important;
   }
-  md- .flex-wrap {
+  .md-flex-no-wrap, .md-flex-nowrap {
     flex-wrap: nowrap !important;
   }
-  md- .flex-no-wrap, md- .flex-nowrap {
-    flex-wrap: nowrap !important;
-  }
-  md- .flex-flow-row-wrap {
+  .md-flex-flow-row-wrap {
     flex-flow: row wrap;
   }
-  md- .flex-flow-row-nowrap {
+  .md-flex-flow-row-nowrap {
     flex-flow: row nowrap;
   }
-  md- .flex-flow-column-wrap {
+  .md-flex-flow-column-wrap {
     flex-flow: column wrap;
   }
-  md- .flex-flow-column-nowrap {
+  .md-flex-flow-column-nowrap {
     flex-flow: column nowrap;
   }
-  md- .justify-content-start {
+  .md-justify-content-start {
     justify-content: flex-start !important;
   }
-  md- .justify-content-end {
+  .md-justify-content-end {
     justify-content: flex-end !important;
   }
-  md- .justify-content-center {
+  .md-justify-content-center {
     justify-content: center !important;
   }
-  md- .justify-content-between {
+  .md-justify-content-between {
     justify-content: space-between !important;
   }
-  md- .justify-content-around {
+  .md-justify-content-around {
     justify-content: space-around !important;
   }
-  md- .align-content-start {
+  .md-align-content-start {
     align-content: flex-start !important;
   }
-  md- .align-content-end {
+  .md-align-content-end {
     align-content: flex-end !important;
   }
-  md- .align-content-center {
+  .md-align-content-center {
     align-content: center !important;
   }
-  md- .align-content-stretch {
+  .md-align-content-stretch {
     align-content: stretch !important;
   }
-  md- .align-content-between {
+  .md-align-content-between {
     align-content: space-between !important;
   }
-  md- .align-content-around {
+  .md-align-content-around {
     align-content: space-around !important;
   }
-  md- .align-items-start {
+  .md-align-items-start {
     align-items: flex-start !important;
   }
-  md- .align-items-end {
+  .md-align-items-end {
     align-items: flex-end !important;
   }
-  md- .align-items-center {
+  .md-align-items-center {
     align-items: center !important;
   }
-  md- .align-items-stretch {
+  .md-align-items-stretch {
     align-items: stretch !important;
   }
 }
-
 @media (min-width: 992px) {
-  lg- .none, lg- .display-none {
+  .lg-none, .lg-display-none {
     display: none !important;
   }
-  lg- .flex, lg- .display-flex {
+  .lg-flex, .lg-display-flex {
     display: flex !important;
+    gap: var(--gap-y) var(--gap-x);
   }
-  lg- .block, lg- .display-block {
+  .lg-inline-flex, .lg-display-inline-flex {
+    display: inline-flex !important;
+    gap: var(--gap-y) var(--gap-x);
+  }
+  .lg-block, .lg-display-block {
     display: block !important;
   }
-  lg- .inline-block, lg- .display-inline-block {
+  .lg-inline-block, .lg-display-inline-block {
     display: inline-block !important;
   }
-  lg- .inline, lg- .display-inline {
+  .lg-inline, .lg-display-inline {
     display: inline !important;
   }
   .lg-order-1 {
@@ -8847,261 +2171,231 @@ body:where(.mini, #mini).dark-mode p a:not(.btn, .wh-btn, .wh-btn-invert, .wh-bt
   .lg-order-12 {
     order: 12 !important;
   }
-  .lg-gap,
-  .lg-g {
+  .lg-gap, .lg-g {
     --gap-x: calc( var(--basic-gap) * 1 );
     --gap-y: calc( var(--basic-gap) * 1 );
   }
-  .lg-gap-0,
-  .lg-g-0 {
+  .lg-gap-0, .lg-g-0 {
     --gap-x: calc( var(--basic-gap) * 0 )!important;
     --gap-y: calc( var(--basic-gap) * 0 )!important;
   }
-  .lg-gapy-0,
-  .lg-gap-y-0 {
+  .lg-gapy-0, .lg-gap-y-0 {
     --gap-y: calc( var(--basic-gap) * 0 )!important;
   }
-  .lg-gapx-0,
-  .lg-gap-x-0 {
+  .lg-gapx-0, .lg-gap-x-0 {
     --gap-x: calc( var(--basic-gap) * 0 )!important;
   }
-  .lg-gap-025,
-  .lg-g-025 {
+  .lg-gap-025, .lg-g-025 {
     --gap-x: calc( var(--basic-gap) * 0.25 )!important;
     --gap-y: calc( var(--basic-gap) * 0.25 )!important;
   }
-  .lg-gapy-025,
-  .lg-gap-y-025 {
+  .lg-gapy-025, .lg-gap-y-025 {
     --gap-y: calc( var(--basic-gap) * 0.25 )!important;
   }
-  .lg-gapx-025,
-  .lg-gap-x-025 {
+  .lg-gapx-025, .lg-gap-x-025 {
     --gap-x: calc( var(--basic-gap) * 0.25 )!important;
   }
-  .lg-gap-05,
-  .lg-g-05 {
+  .lg-gap-05, .lg-g-05 {
     --gap-x: calc( var(--basic-gap) * 0.5 )!important;
     --gap-y: calc( var(--basic-gap) * 0.5 )!important;
   }
-  .lg-gapy-05,
-  .lg-gap-y-05 {
+  .lg-gapy-05, .lg-gap-y-05 {
     --gap-y: calc( var(--basic-gap) * 0.5 )!important;
   }
-  .lg-gapx-05,
-  .lg-gap-x-05 {
+  .lg-gapx-05, .lg-gap-x-05 {
     --gap-x: calc( var(--basic-gap) * 0.5 )!important;
   }
-  .lg-gap-075,
-  .lg-g-075 {
+  .lg-gap-075, .lg-g-075 {
     --gap-x: calc( var(--basic-gap) * 0.75 )!important;
     --gap-y: calc( var(--basic-gap) * 0.75 )!important;
   }
-  .lg-gapy-075,
-  .lg-gap-y-075 {
+  .lg-gapy-075, .lg-gap-y-075 {
     --gap-y: calc( var(--basic-gap) * 0.75 )!important;
   }
-  .lg-gapx-075,
-  .lg-gap-x-075 {
+  .lg-gapx-075, .lg-gap-x-075 {
     --gap-x: calc( var(--basic-gap) * 0.75 )!important;
   }
-  .lg-gap-1,
-  .lg-g-1 {
+  .lg-gap-1, .lg-g-1 {
     --gap-x: calc( var(--basic-gap) * 1 )!important;
     --gap-y: calc( var(--basic-gap) * 1 )!important;
   }
-  .lg-gapy-1,
-  .lg-gap-y-1 {
+  .lg-gapy-1, .lg-gap-y-1 {
     --gap-y: calc( var(--basic-gap) * 1 )!important;
   }
-  .lg-gapx-1,
-  .lg-gap-x-1 {
+  .lg-gapx-1, .lg-gap-x-1 {
     --gap-x: calc( var(--basic-gap) * 1 )!important;
   }
-  .lg-gap-15,
-  .lg-g-15 {
+  .lg-gap-15, .lg-g-15 {
     --gap-x: calc( var(--basic-gap) * 1.5 )!important;
     --gap-y: calc( var(--basic-gap) * 1.5 )!important;
   }
-  .lg-gapy-15,
-  .lg-gap-y-15 {
+  .lg-gapy-15, .lg-gap-y-15 {
     --gap-y: calc( var(--basic-gap) * 1.5 )!important;
   }
-  .lg-gapx-15,
-  .lg-gap-x-15 {
+  .lg-gapx-15, .lg-gap-x-15 {
     --gap-x: calc( var(--basic-gap) * 1.5 )!important;
   }
-  .lg-gap-2,
-  .lg-g-2 {
+  .lg-gap-2, .lg-g-2 {
     --gap-x: calc( var(--basic-gap) * 2 )!important;
     --gap-y: calc( var(--basic-gap) * 2 )!important;
   }
-  .lg-gapy-2,
-  .lg-gap-y-2 {
+  .lg-gapy-2, .lg-gap-y-2 {
     --gap-y: calc( var(--basic-gap) * 2 )!important;
   }
-  .lg-gapx-2,
-  .lg-gap-x-2 {
+  .lg-gapx-2, .lg-gap-x-2 {
     --gap-x: calc( var(--basic-gap) * 2 )!important;
   }
-  .lg-gap-3,
-  .lg-g-3 {
+  .lg-gap-3, .lg-g-3 {
     --gap-x: calc( var(--basic-gap) * 3 )!important;
     --gap-y: calc( var(--basic-gap) * 3 )!important;
   }
-  .lg-gapy-3,
-  .lg-gap-y-3 {
+  .lg-gapy-3, .lg-gap-y-3 {
     --gap-y: calc( var(--basic-gap) * 3 )!important;
   }
-  .lg-gapx-3,
-  .lg-gap-x-3 {
+  .lg-gapx-3, .lg-gap-x-3 {
     --gap-x: calc( var(--basic-gap) * 3 )!important;
   }
-  .lg-gap-4,
-  .lg-g-4 {
+  .lg-gap-4, .lg-g-4 {
     --gap-x: calc( var(--basic-gap) * 4 )!important;
     --gap-y: calc( var(--basic-gap) * 4 )!important;
   }
-  .lg-gapy-4,
-  .lg-gap-y-4 {
+  .lg-gapy-4, .lg-gap-y-4 {
     --gap-y: calc( var(--basic-gap) * 4 )!important;
   }
-  .lg-gapx-4,
-  .lg-gap-x-4 {
+  .lg-gapx-4, .lg-gap-x-4 {
     --gap-x: calc( var(--basic-gap) * 4 )!important;
   }
-  .lg-gap-5,
-  .lg-g-5 {
+  .lg-gap-5, .lg-g-5 {
     --gap-x: calc( var(--basic-gap) * 5 )!important;
     --gap-y: calc( var(--basic-gap) * 5 )!important;
   }
-  .lg-gapy-5,
-  .lg-gap-y-5 {
+  .lg-gapy-5, .lg-gap-y-5 {
     --gap-y: calc( var(--basic-gap) * 5 )!important;
   }
-  .lg-gapx-5,
-  .lg-gap-x-5 {
+  .lg-gapx-5, .lg-gap-x-5 {
     --gap-x: calc( var(--basic-gap) * 5 )!important;
   }
-  .lg-gap-10,
-  .lg-g-10 {
+  .lg-gap-10, .lg-g-10 {
     --gap-x: calc( var(--basic-gap) * 10 )!important;
     --gap-y: calc( var(--basic-gap) * 10 )!important;
   }
-  .lg-gapy-10,
-  .lg-gap-y-10 {
+  .lg-gapy-10, .lg-gap-y-10 {
     --gap-y: calc( var(--basic-gap) * 10 )!important;
   }
-  .lg-gapx-10,
-  .lg-gap-x-10 {
+  .lg-gapx-10, .lg-gap-x-10 {
     --gap-x: calc( var(--basic-gap) * 10 )!important;
   }
-  .lg-gap-20,
-  .lg-g-20 {
+  .lg-gap-20, .lg-g-20 {
     --gap-x: calc( var(--basic-gap) * 20 )!important;
     --gap-y: calc( var(--basic-gap) * 20 )!important;
   }
-  .lg-gapy-20,
-  .lg-gap-y-20 {
+  .lg-gapy-20, .lg-gap-y-20 {
     --gap-y: calc( var(--basic-gap) * 20 )!important;
   }
-  .lg-gapx-20,
-  .lg-gap-x-20 {
+  .lg-gapx-20, .lg-gap-x-20 {
     --gap-x: calc( var(--basic-gap) * 20 )!important;
   }
-  lg- .flex-direction-row {
+  .lg-flex-direction-row {
     flex-direction: row !important;
   }
-  lg- .flex-direction-row-reverse {
+  .lg-flex-direction-row-reverse {
     flex-direction: row-reverse !important;
   }
-  lg- .flex-direction-column {
+  .lg-flex-direction-column {
     flex-direction: column !important;
   }
-  lg- .flex-direction-column-reverse {
+  .lg-flex-direction-column-reverse {
     flex-direction: column-reverse !important;
   }
-  lg- .flex-wrap-wrap {
+  .lg-flex-row {
+    flex-direction: row !important;
+  }
+  .lg-flex-column {
+    flex-direction: column !important;
+  }
+  .lg-flex-wrap {
     flex-wrap: wrap !important;
   }
-  lg- .flex-wrap {
+  .lg-flex-no-wrap, .lg-flex-nowrap {
     flex-wrap: nowrap !important;
   }
-  lg- .flex-no-wrap, lg- .flex-nowrap {
-    flex-wrap: nowrap !important;
-  }
-  lg- .flex-flow-row-wrap {
+  .lg-flex-flow-row-wrap {
     flex-flow: row wrap;
   }
-  lg- .flex-flow-row-nowrap {
+  .lg-flex-flow-row-nowrap {
     flex-flow: row nowrap;
   }
-  lg- .flex-flow-column-wrap {
+  .lg-flex-flow-column-wrap {
     flex-flow: column wrap;
   }
-  lg- .flex-flow-column-nowrap {
+  .lg-flex-flow-column-nowrap {
     flex-flow: column nowrap;
   }
-  lg- .justify-content-start {
+  .lg-justify-content-start {
     justify-content: flex-start !important;
   }
-  lg- .justify-content-end {
+  .lg-justify-content-end {
     justify-content: flex-end !important;
   }
-  lg- .justify-content-center {
+  .lg-justify-content-center {
     justify-content: center !important;
   }
-  lg- .justify-content-between {
+  .lg-justify-content-between {
     justify-content: space-between !important;
   }
-  lg- .justify-content-around {
+  .lg-justify-content-around {
     justify-content: space-around !important;
   }
-  lg- .align-content-start {
+  .lg-align-content-start {
     align-content: flex-start !important;
   }
-  lg- .align-content-end {
+  .lg-align-content-end {
     align-content: flex-end !important;
   }
-  lg- .align-content-center {
+  .lg-align-content-center {
     align-content: center !important;
   }
-  lg- .align-content-stretch {
+  .lg-align-content-stretch {
     align-content: stretch !important;
   }
-  lg- .align-content-between {
+  .lg-align-content-between {
     align-content: space-between !important;
   }
-  lg- .align-content-around {
+  .lg-align-content-around {
     align-content: space-around !important;
   }
-  lg- .align-items-start {
+  .lg-align-items-start {
     align-items: flex-start !important;
   }
-  lg- .align-items-end {
+  .lg-align-items-end {
     align-items: flex-end !important;
   }
-  lg- .align-items-center {
+  .lg-align-items-center {
     align-items: center !important;
   }
-  lg- .align-items-stretch {
+  .lg-align-items-stretch {
     align-items: stretch !important;
   }
 }
-
 @media (min-width: 1200px) {
-  xl- .none, xl- .display-none {
+  .xl-none, .xl-display-none {
     display: none !important;
   }
-  xl- .flex, xl- .display-flex {
+  .xl-flex, .xl-display-flex {
     display: flex !important;
+    gap: var(--gap-y) var(--gap-x);
   }
-  xl- .block, xl- .display-block {
+  .xl-inline-flex, .xl-display-inline-flex {
+    display: inline-flex !important;
+    gap: var(--gap-y) var(--gap-x);
+  }
+  .xl-block, .xl-display-block {
     display: block !important;
   }
-  xl- .inline-block, xl- .display-inline-block {
+  .xl-inline-block, .xl-display-inline-block {
     display: inline-block !important;
   }
-  xl- .inline, xl- .display-inline {
+  .xl-inline, .xl-display-inline {
     display: inline !important;
   }
   .xl-order-1 {
@@ -9140,261 +2434,231 @@ body:where(.mini, #mini).dark-mode p a:not(.btn, .wh-btn, .wh-btn-invert, .wh-bt
   .xl-order-12 {
     order: 12 !important;
   }
-  .xl-gap,
-  .xl-g {
+  .xl-gap, .xl-g {
     --gap-x: calc( var(--basic-gap) * 1 );
     --gap-y: calc( var(--basic-gap) * 1 );
   }
-  .xl-gap-0,
-  .xl-g-0 {
+  .xl-gap-0, .xl-g-0 {
     --gap-x: calc( var(--basic-gap) * 0 )!important;
     --gap-y: calc( var(--basic-gap) * 0 )!important;
   }
-  .xl-gapy-0,
-  .xl-gap-y-0 {
+  .xl-gapy-0, .xl-gap-y-0 {
     --gap-y: calc( var(--basic-gap) * 0 )!important;
   }
-  .xl-gapx-0,
-  .xl-gap-x-0 {
+  .xl-gapx-0, .xl-gap-x-0 {
     --gap-x: calc( var(--basic-gap) * 0 )!important;
   }
-  .xl-gap-025,
-  .xl-g-025 {
+  .xl-gap-025, .xl-g-025 {
     --gap-x: calc( var(--basic-gap) * 0.25 )!important;
     --gap-y: calc( var(--basic-gap) * 0.25 )!important;
   }
-  .xl-gapy-025,
-  .xl-gap-y-025 {
+  .xl-gapy-025, .xl-gap-y-025 {
     --gap-y: calc( var(--basic-gap) * 0.25 )!important;
   }
-  .xl-gapx-025,
-  .xl-gap-x-025 {
+  .xl-gapx-025, .xl-gap-x-025 {
     --gap-x: calc( var(--basic-gap) * 0.25 )!important;
   }
-  .xl-gap-05,
-  .xl-g-05 {
+  .xl-gap-05, .xl-g-05 {
     --gap-x: calc( var(--basic-gap) * 0.5 )!important;
     --gap-y: calc( var(--basic-gap) * 0.5 )!important;
   }
-  .xl-gapy-05,
-  .xl-gap-y-05 {
+  .xl-gapy-05, .xl-gap-y-05 {
     --gap-y: calc( var(--basic-gap) * 0.5 )!important;
   }
-  .xl-gapx-05,
-  .xl-gap-x-05 {
+  .xl-gapx-05, .xl-gap-x-05 {
     --gap-x: calc( var(--basic-gap) * 0.5 )!important;
   }
-  .xl-gap-075,
-  .xl-g-075 {
+  .xl-gap-075, .xl-g-075 {
     --gap-x: calc( var(--basic-gap) * 0.75 )!important;
     --gap-y: calc( var(--basic-gap) * 0.75 )!important;
   }
-  .xl-gapy-075,
-  .xl-gap-y-075 {
+  .xl-gapy-075, .xl-gap-y-075 {
     --gap-y: calc( var(--basic-gap) * 0.75 )!important;
   }
-  .xl-gapx-075,
-  .xl-gap-x-075 {
+  .xl-gapx-075, .xl-gap-x-075 {
     --gap-x: calc( var(--basic-gap) * 0.75 )!important;
   }
-  .xl-gap-1,
-  .xl-g-1 {
+  .xl-gap-1, .xl-g-1 {
     --gap-x: calc( var(--basic-gap) * 1 )!important;
     --gap-y: calc( var(--basic-gap) * 1 )!important;
   }
-  .xl-gapy-1,
-  .xl-gap-y-1 {
+  .xl-gapy-1, .xl-gap-y-1 {
     --gap-y: calc( var(--basic-gap) * 1 )!important;
   }
-  .xl-gapx-1,
-  .xl-gap-x-1 {
+  .xl-gapx-1, .xl-gap-x-1 {
     --gap-x: calc( var(--basic-gap) * 1 )!important;
   }
-  .xl-gap-15,
-  .xl-g-15 {
+  .xl-gap-15, .xl-g-15 {
     --gap-x: calc( var(--basic-gap) * 1.5 )!important;
     --gap-y: calc( var(--basic-gap) * 1.5 )!important;
   }
-  .xl-gapy-15,
-  .xl-gap-y-15 {
+  .xl-gapy-15, .xl-gap-y-15 {
     --gap-y: calc( var(--basic-gap) * 1.5 )!important;
   }
-  .xl-gapx-15,
-  .xl-gap-x-15 {
+  .xl-gapx-15, .xl-gap-x-15 {
     --gap-x: calc( var(--basic-gap) * 1.5 )!important;
   }
-  .xl-gap-2,
-  .xl-g-2 {
+  .xl-gap-2, .xl-g-2 {
     --gap-x: calc( var(--basic-gap) * 2 )!important;
     --gap-y: calc( var(--basic-gap) * 2 )!important;
   }
-  .xl-gapy-2,
-  .xl-gap-y-2 {
+  .xl-gapy-2, .xl-gap-y-2 {
     --gap-y: calc( var(--basic-gap) * 2 )!important;
   }
-  .xl-gapx-2,
-  .xl-gap-x-2 {
+  .xl-gapx-2, .xl-gap-x-2 {
     --gap-x: calc( var(--basic-gap) * 2 )!important;
   }
-  .xl-gap-3,
-  .xl-g-3 {
+  .xl-gap-3, .xl-g-3 {
     --gap-x: calc( var(--basic-gap) * 3 )!important;
     --gap-y: calc( var(--basic-gap) * 3 )!important;
   }
-  .xl-gapy-3,
-  .xl-gap-y-3 {
+  .xl-gapy-3, .xl-gap-y-3 {
     --gap-y: calc( var(--basic-gap) * 3 )!important;
   }
-  .xl-gapx-3,
-  .xl-gap-x-3 {
+  .xl-gapx-3, .xl-gap-x-3 {
     --gap-x: calc( var(--basic-gap) * 3 )!important;
   }
-  .xl-gap-4,
-  .xl-g-4 {
+  .xl-gap-4, .xl-g-4 {
     --gap-x: calc( var(--basic-gap) * 4 )!important;
     --gap-y: calc( var(--basic-gap) * 4 )!important;
   }
-  .xl-gapy-4,
-  .xl-gap-y-4 {
+  .xl-gapy-4, .xl-gap-y-4 {
     --gap-y: calc( var(--basic-gap) * 4 )!important;
   }
-  .xl-gapx-4,
-  .xl-gap-x-4 {
+  .xl-gapx-4, .xl-gap-x-4 {
     --gap-x: calc( var(--basic-gap) * 4 )!important;
   }
-  .xl-gap-5,
-  .xl-g-5 {
+  .xl-gap-5, .xl-g-5 {
     --gap-x: calc( var(--basic-gap) * 5 )!important;
     --gap-y: calc( var(--basic-gap) * 5 )!important;
   }
-  .xl-gapy-5,
-  .xl-gap-y-5 {
+  .xl-gapy-5, .xl-gap-y-5 {
     --gap-y: calc( var(--basic-gap) * 5 )!important;
   }
-  .xl-gapx-5,
-  .xl-gap-x-5 {
+  .xl-gapx-5, .xl-gap-x-5 {
     --gap-x: calc( var(--basic-gap) * 5 )!important;
   }
-  .xl-gap-10,
-  .xl-g-10 {
+  .xl-gap-10, .xl-g-10 {
     --gap-x: calc( var(--basic-gap) * 10 )!important;
     --gap-y: calc( var(--basic-gap) * 10 )!important;
   }
-  .xl-gapy-10,
-  .xl-gap-y-10 {
+  .xl-gapy-10, .xl-gap-y-10 {
     --gap-y: calc( var(--basic-gap) * 10 )!important;
   }
-  .xl-gapx-10,
-  .xl-gap-x-10 {
+  .xl-gapx-10, .xl-gap-x-10 {
     --gap-x: calc( var(--basic-gap) * 10 )!important;
   }
-  .xl-gap-20,
-  .xl-g-20 {
+  .xl-gap-20, .xl-g-20 {
     --gap-x: calc( var(--basic-gap) * 20 )!important;
     --gap-y: calc( var(--basic-gap) * 20 )!important;
   }
-  .xl-gapy-20,
-  .xl-gap-y-20 {
+  .xl-gapy-20, .xl-gap-y-20 {
     --gap-y: calc( var(--basic-gap) * 20 )!important;
   }
-  .xl-gapx-20,
-  .xl-gap-x-20 {
+  .xl-gapx-20, .xl-gap-x-20 {
     --gap-x: calc( var(--basic-gap) * 20 )!important;
   }
-  xl- .flex-direction-row {
+  .xl-flex-direction-row {
     flex-direction: row !important;
   }
-  xl- .flex-direction-row-reverse {
+  .xl-flex-direction-row-reverse {
     flex-direction: row-reverse !important;
   }
-  xl- .flex-direction-column {
+  .xl-flex-direction-column {
     flex-direction: column !important;
   }
-  xl- .flex-direction-column-reverse {
+  .xl-flex-direction-column-reverse {
     flex-direction: column-reverse !important;
   }
-  xl- .flex-wrap-wrap {
+  .xl-flex-row {
+    flex-direction: row !important;
+  }
+  .xl-flex-column {
+    flex-direction: column !important;
+  }
+  .xl-flex-wrap {
     flex-wrap: wrap !important;
   }
-  xl- .flex-wrap {
+  .xl-flex-no-wrap, .xl-flex-nowrap {
     flex-wrap: nowrap !important;
   }
-  xl- .flex-no-wrap, xl- .flex-nowrap {
-    flex-wrap: nowrap !important;
-  }
-  xl- .flex-flow-row-wrap {
+  .xl-flex-flow-row-wrap {
     flex-flow: row wrap;
   }
-  xl- .flex-flow-row-nowrap {
+  .xl-flex-flow-row-nowrap {
     flex-flow: row nowrap;
   }
-  xl- .flex-flow-column-wrap {
+  .xl-flex-flow-column-wrap {
     flex-flow: column wrap;
   }
-  xl- .flex-flow-column-nowrap {
+  .xl-flex-flow-column-nowrap {
     flex-flow: column nowrap;
   }
-  xl- .justify-content-start {
+  .xl-justify-content-start {
     justify-content: flex-start !important;
   }
-  xl- .justify-content-end {
+  .xl-justify-content-end {
     justify-content: flex-end !important;
   }
-  xl- .justify-content-center {
+  .xl-justify-content-center {
     justify-content: center !important;
   }
-  xl- .justify-content-between {
+  .xl-justify-content-between {
     justify-content: space-between !important;
   }
-  xl- .justify-content-around {
+  .xl-justify-content-around {
     justify-content: space-around !important;
   }
-  xl- .align-content-start {
+  .xl-align-content-start {
     align-content: flex-start !important;
   }
-  xl- .align-content-end {
+  .xl-align-content-end {
     align-content: flex-end !important;
   }
-  xl- .align-content-center {
+  .xl-align-content-center {
     align-content: center !important;
   }
-  xl- .align-content-stretch {
+  .xl-align-content-stretch {
     align-content: stretch !important;
   }
-  xl- .align-content-between {
+  .xl-align-content-between {
     align-content: space-between !important;
   }
-  xl- .align-content-around {
+  .xl-align-content-around {
     align-content: space-around !important;
   }
-  xl- .align-items-start {
+  .xl-align-items-start {
     align-items: flex-start !important;
   }
-  xl- .align-items-end {
+  .xl-align-items-end {
     align-items: flex-end !important;
   }
-  xl- .align-items-center {
+  .xl-align-items-center {
     align-items: center !important;
   }
-  xl- .align-items-stretch {
+  .xl-align-items-stretch {
     align-items: stretch !important;
   }
 }
-
 @media (min-width: 1920px) {
-  xxl- .none, xxl- .display-none {
+  .xxl-none, .xxl-display-none {
     display: none !important;
   }
-  xxl- .flex, xxl- .display-flex {
+  .xxl-flex, .xxl-display-flex {
     display: flex !important;
+    gap: var(--gap-y) var(--gap-x);
   }
-  xxl- .block, xxl- .display-block {
+  .xxl-inline-flex, .xxl-display-inline-flex {
+    display: inline-flex !important;
+    gap: var(--gap-y) var(--gap-x);
+  }
+  .xxl-block, .xxl-display-block {
     display: block !important;
   }
-  xxl- .inline-block, xxl- .display-inline-block {
+  .xxl-inline-block, .xxl-display-inline-block {
     display: inline-block !important;
   }
-  xxl- .inline, xxl- .display-inline {
+  .xxl-inline, .xxl-display-inline {
     display: inline !important;
   }
   .xxl-order-1 {
@@ -9433,247 +2697,212 @@ body:where(.mini, #mini).dark-mode p a:not(.btn, .wh-btn, .wh-btn-invert, .wh-bt
   .xxl-order-12 {
     order: 12 !important;
   }
-  .xxl-gap,
-  .xxl-g {
+  .xxl-gap, .xxl-g {
     --gap-x: calc( var(--basic-gap) * 1 );
     --gap-y: calc( var(--basic-gap) * 1 );
   }
-  .xxl-gap-0,
-  .xxl-g-0 {
+  .xxl-gap-0, .xxl-g-0 {
     --gap-x: calc( var(--basic-gap) * 0 )!important;
     --gap-y: calc( var(--basic-gap) * 0 )!important;
   }
-  .xxl-gapy-0,
-  .xxl-gap-y-0 {
+  .xxl-gapy-0, .xxl-gap-y-0 {
     --gap-y: calc( var(--basic-gap) * 0 )!important;
   }
-  .xxl-gapx-0,
-  .xxl-gap-x-0 {
+  .xxl-gapx-0, .xxl-gap-x-0 {
     --gap-x: calc( var(--basic-gap) * 0 )!important;
   }
-  .xxl-gap-025,
-  .xxl-g-025 {
+  .xxl-gap-025, .xxl-g-025 {
     --gap-x: calc( var(--basic-gap) * 0.25 )!important;
     --gap-y: calc( var(--basic-gap) * 0.25 )!important;
   }
-  .xxl-gapy-025,
-  .xxl-gap-y-025 {
+  .xxl-gapy-025, .xxl-gap-y-025 {
     --gap-y: calc( var(--basic-gap) * 0.25 )!important;
   }
-  .xxl-gapx-025,
-  .xxl-gap-x-025 {
+  .xxl-gapx-025, .xxl-gap-x-025 {
     --gap-x: calc( var(--basic-gap) * 0.25 )!important;
   }
-  .xxl-gap-05,
-  .xxl-g-05 {
+  .xxl-gap-05, .xxl-g-05 {
     --gap-x: calc( var(--basic-gap) * 0.5 )!important;
     --gap-y: calc( var(--basic-gap) * 0.5 )!important;
   }
-  .xxl-gapy-05,
-  .xxl-gap-y-05 {
+  .xxl-gapy-05, .xxl-gap-y-05 {
     --gap-y: calc( var(--basic-gap) * 0.5 )!important;
   }
-  .xxl-gapx-05,
-  .xxl-gap-x-05 {
+  .xxl-gapx-05, .xxl-gap-x-05 {
     --gap-x: calc( var(--basic-gap) * 0.5 )!important;
   }
-  .xxl-gap-075,
-  .xxl-g-075 {
+  .xxl-gap-075, .xxl-g-075 {
     --gap-x: calc( var(--basic-gap) * 0.75 )!important;
     --gap-y: calc( var(--basic-gap) * 0.75 )!important;
   }
-  .xxl-gapy-075,
-  .xxl-gap-y-075 {
+  .xxl-gapy-075, .xxl-gap-y-075 {
     --gap-y: calc( var(--basic-gap) * 0.75 )!important;
   }
-  .xxl-gapx-075,
-  .xxl-gap-x-075 {
+  .xxl-gapx-075, .xxl-gap-x-075 {
     --gap-x: calc( var(--basic-gap) * 0.75 )!important;
   }
-  .xxl-gap-1,
-  .xxl-g-1 {
+  .xxl-gap-1, .xxl-g-1 {
     --gap-x: calc( var(--basic-gap) * 1 )!important;
     --gap-y: calc( var(--basic-gap) * 1 )!important;
   }
-  .xxl-gapy-1,
-  .xxl-gap-y-1 {
+  .xxl-gapy-1, .xxl-gap-y-1 {
     --gap-y: calc( var(--basic-gap) * 1 )!important;
   }
-  .xxl-gapx-1,
-  .xxl-gap-x-1 {
+  .xxl-gapx-1, .xxl-gap-x-1 {
     --gap-x: calc( var(--basic-gap) * 1 )!important;
   }
-  .xxl-gap-15,
-  .xxl-g-15 {
+  .xxl-gap-15, .xxl-g-15 {
     --gap-x: calc( var(--basic-gap) * 1.5 )!important;
     --gap-y: calc( var(--basic-gap) * 1.5 )!important;
   }
-  .xxl-gapy-15,
-  .xxl-gap-y-15 {
+  .xxl-gapy-15, .xxl-gap-y-15 {
     --gap-y: calc( var(--basic-gap) * 1.5 )!important;
   }
-  .xxl-gapx-15,
-  .xxl-gap-x-15 {
+  .xxl-gapx-15, .xxl-gap-x-15 {
     --gap-x: calc( var(--basic-gap) * 1.5 )!important;
   }
-  .xxl-gap-2,
-  .xxl-g-2 {
+  .xxl-gap-2, .xxl-g-2 {
     --gap-x: calc( var(--basic-gap) * 2 )!important;
     --gap-y: calc( var(--basic-gap) * 2 )!important;
   }
-  .xxl-gapy-2,
-  .xxl-gap-y-2 {
+  .xxl-gapy-2, .xxl-gap-y-2 {
     --gap-y: calc( var(--basic-gap) * 2 )!important;
   }
-  .xxl-gapx-2,
-  .xxl-gap-x-2 {
+  .xxl-gapx-2, .xxl-gap-x-2 {
     --gap-x: calc( var(--basic-gap) * 2 )!important;
   }
-  .xxl-gap-3,
-  .xxl-g-3 {
+  .xxl-gap-3, .xxl-g-3 {
     --gap-x: calc( var(--basic-gap) * 3 )!important;
     --gap-y: calc( var(--basic-gap) * 3 )!important;
   }
-  .xxl-gapy-3,
-  .xxl-gap-y-3 {
+  .xxl-gapy-3, .xxl-gap-y-3 {
     --gap-y: calc( var(--basic-gap) * 3 )!important;
   }
-  .xxl-gapx-3,
-  .xxl-gap-x-3 {
+  .xxl-gapx-3, .xxl-gap-x-3 {
     --gap-x: calc( var(--basic-gap) * 3 )!important;
   }
-  .xxl-gap-4,
-  .xxl-g-4 {
+  .xxl-gap-4, .xxl-g-4 {
     --gap-x: calc( var(--basic-gap) * 4 )!important;
     --gap-y: calc( var(--basic-gap) * 4 )!important;
   }
-  .xxl-gapy-4,
-  .xxl-gap-y-4 {
+  .xxl-gapy-4, .xxl-gap-y-4 {
     --gap-y: calc( var(--basic-gap) * 4 )!important;
   }
-  .xxl-gapx-4,
-  .xxl-gap-x-4 {
+  .xxl-gapx-4, .xxl-gap-x-4 {
     --gap-x: calc( var(--basic-gap) * 4 )!important;
   }
-  .xxl-gap-5,
-  .xxl-g-5 {
+  .xxl-gap-5, .xxl-g-5 {
     --gap-x: calc( var(--basic-gap) * 5 )!important;
     --gap-y: calc( var(--basic-gap) * 5 )!important;
   }
-  .xxl-gapy-5,
-  .xxl-gap-y-5 {
+  .xxl-gapy-5, .xxl-gap-y-5 {
     --gap-y: calc( var(--basic-gap) * 5 )!important;
   }
-  .xxl-gapx-5,
-  .xxl-gap-x-5 {
+  .xxl-gapx-5, .xxl-gap-x-5 {
     --gap-x: calc( var(--basic-gap) * 5 )!important;
   }
-  .xxl-gap-10,
-  .xxl-g-10 {
+  .xxl-gap-10, .xxl-g-10 {
     --gap-x: calc( var(--basic-gap) * 10 )!important;
     --gap-y: calc( var(--basic-gap) * 10 )!important;
   }
-  .xxl-gapy-10,
-  .xxl-gap-y-10 {
+  .xxl-gapy-10, .xxl-gap-y-10 {
     --gap-y: calc( var(--basic-gap) * 10 )!important;
   }
-  .xxl-gapx-10,
-  .xxl-gap-x-10 {
+  .xxl-gapx-10, .xxl-gap-x-10 {
     --gap-x: calc( var(--basic-gap) * 10 )!important;
   }
-  .xxl-gap-20,
-  .xxl-g-20 {
+  .xxl-gap-20, .xxl-g-20 {
     --gap-x: calc( var(--basic-gap) * 20 )!important;
     --gap-y: calc( var(--basic-gap) * 20 )!important;
   }
-  .xxl-gapy-20,
-  .xxl-gap-y-20 {
+  .xxl-gapy-20, .xxl-gap-y-20 {
     --gap-y: calc( var(--basic-gap) * 20 )!important;
   }
-  .xxl-gapx-20,
-  .xxl-gap-x-20 {
+  .xxl-gapx-20, .xxl-gap-x-20 {
     --gap-x: calc( var(--basic-gap) * 20 )!important;
   }
-  xxl- .flex-direction-row {
+  .xxl-flex-direction-row {
     flex-direction: row !important;
   }
-  xxl- .flex-direction-row-reverse {
+  .xxl-flex-direction-row-reverse {
     flex-direction: row-reverse !important;
   }
-  xxl- .flex-direction-column {
+  .xxl-flex-direction-column {
     flex-direction: column !important;
   }
-  xxl- .flex-direction-column-reverse {
+  .xxl-flex-direction-column-reverse {
     flex-direction: column-reverse !important;
   }
-  xxl- .flex-wrap-wrap {
+  .xxl-flex-row {
+    flex-direction: row !important;
+  }
+  .xxl-flex-column {
+    flex-direction: column !important;
+  }
+  .xxl-flex-wrap {
     flex-wrap: wrap !important;
   }
-  xxl- .flex-wrap {
+  .xxl-flex-no-wrap, .xxl-flex-nowrap {
     flex-wrap: nowrap !important;
   }
-  xxl- .flex-no-wrap, xxl- .flex-nowrap {
-    flex-wrap: nowrap !important;
-  }
-  xxl- .flex-flow-row-wrap {
+  .xxl-flex-flow-row-wrap {
     flex-flow: row wrap;
   }
-  xxl- .flex-flow-row-nowrap {
+  .xxl-flex-flow-row-nowrap {
     flex-flow: row nowrap;
   }
-  xxl- .flex-flow-column-wrap {
+  .xxl-flex-flow-column-wrap {
     flex-flow: column wrap;
   }
-  xxl- .flex-flow-column-nowrap {
+  .xxl-flex-flow-column-nowrap {
     flex-flow: column nowrap;
   }
-  xxl- .justify-content-start {
+  .xxl-justify-content-start {
     justify-content: flex-start !important;
   }
-  xxl- .justify-content-end {
+  .xxl-justify-content-end {
     justify-content: flex-end !important;
   }
-  xxl- .justify-content-center {
+  .xxl-justify-content-center {
     justify-content: center !important;
   }
-  xxl- .justify-content-between {
+  .xxl-justify-content-between {
     justify-content: space-between !important;
   }
-  xxl- .justify-content-around {
+  .xxl-justify-content-around {
     justify-content: space-around !important;
   }
-  xxl- .align-content-start {
+  .xxl-align-content-start {
     align-content: flex-start !important;
   }
-  xxl- .align-content-end {
+  .xxl-align-content-end {
     align-content: flex-end !important;
   }
-  xxl- .align-content-center {
+  .xxl-align-content-center {
     align-content: center !important;
   }
-  xxl- .align-content-stretch {
+  .xxl-align-content-stretch {
     align-content: stretch !important;
   }
-  xxl- .align-content-between {
+  .xxl-align-content-between {
     align-content: space-between !important;
   }
-  xxl- .align-content-around {
+  .xxl-align-content-around {
     align-content: space-around !important;
   }
-  xxl- .align-items-start {
+  .xxl-align-items-start {
     align-items: flex-start !important;
   }
-  xxl- .align-items-end {
+  .xxl-align-items-end {
     align-items: flex-end !important;
   }
-  xxl- .align-items-center {
+  .xxl-align-items-center {
     align-items: center !important;
   }
-  xxl- .align-items-stretch {
+  .xxl-align-items-stretch {
     align-items: stretch !important;
   }
 }
-
 .container {
   width: 100%;
   margin: 0 auto;
@@ -12887,6 +6116,10 @@ hr {
 }
 
 .ratio-3-1 {
+  aspect-ratio: 3/1;
+}
+
+.ratio-2-1 {
   aspect-ratio: 2/1;
 }
 
@@ -13995,7 +7228,7 @@ input:focus, textarea:focus, select:focus {
 }
 input.XXS, textarea.XXS, select.XXS {
   font-size: calc(var(--p) * 0.5) !important;
-  line-height: calc(var(--p) * 75);
+  line-height: calc(var(--p) * 0.75);
 }
 input.XS, textarea.XS, select.XS {
   font-size: calc(var(--p) * 0.7) !important;
@@ -14174,31 +7407,31 @@ input[type=checkbox].chip:checked + label, input[type=radio].chip:checked + labe
 input[type=checkbox].chip::before, input[type=checkbox].chip::after, input[type=radio].chip::before, input[type=radio].chip::after {
   display: none;
 }
-input[type=checkbox].chip.chip-main, input[type=checkbox].chip.main-chip, input[type=checkbox].chip.color-chip + label, input[type=checkbox].chip.color-chip-hover:hover + label, input[type=checkbox].chip.color-chip-clicked.clicked + label, input[type=checkbox].chip.color-chip-active.active + label, input[type=checkbox].chip.color-chip-invert + label, input[type=radio].chip.chip-main, input[type=radio].chip.main-chip, input[type=radio].chip.color-chip + label, input[type=radio].chip.color-chip-hover:hover + label, input[type=radio].chip.color-chip-clicked.clicked + label, input[type=radio].chip.color-chip-active.active + label, input[type=radio].chip.color-chip-invert + label {
+input[type=checkbox].chip.chip-main + label, input[type=checkbox].chip.main-chip + label, input[type=checkbox].chip.color-chip + label, input[type=checkbox].chip.color-chip-hover:hover + label, input[type=checkbox].chip.color-chip-clicked.clicked + label, input[type=checkbox].chip.color-chip-active.active + label, input[type=checkbox].chip.color-chip-invert + label, input[type=radio].chip.chip-main + label, input[type=radio].chip.main-chip + label, input[type=radio].chip.color-chip + label, input[type=radio].chip.color-chip-hover:hover + label, input[type=radio].chip.color-chip-clicked.clicked + label, input[type=radio].chip.color-chip-active.active + label, input[type=radio].chip.color-chip-invert + label {
   --chip-color: var(--main-color);
 }
-input[type=checkbox].chip.chip-second, input[type=checkbox].chip.second-chip, input[type=checkbox].chip.second-color-chip + label, input[type=checkbox].chip.second-color-chip-hover:hover + label, input[type=checkbox].chip.second-color-chip-clicked.clicked + label, input[type=checkbox].chip.second-color-chip-active.active + label, input[type=checkbox].chip.second-color-chip-invert + label, input[type=radio].chip.chip-second, input[type=radio].chip.second-chip, input[type=radio].chip.second-color-chip + label, input[type=radio].chip.second-color-chip-hover:hover + label, input[type=radio].chip.second-color-chip-clicked.clicked + label, input[type=radio].chip.second-color-chip-active.active + label, input[type=radio].chip.second-color-chip-invert + label {
+input[type=checkbox].chip.chip-second + label, input[type=checkbox].chip.second-chip + label, input[type=checkbox].chip.second-color-chip + label, input[type=checkbox].chip.second-color-chip-hover:hover + label, input[type=checkbox].chip.second-color-chip-clicked.clicked + label, input[type=checkbox].chip.second-color-chip-active.active + label, input[type=checkbox].chip.second-color-chip-invert + label, input[type=radio].chip.chip-second + label, input[type=radio].chip.second-chip + label, input[type=radio].chip.second-color-chip + label, input[type=radio].chip.second-color-chip-hover:hover + label, input[type=radio].chip.second-color-chip-clicked.clicked + label, input[type=radio].chip.second-color-chip-active.active + label, input[type=radio].chip.second-color-chip-invert + label {
   --chip-color: var(--second-color);
 }
-input[type=checkbox].chip.chip-third, input[type=checkbox].chip.third-chip, input[type=checkbox].chip.third-color-chip + label, input[type=checkbox].chip.third-color-chip-hover:hover + label, input[type=checkbox].chip.third-color-chip-clicked.clicked + label, input[type=checkbox].chip.third-color-chip-active.active + label, input[type=checkbox].chip.third-color-chip-invert + label, input[type=radio].chip.chip-third, input[type=radio].chip.third-chip, input[type=radio].chip.third-color-chip + label, input[type=radio].chip.third-color-chip-hover:hover + label, input[type=radio].chip.third-color-chip-clicked.clicked + label, input[type=radio].chip.third-color-chip-active.active + label, input[type=radio].chip.third-color-chip-invert + label {
+input[type=checkbox].chip.chip-third + label, input[type=checkbox].chip.third-chip + label, input[type=checkbox].chip.third-color-chip + label, input[type=checkbox].chip.third-color-chip-hover:hover + label, input[type=checkbox].chip.third-color-chip-clicked.clicked + label, input[type=checkbox].chip.third-color-chip-active.active + label, input[type=checkbox].chip.third-color-chip-invert + label, input[type=radio].chip.chip-third + label, input[type=radio].chip.third-chip + label, input[type=radio].chip.third-color-chip + label, input[type=radio].chip.third-color-chip-hover:hover + label, input[type=radio].chip.third-color-chip-clicked.clicked + label, input[type=radio].chip.third-color-chip-active.active + label, input[type=radio].chip.third-color-chip-invert + label {
   --chip-color: var(--third-color);
 }
-input[type=checkbox].chip.chip-fourth, input[type=checkbox].chip.fourth-chip, input[type=checkbox].chip.fourth-color-chip + label, input[type=checkbox].chip.fourth-color-chip-hover:hover + label, input[type=checkbox].chip.fourth-color-chip-clicked.clicked + label, input[type=checkbox].chip.fourth-color-chip-active.active + label, input[type=checkbox].chip.fourth-color-chip-invert + label, input[type=radio].chip.chip-fourth, input[type=radio].chip.fourth-chip, input[type=radio].chip.fourth-color-chip + label, input[type=radio].chip.fourth-color-chip-hover:hover + label, input[type=radio].chip.fourth-color-chip-clicked.clicked + label, input[type=radio].chip.fourth-color-chip-active.active + label, input[type=radio].chip.fourth-color-chip-invert + label {
+input[type=checkbox].chip.chip-fourth + label, input[type=checkbox].chip.fourth-chip + label, input[type=checkbox].chip.fourth-color-chip + label, input[type=checkbox].chip.fourth-color-chip-hover:hover + label, input[type=checkbox].chip.fourth-color-chip-clicked.clicked + label, input[type=checkbox].chip.fourth-color-chip-active.active + label, input[type=checkbox].chip.fourth-color-chip-invert + label, input[type=radio].chip.chip-fourth + label, input[type=radio].chip.fourth-chip + label, input[type=radio].chip.fourth-color-chip + label, input[type=radio].chip.fourth-color-chip-hover:hover + label, input[type=radio].chip.fourth-color-chip-clicked.clicked + label, input[type=radio].chip.fourth-color-chip-active.active + label, input[type=radio].chip.fourth-color-chip-invert + label {
   --chip-color: var(--fourth-color);
 }
-input[type=checkbox].chip.chip-success, input[type=checkbox].chip.success-chip + label, input[type=checkbox].chip.success-chip-hover:hover + label, input[type=checkbox].chip.success-chip-clicked.clicked + label, input[type=checkbox].chip.success-chip-active.active + label, input[type=checkbox].chip.success-chip-invert + label, input[type=radio].chip.chip-success, input[type=radio].chip.success-chip + label, input[type=radio].chip.success-chip-hover:hover + label, input[type=radio].chip.success-chip-clicked.clicked + label, input[type=radio].chip.success-chip-active.active + label, input[type=radio].chip.success-chip-invert + label {
+input[type=checkbox].chip.chip-success + label, input[type=checkbox].chip.success-chip + label, input[type=checkbox].chip.success-chip-hover:hover + label, input[type=checkbox].chip.success-chip-clicked.clicked + label, input[type=checkbox].chip.success-chip-active.active + label, input[type=checkbox].chip.success-chip-invert + label, input[type=radio].chip.chip-success + label, input[type=radio].chip.success-chip + label, input[type=radio].chip.success-chip-hover:hover + label, input[type=radio].chip.success-chip-clicked.clicked + label, input[type=radio].chip.success-chip-active.active + label, input[type=radio].chip.success-chip-invert + label {
   --chip-color: var(--success);
 }
-input[type=checkbox].chip.chip-danger, input[type=checkbox].chip.danger-chip + label, input[type=checkbox].chip.danger-chip-hover:hover + label, input[type=checkbox].chip.danger-chip-clicked.clicked + label, input[type=checkbox].chip.danger-chip-active.active + label, input[type=checkbox].chip.danger-chip-invert + label, input[type=radio].chip.chip-danger, input[type=radio].chip.danger-chip + label, input[type=radio].chip.danger-chip-hover:hover + label, input[type=radio].chip.danger-chip-clicked.clicked + label, input[type=radio].chip.danger-chip-active.active + label, input[type=radio].chip.danger-chip-invert + label {
+input[type=checkbox].chip.chip-danger + label, input[type=checkbox].chip.danger-chip + label, input[type=checkbox].chip.danger-chip-hover:hover + label, input[type=checkbox].chip.danger-chip-clicked.clicked + label, input[type=checkbox].chip.danger-chip-active.active + label, input[type=checkbox].chip.danger-chip-invert + label, input[type=radio].chip.chip-danger + label, input[type=radio].chip.danger-chip + label, input[type=radio].chip.danger-chip-hover:hover + label, input[type=radio].chip.danger-chip-clicked.clicked + label, input[type=radio].chip.danger-chip-active.active + label, input[type=radio].chip.danger-chip-invert + label {
   --chip-color: var(--danger);
 }
-input[type=checkbox].chip.chip-warning, input[type=checkbox].chip.warning-chip + label, input[type=checkbox].chip.warning-chip-hover:hover + label, input[type=checkbox].chip.warning-chip-clicked.clicked + label, input[type=checkbox].chip.warning-chip-active.active + label, input[type=checkbox].chip.warning-chip-invert + label, input[type=radio].chip.chip-warning, input[type=radio].chip.warning-chip + label, input[type=radio].chip.warning-chip-hover:hover + label, input[type=radio].chip.warning-chip-clicked.clicked + label, input[type=radio].chip.warning-chip-active.active + label, input[type=radio].chip.warning-chip-invert + label {
+input[type=checkbox].chip.chip-warning + label, input[type=checkbox].chip.warning-chip + label, input[type=checkbox].chip.warning-chip-hover:hover + label, input[type=checkbox].chip.warning-chip-clicked.clicked + label, input[type=checkbox].chip.warning-chip-active.active + label, input[type=checkbox].chip.warning-chip-invert + label, input[type=radio].chip.chip-warning + label, input[type=radio].chip.warning-chip + label, input[type=radio].chip.warning-chip-hover:hover + label, input[type=radio].chip.warning-chip-clicked.clicked + label, input[type=radio].chip.warning-chip-active.active + label, input[type=radio].chip.warning-chip-invert + label {
   --chip-color: var(--warning);
 }
-input[type=checkbox].chip.chip-grey, input[type=checkbox].chip.grey-chip + label, input[type=checkbox].chip.grey-chip-hover:hover + label, input[type=checkbox].chip.grey-chip-clicked.clicked + label, input[type=checkbox].chip.grey-chip-active.active + label, input[type=checkbox].chip.grey-chip-invert + label, input[type=radio].chip.chip-grey, input[type=radio].chip.grey-chip + label, input[type=radio].chip.grey-chip-hover:hover + label, input[type=radio].chip.grey-chip-clicked.clicked + label, input[type=radio].chip.grey-chip-active.active + label, input[type=radio].chip.grey-chip-invert + label {
+input[type=checkbox].chip.chip-grey + label, input[type=checkbox].chip.grey-chip + label, input[type=checkbox].chip.grey-chip-hover:hover + label, input[type=checkbox].chip.grey-chip-clicked.clicked + label, input[type=checkbox].chip.grey-chip-active.active + label, input[type=checkbox].chip.grey-chip-invert + label, input[type=radio].chip.chip-grey + label, input[type=radio].chip.grey-chip + label, input[type=radio].chip.grey-chip-hover:hover + label, input[type=radio].chip.grey-chip-clicked.clicked + label, input[type=radio].chip.grey-chip-active.active + label, input[type=radio].chip.grey-chip-invert + label {
   --chip-color: var(--grey);
 }
-input[type=checkbox].chip.chip-light-grey, input[type=checkbox].chip.light-grey-chip + label, input[type=checkbox].chip.light-grey-chip-hover:hover + label, input[type=checkbox].chip.light-grey-chip-clicked.clicked + label, input[type=checkbox].chip.light-grey-chip-active.active + label, input[type=checkbox].chip.light-grey-chip-invert + label, input[type=radio].chip.chip-light-grey, input[type=radio].chip.light-grey-chip + label, input[type=radio].chip.light-grey-chip-hover:hover + label, input[type=radio].chip.light-grey-chip-clicked.clicked + label, input[type=radio].chip.light-grey-chip-active.active + label, input[type=radio].chip.light-grey-chip-invert + label {
+input[type=checkbox].chip.chip-light-grey + label, input[type=checkbox].chip.light-grey-chip + label, input[type=checkbox].chip.light-grey-chip-hover:hover + label, input[type=checkbox].chip.light-grey-chip-clicked.clicked + label, input[type=checkbox].chip.light-grey-chip-active.active + label, input[type=checkbox].chip.light-grey-chip-invert + label, input[type=radio].chip.chip-light-grey + label, input[type=radio].chip.light-grey-chip + label, input[type=radio].chip.light-grey-chip-hover:hover + label, input[type=radio].chip.light-grey-chip-clicked.clicked + label, input[type=radio].chip.light-grey-chip-active.active + label, input[type=radio].chip.light-grey-chip-invert + label {
   --chip-color: var(--light-grey);
 }
 
@@ -14260,6 +7493,9 @@ label.chip.chip-warning, label.chip.warning-chip, label.chip.warning-chip-hover:
 }
 label.chip.chip-grey, label.chip.grey-chip, label.chip.grey-chip-hover:hover, label.chip.grey-chip-clicked.clicked, label.chip.grey-chip-active.active, label.chip.grey-chip-invert {
   --chip-color: var(--grey);
+}
+label.chip.chip-light-grey, label.chip.light-grey-chip, label.chip.light-grey-chip-hover:hover, label.chip.light-grey-chip-clicked.clicked, label.chip.light-grey-chip-active.active, label.chip.light-grey-chip-invert {
+  --chip-color: var(--light-grey);
 }
 
 .wh-btn {

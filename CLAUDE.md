@@ -67,6 +67,28 @@ a chip recolored with an inline background gets no stray outline. An
 outline is opt-in with a `-border` class (`chip danger-border`), whose
 `!important` wins.
 
+**A `+ label` (or any combinator) after a selector list binds to the
+last item only**: `&.chip-main, &.main-chip + label` styles the label of
+`main-chip` and the hidden input of `chip-main`. Each alias needs its own
+`+ label`; until 2026-12-14 only one alias per colour reached the label
+on `input.chip + label`.
+
+**Breakpoint flex and display classes** (`_flexboxes.scss`) apply from that
+breakpoint up, mobile-first: `md-none`, `lg-flex`, `md-flex-direction-column`,
+`sm-justify-content-center`, `md-order-2`, `lg-gap-2`, with `zero-`, `sm-`,
+`md-`, `lg-`, `xl-` and `xxl-`. They're a different thing from the visibility
+classes below (`md`, `md-down`, `no-md`). Until 2026-12-14 only the order and
+gap ones existed: the rest compiled to selectors like `md- .none`, which match
+nothing. `flex-N-M` is `flex: N M` (grow, shrink); it was `flex: M`.
+
+**`mini.js`'s `data-theme-toggle`** switches mini's dark mode (`dark-mode` on
+the body, removing `auto-dark-mode`) and still sets `data-theme` on `<html>`
+for sites that style it. Until 2026-12-14 it set only `data-theme`, which
+mini's CSS doesn't read.
+
+**`.jpm-text` is jpm's gradient heading**, on purpose: it overrides the plain
+colour the colour loop gives it (20 jpm files use it as a gradient).
+
 **New class names reach live sites with their own plugins and themes** (WordPress sites load `mini.css`, some straight from the dev CDN), so check a new name isn't one they already style. Tabs are `.tab-bar` (`_tabs.scss`), not `.tabs`, which WooCommerce and Foundation use.
 
 **New behaviour goes in a new class, not a new rule on a bare element**, which changes every consumer at once: a rule sizing every `input[type=color]` as a swatch would have shrunk jpm's settings colour inputs, which fill their column, so it's `input[type=color].swatch` (2026-12-10).

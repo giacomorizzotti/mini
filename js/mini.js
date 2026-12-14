@@ -54,11 +54,11 @@ function setWebsiteCookie() {
     if (readCookie('website')) {
         website = JSON.parse(readCookie('website'))
         // Restore dark mode preference
-        // Note: for zero FOUC, also add this inline in <head>:
-        //   const w = JSON.parse(document.cookie.match(/website=([^;]+)/)?.[1] ?? '{}');
-        //   if (w.theme) document.documentElement.dataset.theme = w.theme;
+        // Note: for zero FOUC, also add this inline at the top of <body>:
+        //   const w = JSON.parse(decodeURIComponent(document.cookie.match(/website=([^;]+)/)?.[1] ?? '{}'));
+        //   if (w.theme) document.body.classList.toggle('dark-mode', w.theme === 'dark');
         if (website.theme) {
-            document.documentElement.dataset.theme = website.theme;
+            applyTheme(website.theme);
         }
     } else {
         website = {}
@@ -85,12 +85,27 @@ function setHeaderHeight() {
 }
 
 // DARK MODE TOGGLE
-// Toggles data-theme="dark"/"light" on <html> and persists to the website cookie.
+// Switches between light and dark and persists the choice to the website cookie.
 // Wire to any element with data-theme-toggle (handled in wireDataAttributes).
+// mini's CSS reads .dark-mode on body.mini / body#mini; data-theme="dark"/"light"
+// on <html> is kept for sites that style it themselves (until 2026-12-14 it was
+// the only thing the toggle set, so mini's own dark mode never switched).
+function applyTheme(theme) {
+    document.documentElement.dataset.theme = theme;
+    document.body.classList.toggle('dark-mode', theme === 'dark');
+    // An explicit choice overrides following the system.
+    document.body.classList.remove('auto-dark-mode');
+}
+function isDarkMode() {
+    const theme = document.documentElement.dataset.theme;
+    if (theme) return theme === 'dark';
+    const body = document.body.classList;
+    if (body.contains('dark-mode')) return true;
+    return body.contains('auto-dark-mode') && window.matchMedia('(prefers-color-scheme: dark)').matches;
+}
 function toggleDarkMode() {
-    const root = document.documentElement;
-    const next = root.dataset.theme === 'dark' ? 'light' : 'dark';
-    root.dataset.theme = next;
+    const next = isDarkMode() ? 'light' : 'dark';
+    applyTheme(next);
     website.theme = next;
     updateWebsiteCookie();
 }

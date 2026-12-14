@@ -533,6 +533,8 @@ $grainy-gradients:
   filter: brightness(0) invert(1)!important;
 }
 
+// jpm's gradient headings, on purpose: unlike the other -text classes it
+// isn't a plain colour, and it overrides the one the colour loop gives it.
 .jpm-text {
     background: linear-gradient(170deg,var(--second-color), var(--main-color));
     -webkit-background-clip: text;

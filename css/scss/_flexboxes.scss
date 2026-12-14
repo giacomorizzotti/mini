@@ -73,17 +73,15 @@ $multiplier: "0" 0, "025" 0.25, "05" 0.5, "075" 0.75, "1" 1, "15" 1.5, "2" 2, "3
 
 // Flex classes
 .flex {
+  // flex-N: flex N (grow N, shrink 1, basis 0). flex-N-M: grow N, shrink M.
+  // Until 2026-12-14 flex-N-M set only "flex: M", and the loop wrote each
+  // flex-N-M fourteen times.
   @each $grow in $flex {
     &-#{$grow} {
       flex: #{$grow};
       @each $shrink in $flex {
         &-#{$shrink} {
-          flex: #{$shrink};
-        }
-        @each $basis in $flex {
-          &-#{$basis} {
-            flex: #{$basis};
-          }
+          flex: #{$grow} #{$shrink};
         }
       }
     }
@@ -204,99 +202,92 @@ $multiplier: "0" 0, "025" 0.25, "05" 0.5, "075" 0.75, "1" 1, "15" 1.5, "2" 2, "3
   }
 }
 
-// breakpoint clsses
+// Breakpoint classes: md-none, md-flex, md-flex-direction-column,
+// md-justify-content-center, md-order-2, md-gap-1 and the rest apply from
+// that breakpoint up (zero-, sm-, md-, lg-, xl-, xxl-). Until 2026-12-14
+// only the order and gap ones worked: the display, flex and alignment ones
+// compiled to selectors like "md- .none", which match nothing.
+$flex-directions: row, row-reverse, column, column-reverse;
 @each $breakpoint, $screenSize in $breakpoints {
-  #{$breakpoint}- {
-    @media (min-width: #{$screenSize}) {
+  @media (min-width: #{$screenSize}) {
+    .#{$breakpoint} {
 
-      // Displayg
-      .none, .display-none {
+      // Display
+      &-none, &-display-none {
         display: none!important;
       }
-      .flex, .display-flex {
+      &-flex, &-display-flex {
         display: flex!important;
+        gap: var(--gap-y) var(--gap-x);
       }
-      .block, .display-block {
+      &-inline-flex, &-display-inline-flex {
+        display: inline-flex!important;
+        gap: var(--gap-y) var(--gap-x);
+      }
+      &-block, &-display-block {
         display: block!important;
       }
-      .inline-block, .display-inline-block {
+      &-inline-block, &-display-inline-block {
         display: inline-block!important;
       }
-      .inline, .display-inline {
+      &-inline, &-display-inline {
         display: inline!important;
       }
 
       // Order
       @each $order in $orders {
-        @at-root .#{$breakpoint}-order-#{$order} {
+        &-order-#{$order} {
           order: #{$order}!important;
         }
       }
 
       // Gap
-      @at-root {
-        .#{$breakpoint}-gap,
-        .#{$breakpoint}-g {
-          --gap-x: calc( var(--basic-gap) * 1 );
-          --gap-y: calc( var(--basic-gap) * 1 );
-        }
+      &-gap, &-g {
+        --gap-x: calc( var(--basic-gap) * 1 );
+        --gap-y: calc( var(--basic-gap) * 1 );
       }
       @each $gap-label, $gap in $multiplier {
-        @at-root {
-          .#{$breakpoint}-gap-#{$gap-label},
-          .#{$breakpoint}-g-#{$gap-label} {
-            --gap-x: calc( var(--basic-gap) * #{$gap} )!important;
-            --gap-y: calc( var(--basic-gap) * #{$gap} )!important;
-          }
-          .#{$breakpoint}-gapy-#{$gap-label},
-          .#{$breakpoint}-gap-y-#{$gap-label} {
-            --gap-y: calc( var(--basic-gap) * #{$gap} )!important;
-          }
-          .#{$breakpoint}-gapx-#{$gap-label},
-          .#{$breakpoint}-gap-x-#{$gap-label} {
-            --gap-x: calc( var(--basic-gap) * #{$gap} )!important;
-          }
+        &-gap-#{$gap-label}, &-g-#{$gap-label} {
+          --gap-x: calc( var(--basic-gap) * #{$gap} )!important;
+          --gap-y: calc( var(--basic-gap) * #{$gap} )!important;
+        }
+        &-gapy-#{$gap-label}, &-gap-y-#{$gap-label} {
+          --gap-y: calc( var(--basic-gap) * #{$gap} )!important;
+        }
+        &-gapx-#{$gap-label}, &-gap-x-#{$gap-label} {
+          --gap-x: calc( var(--basic-gap) * #{$gap} )!important;
         }
       }
 
-      // Flex classes
-      $flex-directions: row, row-reverse, column, column-reverse;
-      $flex-wraps: wrap, nowrap;
-      $flex-flows: (
-        row: (wrap, nowrap),
-        column: (wrap, nowrap)
-      );
-
-      .flex {
-        @each $dir in $flex-directions {
-          &-direction-#{$dir} {
-            flex-direction: #{$dir}!important;
-          }
+      // Flex direction, wrap and flow
+      @each $dir in $flex-directions {
+        &-flex-direction-#{$dir} {
+          flex-direction: #{$dir}!important;
         }
-        @each $wrap in $flex-wraps {
-          // @if rather than if(): Sass 1.95+ deprecates if(), and its new
-          // syntax doesn't exist in older Sass versions.
-          $wrap-suffix: '';
-          @if $wrap != nowrap { $wrap-suffix: '-' + $wrap; }
-          &-wrap#{$wrap-suffix} {
-            flex-wrap: #{$wrap}!important;
-          }
+      }
+      &-flex-row {
+        flex-direction: row!important;
+      }
+      &-flex-column {
+        flex-direction: column!important;
+      }
+      &-flex-wrap {
+        flex-wrap: wrap!important;
+      }
+      &-flex-no-wrap, &-flex-nowrap {
+        flex-wrap: nowrap!important;
+      }
+      @each $main in row, column {
+        &-flex-flow-#{$main}-wrap {
+          flex-flow: #{$main} wrap;
         }
-        // Support both -no-wrap and -nowrap
-        &-no-wrap, &-nowrap {
-          flex-wrap: nowrap!important;
-        }
-        // Flex-flow combinations
-        @each $main, $subs in $flex-flows {
-          @each $sub in $subs {
-            &-flow-#{$main}-#{$sub} {
-              flex-flow: #{$main} #{$sub};
-            }
-          }
+        &-flex-flow-#{$main}-nowrap {
+          flex-flow: #{$main} nowrap;
         }
       }
 
-      .justify-content {
+      // Alignment
+      &-justify-content {
         &-start {
           justify-content: flex-start!important;
         }
@@ -313,8 +304,7 @@ $multiplier: "0" 0, "025" 0.25, "05" 0.5, "075" 0.75, "1" 1, "15" 1.5, "2" 2, "3
           justify-content: space-around!important;
         }
       }
-
-      .align-content {
+      &-align-content {
         &-start {
           align-content: flex-start!important;
         }
@@ -334,8 +324,7 @@ $multiplier: "0" 0, "025" 0.25, "05" 0.5, "075" 0.75, "1" 1, "15" 1.5, "2" 2, "3
           align-content: space-around!important;
         }
       }
-
-      .align-items {
+      &-align-items {
         &-start {
           align-items: flex-start!important;
         }
