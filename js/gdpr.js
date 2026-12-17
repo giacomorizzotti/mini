@@ -18,13 +18,13 @@
 //   <button data-consent-accept>Accept</button>
 //   <button data-consent-deny>Decline</button>
 //   <a data-consent-open>Cookie settings</a>   ← reopen from anywhere
-//   <a data-consent-close>×</a>                ← close if decision already made
+//   <a data-consent-close>×</a>                ← minimise; before a choice, refuse
 //
 // Public API:
 //   MiniConsent.accept()   — record consent granted
 //   MiniConsent.deny()     — record consent denied
 //   MiniConsent.open()     — expand banner
-//   MiniConsent.close()    — minimise banner (only if consent already recorded)
+//   MiniConsent.close()    — minimise banner; before any choice, deny() instead
 //   MiniConsent.status()   — returns 'granted' | 'denied' | null
 
 const MiniConsent = (() => {
@@ -147,8 +147,13 @@ const MiniConsent = (() => {
     setBannerState('open');
   }
 
+  // Before a choice, the × refuses, as the deny button does: Italy's Garante
+  // (cookie guidelines, 2021) asks for an X that closes the banner without
+  // consent, keeping only technical cookies. Until 2026-12-17 it did nothing
+  // until the visitor chose.
   function close() {
-    if (status()) setBannerState('mini'); // no-op if no decision yet
+    if (status()) setBannerState('mini');
+    else deny();
   }
 
   // ── Init ─────────────────────────────────────────────────────────────────────
